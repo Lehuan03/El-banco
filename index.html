@@ -1,0 +1,730 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>El Banco — Manager del Fútbol Argentino</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&display=swap">
+<style>
+:root{
+  --bg:#0b1511;
+  --bg-2:#102019;
+  --card:#142820;
+  --card-2:#1a3329;
+  --ink:#eef6f1;
+  --mut:#9ab5a6;
+  --line:#28473a;
+  --ac:#38bdf8;
+  --ac-2:#22c55e;
+  --warn:#f59e0b;
+  --danger:#ef4444;
+  --r:12px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:radial-gradient(circle at top,#163226 0%,var(--bg) 58%);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
+main{max-width:960px;margin:0 auto;padding:18px 16px 104px}
+h1,h2,h3{font-family:"Barlow Semi Condensed",system-ui,sans-serif;letter-spacing:.3px;margin:0 0 10px}
+h1{font-size:30px;line-height:1.1}
+h2{font-size:21px;color:#d6ece0}
+small{color:var(--mut)}
+
+.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:rgba(20,40,32,.88);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin-bottom:14px}
+.club-meta{display:flex;flex-direction:column;gap:2px}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--card-2);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--mut)}
+.pill b{color:var(--ink)}
+
+.hud{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px}
+.kpi .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--mut)}
+.kpi .val{font:700 20px "Barlow Semi Condensed",system-ui,sans-serif;margin-top:2px}
+
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin-bottom:14px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+
+button,select{font:inherit;color:var(--ink);background:var(--card-2);border:1px solid var(--line);border-radius:9px;padding:9px 13px;min-height:42px;cursor:pointer;transition:.15s ease}
+button:hover:not(:disabled),select:hover{border-color:var(--ac);transform:translateY(-1px)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button.go{background:linear-gradient(135deg,#0284c7,#38bdf8);color:#06131a;border:none;font-weight:700}
+button.ok{background:linear-gradient(135deg,#16a34a,#4ade80);color:#07190e;border:none;font-weight:700}
+button.on{background:var(--ac);color:#06131a;border-color:var(--ac);font-weight:700}
+
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.p{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:7px}
+.p.s{outline:2px solid var(--ac);background:#153447}
+.p.off{border-color:var(--warn);background:rgba(245,158,11,.12)}
+.tag{display:inline-block;margin-top:4px;font-size:11px;font-weight:700;color:#fbbf24;background:rgba(245,158,11,.16);padding:1px 7px;border-radius:999px}
+.ovr{font:700 17px "Barlow Semi Condensed",system-ui,sans-serif;background:var(--card-2);border:1px solid var(--line);padding:4px 9px;border-radius:8px;white-space:nowrap}
+
+.warn{background:rgba(245,158,11,.14);border:1px solid var(--warn);color:#fde68a;padding:10px 13px;border-radius:10px;margin-bottom:12px;font-size:14px}
+.banner{background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.45);color:#dcfce7;padding:10px 13px;border-radius:10px;margin-bottom:12px;font-size:14px}
+
+.score{background:linear-gradient(135deg,#132d22,#1a3b4c);border:1px solid var(--line);border-radius:var(--r);padding:18px;text-align:center;font:700 32px "Barlow Semi Condensed",system-ui,sans-serif;margin-bottom:12px}
+.log{max-height:240px;overflow:auto;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}
+.log>div{padding:4px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.log>div:last-child{border-bottom:none}
+
+.w{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:14px;text-align:right}
+th:nth-child(2),td:nth-child(2){text-align:left}
+th{color:var(--mut);font-size:12px;text-transform:uppercase;background:var(--bg-2)}
+tr.me{background:rgba(56,189,248,.14);font-weight:700}
+
+.ev{padding:10px 0;border-bottom:1px solid var(--line)}
+.club-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.club-btn{justify-content:flex-start;font-weight:600}
+.row-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.file-btn{display:inline-flex;align-items:center;min-height:42px;padding:9px 13px;border:1px solid var(--line);border-radius:9px;background:var(--card-2);cursor:pointer;font-size:14px}
+
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:6px;background:rgba(11,21,17,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));z-index:20}
+nav button{flex:1;max-width:190px;font-size:14px;padding:8px 6px}
+
+.cal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:12px}
+.cal-card{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;min-height:92px;position:relative}
+.cal-card.done{opacity:.78;border-color:rgba(34,197,94,.4)}
+.cal-card.next{border-color:var(--ac);background:linear-gradient(145deg,#153447,#142820);box-shadow:0 0 0 1px rgba(56,189,248,.3)}
+.cal-card.cup{border-color:var(--warn);background:linear-gradient(145deg,#2a2112,#142820)}
+.cal-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.4px}
+.cal-match{font-weight:700;font-size:14px;line-height:1.25}
+.cal-res{font-size:12px;color:var(--ac-2);font-weight:600;margin-top:auto}
+.cal-tabs{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+
+.mk-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.mk-toast{background:rgba(56,189,248,.14);border:1px solid var(--ac);color:#e0f2fe;padding:9px 12px;border-radius:10px;margin-bottom:12px;font-size:14px}
+.mk-offer{background:linear-gradient(135deg,#1d2e24,#162f3b);border:1px solid var(--warn);border-radius:11px;padding:12px;margin-bottom:12px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.mk-card{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.mk-meta{display:flex;flex-direction:column;gap:2px}
+.mk-sub{font-size:12px;color:var(--mut)}
+.mk-price{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+</style></head><body><main id="app"></main><script>window.addEventListener("error",e=>{const el=document.getElementById("app");if(el)el.innerHTML=`<div class="warn">Error JS: ${e.message} (línea ${e.lineno})</div>`;});
+
+
+const CSV=`equipo,jugador,posicion,edad,media,valor_usd
+River Plate,Santiago Beltrán,ARQ,21,74,2500000
+River Plate,Ezequiel Centurión,ARQ,29,73,1200000
+River Plate,Nicolás Otamendi,DEF,38,81,1500000
+River Plate,Gonzalo Montiel,DEF,29,82,9000000
+River Plate,Lucas Martínez Quarta,DEF,30,81,8500000
+River Plate,Marcos Acuña,DEF,34,79,3000000
+River Plate,Francisco Ortega,DEF,27,75,3500000
+River Plate,Giovanni González,DEF,31,74,2000000
+River Plate,Thiago Almada,MED,25,85,22000000
+River Plate,Lucas Beltrán,MED,25,80,12000000
+River Plate,Tomás Galván,MED,26,76,4000000
+River Plate,Aníbal Moreno,MED,27,80,10000000
+River Plate,Fausto Vera,MED,26,78,6500000
+River Plate,Ángel Correa,DEL,31,83,14000000
+River Plate,Sebastián Driussi,DEL,30,80,7000000
+River Plate,Rafael Borré,DEL,30,79,6500000
+River Plate,Agustín Ruberto,DEL,20,74,5000000
+River Plate,Lautaro Pereyra,DEL,18,68,1500000
+Boca Juniors,Álvaro Montero,ARQ,31,76,2500000
+Boca Juniors,Agustín Marchesín,ARQ,38,76,1000000
+Boca Juniors,Leandro Brey,ARQ,24,75,4500000
+Boca Juniors,Javier García,ARQ,39,67,150000
+Boca Juniors,Malcom Braida,DEF,29,74,2500000
+Boca Juniors,Nicolás Figal,DEF,32,75,2000000
+Boca Juniors,Dylan Gorosito,DEF,20,69,1800000
+Boca Juniors,Matías Satas,DEF,18,66,1000000
+Boca Juniors,Milton Delgado,MED,21,76,6000000
+Boca Juniors,Leandro Paredes,MED,32,84,12000000
+Boca Juniors,Tomás Aranda,MED,19,68,1500000
+Boca Juniors,Tomás Belmonte,MED,28,74,3500000
+Boca Juniors,Milton Giménez,DEL,30,76,4500000
+Boca Juniors,Exequiel Zeballos,DEL,24,78,8500000
+Boca Juniors,Kevin Zenón,DEL,25,79,9500000
+Boca Juniors,Gonzalo Gelini,DEL,20,70,2200000
+Racing Club,Facundo Cambeses,ARQ,29,78,4500000
+Racing Club,Thiago De Bellis,ARQ,21,67,800000
+Racing Club,Francisco Gómez,ARQ,22,67,700000
+Racing Club,Matías Tagliamonte,ARQ,28,73,1500000
+Racing Club,Juan Barinaga,DEF,26,75,3000000
+Racing Club,Ezequiel Cannavo,DEF,24,72,1800000
+Racing Club,Nazareno Colombo,DEF,27,76,3800000
+Racing Club,Marco Di Cesare,DEF,24,78,6500000
+Racing Club,Gonzalo Escudero,DEF,19,70,2000000
+Racing Club,Alfonso Espino,DEF,34,72,800000
+Racing Club,Mateo Martínez,DEF,18,67,1200000
+Racing Club,Matías Pérez,DEF,27,73,2200000
+Racing Club,Matías Kranevitter,MED,33,75,1800000
+Racing Club,Alan Forneris,MED,21,71,1800000
+Racing Club,Matko Miljevic,MED,25,75,3500000
+Racing Club,Ulises Ortegoza,MED,29,75,2800000
+Racing Club,Gastón Lodico,MED,28,74,2500000
+Racing Club,Adrián Fernández,MED,25,73,2200000
+Racing Club,Leonel Pérez,MED,22,71,1600000
+Racing Club,Matías Zaracho,MED,28,79,6000000
+Racing Club,Valentín Carboni,DEL,21,78,12000000
+Racing Club,Tomás Conechny,DEL,28,74,2800000
+Racing Club,Lautaro Díaz,DEL,28,74,2500000
+Racing Club,Adrián Martínez,DEL,34,81,4000000
+Racing Club,Elías Torres,DEL,25,72,2000000
+Racing Club,Duván Vergara,DEL,30,75,2400000
+Independiente,Rodrigo Rey,ARQ,35,78,2500000
+Independiente,Santiago Mele,ARQ,29,76,2800000
+Independiente,Juan Centurión,ARQ,28,69,500000
+Independiente,Joaquín Blázquez,ARQ,25,71,1200000
+Independiente,Santiago Arias,DEF,34,75,1800000
+Independiente,Leonardo Godoy,DEF,31,74,2200000
+Independiente,Facundo Zabala,DEF,27,72,1500000
+Independiente,Sebastián Valdéz,DEF,30,72,1400000
+Independiente,Franco Calderón,DEF,28,73,1800000
+Independiente,Juan Fedorco,DEF,26,71,1300000
+Independiente,Iván Marcone,MED,36,71,500000
+Independiente,Maximiliano Meza,MED,34,74,1500000
+Independiente,Lautaro Millán,MED,21,71,2500000
+Independiente,Luciano Cabral,MED,31,76,2800000
+Independiente,Imanol Machuca,DEL,26,74,3000000
+Independiente,Iván Morales,DEL,27,68,700000
+Independiente,Ezequiel Ávila,DEL,32,73,1800000
+Independiente,Santiago Montiel,DEL,26,75,3200000
+Independiente,Matías Abaldo,DEL,22,73,2800000
+San Lorenzo,Mateo Clemente,ARQ,22,67,400000
+San Lorenzo,Facundo Altamirano,ARQ,30,71,1100000
+San Lorenzo,José Devecchi,ARQ,31,70,800000
+San Lorenzo,Gastón Hernández,DEF,28,75,3500000
+San Lorenzo,Jhohan Romaña,DEF,28,75,3800000
+San Lorenzo,Daniel Herrera,DEF,22,69,900000
+San Lorenzo,Ezequiel Herrera,DEF,23,68,700000
+San Lorenzo,Elías Báez,DEF,21,69,1000000
+San Lorenzo,Nicolás Tripichio,MED,30,73,1800000
+San Lorenzo,Elián Irala,MED,22,73,4500000
+San Lorenzo,Iker Muniain,MED,34,78,3500000
+San Lorenzo,Eric Remedi,MED,31,71,1200000
+San Lorenzo,Manuel Insaurralde,MED,27,69,800000
+San Lorenzo,Francisco Perruzzi,MED,22,67,600000
+San Lorenzo,Ezequiel Cerutti,DEL,34,69,400000
+San Lorenzo,Alexis Cuello,DEL,26,72,2200000
+San Lorenzo,Agustín Ladstatter,DEL,21,68,900000
+San Lorenzo,Diego Herazo,DEL,30,70,1200000
+San Lorenzo,Gustavo Del Prete,DEL,30,70,1100000
+San Lorenzo,Branco Salinardi,DEL,20,67,800000
+San Lorenzo,Rodrigo Auzmendi,DEL,25,69,1000000
+San Lorenzo,Alan Salas,DEL,21,66,500000
+Estudiantes de La Plata,Matías Mansilla,ARQ,30,75,2500000
+Estudiantes de La Plata,Fabricio Iacovich,ARQ,24,69,1000000
+Estudiantes de La Plata,Santiago Núñez,DEF,26,74,3000000
+Estudiantes de La Plata,Facundo Rodríguez,DEF,26,73,2200000
+Estudiantes de La Plata,Eric Meza,DEF,27,74,2800000
+Estudiantes de La Plata,Gastón Benedetti,DEF,25,72,1800000
+Estudiantes de La Plata,Santiago Ascacíbar,MED,29,79,6500000
+Estudiantes de La Plata,Enzo Pérez,MED,40,73,400000
+Estudiantes de La Plata,José Sosa,MED,41,74,300000
+Estudiantes de La Plata,Tiago Palacios,MED,25,76,4800000
+Estudiantes de La Plata,Gabriel Neves,MED,29,74,2200000
+Estudiantes de La Plata,Guido Carrillo,DEL,35,76,1200000
+Estudiantes de La Plata,Edwuin Cetré,DEL,28,75,3200000
+Estudiantes de La Plata,Luciano Giménez,DEL,26,71,1500000
+Vélez Sarsfield,Tomás Marchiori,ARQ,31,76,2500000
+Vélez Sarsfield,Randall Rodríguez,ARQ,23,68,900000
+Vélez Sarsfield,Valentín Gómez,DEF,23,78,9500000
+Vélez Sarsfield,Emanuel Mammana,DEF,30,74,1800000
+Vélez Sarsfield,Elías Gómez,DEF,32,73,1200000
+Vélez Sarsfield,Joaquín García,DEF,25,74,3000000
+Vélez Sarsfield,Agustín Bouzat,MED,32,74,1500000
+Vélez Sarsfield,Christian Ordóñez,MED,22,75,6000000
+Vélez Sarsfield,Claudio Aquino,MED,35,78,2000000
+Vélez Sarsfield,Thiago Fernández,MED,22,76,6500000
+Vélez Sarsfield,Maher Carrizo,DEL,20,71,3000000
+Vélez Sarsfield,Braian Romero,DEL,35,76,1800000
+Vélez Sarsfield,Francisco Pizzini,DEL,33,73,1200000
+Vélez Sarsfield,Michael Santos,DEL,33,73,1500000
+Rosario Central,Jorge Broun,ARQ,40,74,400000
+Rosario Central,Axel Werner,ARQ,30,71,900000
+Rosario Central,Carlos Quintana,DEF,38,73,500000
+Rosario Central,Facundo Mallo,DEF,31,74,1800000
+Rosario Central,Agustín Sández,DEF,25,73,2200000
+Rosario Central,Emanuel Coronel,DEF,29,71,1200000
+Rosario Central,Ignacio Malcorra,MED,39,75,600000
+Rosario Central,Franco Ibarra,MED,25,72,1800000
+Rosario Central,Kevin Ortiz,MED,26,71,1400000
+Rosario Central,Jonatan Gómez,MED,36,71,500000
+Rosario Central,Jaminton Campaz,DEL,26,76,4500000
+Rosario Central,Enzo Copetti,DEL,30,74,2800000
+Rosario Central,Marco Ruben,DEL,40,72,300000
+Rosario Central,Maximiliano Lovera,DEL,27,71,1500000
+Talleres de Córdoba,Guido Herrera,ARQ,34,77,3000000
+Talleres de Córdoba,Lautaro Morales,ARQ,27,72,1400000
+Talleres de Córdoba,Matías Catalán,DEF,34,76,2200000
+Talleres de Córdoba,Juan Carlos Portillo,DEF,26,74,3500000
+Talleres de Córdoba,Blas Riveros,DEF,28,72,1800000
+Talleres de Córdoba,Gastón Benavídez,DEF,31,73,2000000
+Talleres de Córdoba,Ulises Ortegoza,MED,29,74,2800000
+Talleres de Córdoba,Matías Galarza Fonda,MED,24,74,3200000
+Talleres de Córdoba,Rubén Botta,MED,36,75,900000
+Talleres de Córdoba,Marcos Portillo,MED,26,72,1800000
+Talleres de Córdoba,Federico Girotti,DEL,27,74,3000000
+Talleres de Córdoba,Cristian Tarragona,DEL,35,71,800000
+Talleres de Córdoba,Bruno Barticciotto,DEL,25,73,2500000
+Talleres de Córdoba,Valentín Depietri,DEL,26,71,1500000
+Huracán,Hernán Galíndez,ARQ,39,76,800000
+Huracán,Sebastián Meza,ARQ,26,69,700000
+Huracán,Fabio Pereyra,DEF,36,72,500000
+Huracán,Lucas Carrizo,DEF,29,72,1400000
+Huracán,Hernán De La Fuente,DEF,29,71,1100000
+Huracán,César Ibáñez,DEF,27,72,1500000
+Huracán,Rodrigo Echeverría,MED,31,76,3500000
+Huracán,Williams Alarcón,MED,26,76,5000000
+Huracán,Federico Fattori,MED,34,73,900000
+Huracán,Héctor Fértoli,MED,32,71,1000000
+Huracán,Walter Mazzantti,DEL,30,74,3200000
+Huracán,Ignacio Pussetto,DEL,31,74,2800000
+Huracán,Ramón Ábila,DEL,37,71,400000
+Huracán,Eric Ramírez,DEL,27,71,1400000
+Argentinos Juniors,Diego Rodríguez,ARQ,37,75,1000000
+Argentinos Juniors,Gonzalo Siri,ARQ,23,68,600000
+Argentinos Juniors,Jonathan Galván,DEF,34,72,800000
+Argentinos Juniors,Francisco Álvarez,DEF,26,72,1800000
+Argentinos Juniors,Tobías Palacio,DEF,20,70,2500000
+Argentinos Juniors,Román Vega,DEF,22,73,3800000
+Argentinos Juniors,Alan Lescano,MED,25,75,4500000
+Argentinos Juniors,Nicolás Oroz,MED,32,72,1400000
+Argentinos Juniors,Alan Rodríguez,MED,26,73,2200000
+Argentinos Juniors,Francis Mac Allister,MED,31,71,1200000
+Argentinos Juniors,José Herrera,DEL,23,71,1800000
+Argentinos Juniors,Maximiliano Romero,DEL,27,73,2500000
+Argentinos Juniors,Gastón Verón,DEL,25,71,1500000
+Argentinos Juniors,Santiago Montiel,DEL,26,73,2800000
+Lanús,Nahuel Losada,ARQ,33,75,2200000
+Lanús,Lautaro Morales,ARQ,27,71,1200000
+Lanús,Carlos Izquierdoz,DEF,38,74,500000
+Lanús,Ezequiel Muñoz,DEF,36,71,400000
+Lanús,Julio Soler,DEF,21,74,5000000
+Lanús,Juan José Cáceres,DEF,26,73,2500000
+Lanús,Felipe Peña Biafore,MED,25,74,3500000
+Lanús,Raúl Loaiza,MED,32,72,1000000
+Lanús,Marcelino Moreno,MED,31,77,4000000
+Lanús,Eduardo Salvio,MED,36,73,900000
+Lanús,Ramiro Carrera,MED,33,72,1100000
+Lanús,Walter Bou,DEL,33,75,1800000
+Lanús,Jonathan Torres,DEL,30,71,1200000
+Lanús,Dylan Aquino,DEL,21,69,1800000
+Newell's Old Boys,Lucas Hoyos,ARQ,37,72,500000
+Newell's Old Boys,Ramiro Macagno,ARQ,29,73,1600000
+Newell's Old Boys,Gustavo Velázquez,DEF,35,73,900000
+Newell's Old Boys,Saúl Salcedo,DEF,29,73,2200000
+Newell's Old Boys,Ángelo Martino,DEF,28,72,2000000
+Newell's Old Boys,Armando Méndez,DEF,30,72,1500000
+Newell's Old Boys,Éver Banega,MED,38,75,800000
+Newell's Old Boys,Rodrigo Fernández,MED,30,72,1400000
+Newell's Old Boys,Mateo Silvetti,MED,20,71,3500000
+Newell's Old Boys,Matko Miljevic,MED,25,72,2200000
+Newell's Old Boys,Juan Ignacio Ramírez,DEL,29,73,2500000
+Newell's Old Boys,Juan Manuel García,DEL,34,70,600000
+Newell's Old Boys,Francisco González,DEL,25,71,1800000
+Newell's Old Boys,Giovani Chiaverano,DEL,21,68,900000
+Godoy Cruz,Franco Petroli,ARQ,28,75,3000000
+Godoy Cruz,Roberto Ramírez,ARQ,30,69,600000
+Godoy Cruz,Pier Barrios,DEF,36,72,400000
+Godoy Cruz,Federico Rasmussen,DEF,34,73,900000
+Godoy Cruz,Lucas Arce,DEF,29,73,2000000
+Godoy Cruz,Elías Pereyra,DEF,27,70,1000000
+Godoy Cruz,Gonzalo Ábrego,MED,26,73,2500000
+Godoy Cruz,Bruno Leyes,MED,25,71,1500000
+Godoy Cruz,Vicente Poggi,MED,24,72,2000000
+Godoy Cruz,Nicolás Fernández,MED,28,73,2800000
+Godoy Cruz,Daniel Barrea,DEL,25,70,1200000
+Godoy Cruz,Salomón Rodríguez,DEL,26,72,2500000
+Godoy Cruz,Santino Andino,DEL,21,69,1800000
+Godoy Cruz,Facundo Altamira,DEL,25,70,1300000
+Belgrano,Juan Espínola,ARQ,32,73,1500000
+Belgrano,Ignacio Chicco,ARQ,30,70,900000
+Belgrano,Alejandro Rébola,DEF,38,71,300000
+Belgrano,Aníbal Leguizamón,DEF,34,71,600000
+Belgrano,Mariano Troilo,DEF,23,71,2200000
+Belgrano,Juan Barinaga,DEF,26,73,2500000
+Belgrano,Santiago Longo,MED,28,74,3000000
+Belgrano,Esteban Rolón,MED,31,71,1200000
+Belgrano,Francisco González Metilli,MED,29,72,1800000
+Belgrano,Lucas Zelarayán,MED,34,77,3200000
+Belgrano,Bryan Reyna,DEL,28,73,2200000
+Belgrano,Nicolás Fernández,DEL,30,75,3500000
+Belgrano,Franco Jara,DEL,38,73,500000
+Belgrano,Lucas Passerini,DEL,32,74,2500000
+Defensa y Justicia,Enrique Bologna,ARQ,44,70,200000
+Defensa y Justicia,Cristopher Fiermarín,ARQ,28,73,1800000
+Defensa y Justicia,Ezequiel Cannavo,DEF,24,71,1500000
+Defensa y Justicia,Santiago Ramos Mingo,DEF,25,74,3500000
+Defensa y Justicia,Alexis Soto,DEF,33,72,1200000
+Defensa y Justicia,Lucas Ferreira,DEF,25,71,1600000
+Defensa y Justicia,Kevin Gutiérrez,MED,29,73,2200000
+Defensa y Justicia,César Pérez,MED,24,73,2800000
+Defensa y Justicia,Aarón Molinas,MED,26,72,2000000
+Defensa y Justicia,Benjamín Schamine,MED,22,69,1000000
+Defensa y Justicia,Juan Miritello,DEL,27,72,1800000
+Defensa y Justicia,Abiel Osorio,DEL,24,71,1500000
+Defensa y Justicia,Luciano Herrera,DEL,30,70,1000000
+Defensa y Justicia,Matías Ramírez,DEL,27,70,900000
+Gimnasia y Esgrima La Plata,Marcos Ledesma,ARQ,30,73,1400000
+Gimnasia y Esgrima La Plata,Nelson Insfrán,ARQ,31,71,900000
+Gimnasia y Esgrima La Plata,Leonardo Morales,DEF,35,72,600000
+Gimnasia y Esgrima La Plata,Yonathan Cabral,DEF,34,70,500000
+Gimnasia y Esgrima La Plata,Juan Pintado,DEF,29,73,1800000
+Gimnasia y Esgrima La Plata,Nicolás Colazo,DEF,36,69,300000
+Gimnasia y Esgrima La Plata,Lucas Castro,MED,37,71,400000
+Gimnasia y Esgrima La Plata,Pablo De Blasis,MED,38,73,500000
+Gimnasia y Esgrima La Plata,Martín Fernández,MED,25,71,1500000
+Gimnasia y Esgrima La Plata,Nicolás Garayalde,MED,27,71,1400000
+Gimnasia y Esgrima La Plata,Rodrigo Castillo,DEL,27,72,1800000
+Gimnasia y Esgrima La Plata,Matías Abaldo,DEL,22,73,2800000
+Gimnasia y Esgrima La Plata,Franco Troyansky,DEL,29,70,900000
+Gimnasia y Esgrima La Plata,David Zalazar,DEL,24,69,800000
+Unión de Santa Fe,Thiago Cardozo,ARQ,30,73,1600000
+Unión de Santa Fe,Nicolás Campisi,ARQ,30,70,700000
+Unión de Santa Fe,Nicolás Paz,DEF,24,72,1800000
+Unión de Santa Fe,Franco Pardo,DEF,29,72,1500000
+Unión de Santa Fe,Claudio Corvalán,DEF,37,71,400000
+Unión de Santa Fe,Lautaro Vargas,DEF,21,69,1000000
+Unión de Santa Fe,Joaquín Mosqueira,MED,22,72,2500000
+Unión de Santa Fe,Mauro Pittón,MED,32,72,1200000
+Unión de Santa Fe,Bruno Pittón,MED,33,71,900000
+Unión de Santa Fe,Simón Rivero,MED,23,70,1200000
+Unión de Santa Fe,Adrián Balboa,DEL,32,73,1400000
+Unión de Santa Fe,Nicolás Orsini,DEL,32,71,900000
+Unión de Santa Fe,Jerónimo Dómina,DEL,21,70,2200000
+Unión de Santa Fe,Lucas Gamba,DEL,39,70,300000
+Banfield,Facundo Sanguinetti,ARQ,25,71,1200000
+Banfield,José Devecchi,ARQ,31,70,800000
+Banfield,Alejandro Maciel,DEF,29,71,1100000
+Banfield,Nicolás Hernández,DEF,28,71,1300000
+Banfield,Ramiro Di Luciano,DEF,22,69,900000
+Banfield,Mathías De Ritis,DEF,23,68,800000
+Banfield,Cristian Núñez,MED,29,70,1000000
+Banfield,Jesús Soraire,MED,38,69,300000
+Banfield,Braian Galván,MED,26,72,1800000
+Banfield,Damián Díaz,MED,40,72,400000
+Banfield,Ignacio Rodríguez,MED,24,71,1500000
+Banfield,Bruno Sepúlveda,DEL,34,71,700000
+Banfield,Marcos Echeverría,DEL,23,69,900000
+Banfield,Juan Bisanz,DEL,25,72,2000000
+Platense,Juan Pablo Cozzani,ARQ,28,74,2200000
+Platense,Andrés Desábato,ARQ,36,69,300000
+Platense,Ignacio Vázquez,DEF,29,72,1400000
+Platense,Gastón Suso,DEF,35,71,500000
+Platense,Juan Ignacio Saborido,DEF,28,71,1000000
+Platense,Sasha Marcich,DEF,30,71,1200000
+Platense,Leonel Picco,MED,28,72,1600000
+Platense,Fernando Juárez,MED,28,71,1200000
+Platense,Guido Mainero,MED,31,72,1400000
+Platense,Franco Minerva,MED,20,68,800000
+Platense,Mateo Pellegrino,DEL,25,74,3500000
+Platense,Ronaldo Martínez,DEL,30,71,1200000
+Platense,Augusto Lotti,DEL,30,70,1000000
+Platense,Ignacio Schor,DEL,26,70,1100000
+Instituto,Manuel Roffo,ARQ,26,74,2500000
+Instituto,Joaquín Papaleo,ARQ,32,69,600000
+Instituto,Fernando Alarcón,DEF,32,72,1200000
+Instituto,Miguel Brizuela,DEF,29,71,1100000
+Instituto,Juan Franco,DEF,34,71,700000
+Instituto,Jonathan Bay,DEF,33,70,600000
+Instituto,Gastón Lodico,MED,28,73,2200000
+Instituto,Nicolás Dubersarsky,MED,22,71,2500000
+Instituto,Stefano Moreyra,MED,25,70,1000000
+Instituto,Damián Puebla,MED,24,72,2200000
+Instituto,Jonás Acevedo,MED,29,71,1400000
+Instituto,Facundo Suárez,DEL,32,71,1000000
+Instituto,Ignacio Russo,DEL,26,70,1200000
+Instituto,Gregorio Rodríguez,DEL,26,70,1100000
+Atlético Tucumán,Tomás Durso,ARQ,27,73,1800000
+Atlético Tucumán,Juan González,ARQ,23,68,500000
+Atlético Tucumán,Gianluca Ferrari,DEF,29,71,1000000
+Atlético Tucumán,Néstor Breitenbruch,DEF,31,70,800000
+Atlético Tucumán,Moises Brandán,DEF,26,70,900000
+Atlético Tucumán,Juan Infante,DEF,30,70,800000
+Atlético Tucumán,Guillermo Acosta,MED,38,71,300000
+Atlético Tucumán,Adrián Sánchez,MED,27,72,1800000
+Atlético Tucumán,Renzo Tesuri,MED,30,73,2200000
+Atlético Tucumán,Joaquín Pereyra,MED,28,73,2500000
+Atlético Tucumán,Mateo Bajamich,DEL,27,71,1400000
+Atlético Tucumán,Marcelo Estigarribia,DEL,31,72,1500000
+Atlético Tucumán,Mateo Coronel,DEL,28,71,1600000
+Atlético Tucumán,Luis Miguel Rodríguez,DEL,41,70,200000
+Tigre,Felipe Zenobio,ARQ,26,72,1400000
+Tigre,Alan Sosa,ARQ,23,68,600000
+Tigre,Ramón Arias,DEF,34,71,600000
+Tigre,Nehuén Paz,DEF,33,70,700000
+Tigre,Martín Ortega,DEF,27,71,1200000
+Tigre,Nahuel Banegas,DEF,30,70,900000
+Tigre,Agustín Cardozo,MED,29,72,1500000
+Tigre,Santiago González,MED,23,70,1200000
+Tigre,Gonzalo Maroni,MED,27,72,1800000
+Tigre,Tomás Galván,MED,26,72,2000000
+Tigre,Blas Armoa,DEL,26,71,1400000
+Tigre,Florián Monzón,DEL,25,71,1500000
+Tigre,Facundo Ferreyra,DEL,35,70,400000
+Tigre,Eric Ramírez,DEL,27,70,1000000
+Barracas Central,Marcelo Miño,ARQ,29,70,700000
+Barracas Central,Rafael Ferrario,ARQ,26,69,600000
+Barracas Central,Nicolás Capraro,DEF,28,70,800000
+Barracas Central,Gonzalo Goñi,DEF,28,70,900000
+Barracas Central,Rodrigo Insúa,DEF,29,71,1000000
+Barracas Central,Facundo Mater,DEF,28,70,900000
+Barracas Central,Rodrigo Herrera,MED,26,71,1400000
+Barracas Central,Siro Rosané,MED,26,70,1000000
+Barracas Central,Iván Tapia,MED,28,71,1200000
+Barracas Central,Maximiliano Puig,MED,25,69,700000
+Barracas Central,Jhonatan Candia,DEL,31,71,1000000
+Barracas Central,Facundo Bruera,DEL,28,71,1300000
+Barracas Central,Alexis Domínguez,DEL,30,70,900000
+Barracas Central,Javier Ruiz,DEL,22,69,1100000
+Central Córdoba (SdE),Luis Ingolotti,ARQ,26,73,1800000
+Central Córdoba (SdE),Lautaro Bursich,ARQ,24,67,400000
+Central Córdoba (SdE),Lucas Abascia,DEF,31,70,800000
+Central Córdoba (SdE),Sebastián Valdez,DEF,31,71,1000000
+Central Córdoba (SdE),Rafael Barrios,DEF,33,70,600000
+Central Córdoba (SdE),Juan Andrés Meli,DEF,25,70,1100000
+Central Córdoba (SdE),Kevin Vázquez,MED,25,71,1200000
+Central Córdoba (SdE),José Florentín,MED,30,72,1800000
+Central Córdoba (SdE),Rodrigo Atencio,MED,24,72,2500000
+Central Córdoba (SdE),Matías Godoy,MED,24,71,1500000
+Central Córdoba (SdE),Lucas Varaldo,DEL,24,70,1100000
+Central Córdoba (SdE),Favio Cabral,DEL,25,70,1000000
+Central Córdoba (SdE),Luis Angulo,DEL,22,71,1800000
+Central Córdoba (SdE),Elías Cabrera,DEL,23,69,900000
+Sarmiento (Junín),Lucas Acosta,ARQ,31,72,1200000
+Sarmiento (Junín),Thyago Ayala,ARQ,25,67,400000
+Sarmiento (Junín),Juan Manuel Insaurralde,DEF,42,70,200000
+Sarmiento (Junín),Franco Paredes,DEF,27,70,800000
+Sarmiento (Junín),Elías López,DEF,26,70,900000
+Sarmiento (Junín),Gabriel Díaz,DEF,26,69,700000
+Sarmiento (Junín),Emiliano Méndez,MED,37,69,300000
+Sarmiento (Junín),Manuel García,MED,27,70,900000
+Sarmiento (Junín),Nicolás Gaitán,MED,38,73,400000
+Sarmiento (Junín),Valentín Burgoa,MED,26,70,1000000
+Sarmiento (Junín),Iván Morales,DEL,27,70,900000
+Sarmiento (Junín),Lisandro López,DEL,43,69,150000
+Sarmiento (Junín),Joaquín Gho,DEL,23,69,1000000
+Sarmiento (Junín),Gabriel Gudiño,DEL,34,69,500000
+Independiente Rivadavia,Ezequiel Centurión,ARQ,29,73,1200000
+Independiente Rivadavia,Gonzalo Marinelli,ARQ,37,69,300000
+Independiente Rivadavia,Sheyko Studer,DEF,24,70,900000
+Independiente Rivadavia,Iván Villalba,DEF,31,70,800000
+Independiente Rivadavia,Luciano Abecasis,DEF,36,69,300000
+Independiente Rivadavia,Tobías Ostchega,DEF,28,70,800000
+Independiente Rivadavia,Franco Romero,MED,26,71,1200000
+Independiente Rivadavia,Ezequiel Ham,MED,32,71,1000000
+Independiente Rivadavia,Lautaro Ríos,MED,26,70,900000
+Independiente Rivadavia,Diego Tonetto,MED,37,68,250000
+Independiente Rivadavia,Sebastián Villa,DEL,30,76,4500000
+Independiente Rivadavia,Victorio Ramis,DEL,32,70,700000
+Independiente Rivadavia,Mauricio Asenjo,DEL,32,69,600000
+Independiente Rivadavia,Luis Sequeira,DEL,23,69,900000
+Deportivo Riestra,Ignacio Arce,ARQ,34,72,800000
+Deportivo Riestra,Nahuel Manganelli,ARQ,25,67,400000
+Deportivo Riestra,Nicolás Caro Torres,DEF,31,70,700000
+Deportivo Riestra,Alan Barrionuevo,DEF,29,70,700000
+Deportivo Riestra,Cristian Paz,DEF,31,69,600000
+Deportivo Riestra,Pedro Ramírez,DEF,26,69,700000
+Deportivo Riestra,Jonatan Goitía,MED,32,70,700000
+Deportivo Riestra,Pablo Monje,MED,29,69,600000
+Deportivo Riestra,Milton Celiz,MED,34,70,500000
+Deportivo Riestra,Guillermo Pereira,MED,32,69,500000
+Deportivo Riestra,Jonathan Herrera,DEL,35,71,600000
+Deportivo Riestra,Nicolás Benegas,DEL,30,70,800000
+Deportivo Riestra,Antony Alonso,DEL,28,69,700000
+Deportivo Riestra,Brian Sánchez,DEL,33,69,500000
+Deportivo Madryn,Yair Bonnin,ARQ,35,69,350000
+Deportivo Madryn,Fabricio Hass,ARQ,27,67,300000
+Deportivo Madryn,Facundo Giacopuzzi,DEF,26,69,550000
+Deportivo Madryn,Diego Braghieri,DEF,39,69,250000
+Deportivo Madryn,Mauro Peinipil,DEF,27,69,600000
+Deportivo Madryn,Hernán Zuliani,DEF,23,68,500000
+Deportivo Madryn,Federico Recalde,MED,29,69,550000
+Deportivo Madryn,Bruno Pérez,MED,26,69,600000
+Deportivo Madryn,Nicolás Sánchez,MED,34,68,350000
+Deportivo Madryn,Julián Cosi,MED,24,69,700000
+Deportivo Madryn,Luis Silba,DEL,36,69,350000
+Deportivo Madryn,Brian Ferreyra,DEL,28,70,800000
+Deportivo Madryn,Germán Rivero,DEL,34,68,400000
+Deportivo Madryn,Juan Peinipil,DEL,25,68,500000
+Gimnasia y Esgrima (Mendoza),Lautaro Petruchi,ARQ,28,70,600000
+Gimnasia y Esgrima (Mendoza),Matías Tagliamonte,ARQ,28,69,500000
+Gimnasia y Esgrima (Mendoza),Diego Mondino,DEF,32,69,450000
+Gimnasia y Esgrima (Mendoza),Maximiliano Padilla,DEF,31,69,500000
+Gimnasia y Esgrima (Mendoza),Facundo Nadalín,DEF,29,69,550000
+Gimnasia y Esgrima (Mendoza),Matías Recalde,DEF,26,69,600000
+Gimnasia y Esgrima (Mendoza),Ignacio Antonio,MED,31,70,650000
+Gimnasia y Esgrima (Mendoza),Fermín Antonini,MED,28,69,550000
+Gimnasia y Esgrima (Mendoza),Jeremías Puch,MED,24,69,700000
+Gimnasia y Esgrima (Mendoza),Nazareno Solís,MED,32,70,750000
+Gimnasia y Esgrima (Mendoza),Nicolás Romano,DEL,26,70,850000
+Gimnasia y Esgrima (Mendoza),Luis Silba,DEL,36,68,300000
+Gimnasia y Esgrima (Mendoza),Gastón Espósito,DEL,28,69,550000
+Gimnasia y Esgrima (Mendoza),Aaron Spetale,DEL,26,68,450000
+const CLUBS=["River Plate", "Boca Juniors", "Racing Club", "Independiente", "San Lorenzo", "Estudiantes de La Plata", "Vélez Sarsfield", "Rosario Central", "Talleres de Córdoba", "Huracán", "Argentinos Juniors", "Lanús", "Newell's Old Boys", "Godoy Cruz", "Belgrano", "Defensa y Justicia", "Gimnasia y Esgrima La Plata", "Unión de Santa Fe", "Banfield", "Platense", "Instituto", "Atlético Tucumán", "Tigre", "Barracas Central", "Central Córdoba (SdE)", "Sarmiento (Junín)", "Independiente Rivadavia", "Deportivo Riestra", "Deportivo Madryn", "Gimnasia y Esgrima (Mendoza)"].concat(["Flamengo", "Palmeiras", "Peñarol", "Nacional", "Colo-Colo", "Olimpia", "Atlético Nacional", "LDU Quito", "Alianza Lima", "Bolívar", "São Paulo", "Grêmio", "Santos", "Cerro Porteño", "Millonarios", "U. de Chile", "Defensor Sporting", "Barcelona SC", "Universitario", "The Strongest"]);
+
+const TAC={Equilibrado:[1,1],Ofensivo:[1.25,.82],Defensivo:[.75,1.22],Contragolpe:[.95,1.08],"Posesión":[1.08,1.05]},STY=Object.keys(TAC);
+const FORM={"4-4-2":[1,4,4,2],"4-3-3":[1,4,3,3],"3-5-2":[1,3,5,2],"5-3-2":[1,5,3,2]},POS=["ARQ","DEF","MED","DEL"],MIN=[2,6,6,4];
+
+function hud(){
+  if(!S)return "";
+  const pos=order(S.t).findIndex(r=>r.i==S.club)+1;
+  const fase=S.r<15?"Apertura":"Clausura";
+  return `<div class="topbar"><div class="club-meta"><span class="pill">${fase} · Fecha ${Math.min(S.r+1,29)}/29 · Temp. ${S.year}</span><h1>${CLUBS[S.club]}</h1></div><span class="pill">Posición <b>#${pos||"-"}</b></span></div>
+  <div class="hud">
+    <div class="kpi"><div class="lbl">Presupuesto</div><div class="val">${M(S.cash||0)}</div></div>
+    <div class="kpi"><div class="lbl">Puntos (${fase})</div><div class="val">${(S.t.find(r=>r.i==S.club)||{}).pt||0} pts</div></div>
+    <div class="kpi"><div class="lbl">Anual</div><div class="val">${(S.an.find(r=>r.i==S.club)||{}).pt||0} pts</div></div>
+    <div class="kpi"><div class="lbl">Formación</div><div class="val">${S.form}</div></div>
+  </div>`;
+}
+
+
+const NOM=["Ariel","Bruno","Ciro","Dante","Enzo","Fabio","Gael","Iván","Joel","Lauro","Nahuel","Tobías"],APE=["Acosta","Bianchi","Cabrera","Duarte","Ferreyra","Godoy","Ledesma","Maidana","Ojeda","Peralta","Quiroga","Sosa","Toledo","Vera","Zárate"];
+function rng(s){return()=>(s=(s*16807)%2147483647)/2147483647}
+const SQ=CLUBS.map(()=>[]);
+function build(){SQ.forEach(s=>s.length=0);
+CSV.trim().split(/?
+/).slice(1).forEach(l=>{const [c,n,p,e,m,v]=l.replace(/\*/g,"").split(",");const i=CLUBS.indexOf(c);if(i>=0)SQ[i].push({n,p,e:+e,m:+m,v:+v})});
+SQ.forEach((s,i)=>{const r=rng(i*977+13),base=s.length?68:64+Math.floor(r()*9);POS.forEach((p,k)=>{while(s.filter(x=>x.p==p).length<MIN[k])s.push({n:NOM[r()*12|0]+" "+APE[r()*15|0],p,e:18+(r()*16|0),m:base-4+(r()*8|0),f:1})});s.forEach((x,j)=>{x.id=j;if(x.f&&s.some((y,k)=>k<j&&y.n==x.n))x.n+=" Jr.";if(!x.v)x.v=Math.round(10*1.11**(x.m-68))*1e5})})}
+build();
+const DT=CLUBS.map((c,i)=>({n:NOM[(i*5+2)%12]+" "+APE[(i*7+3)%15],s:STY[(i*3+1)%5]}));
+const RD=(()=>{let a=[...Array(30).keys()],o=[];for(let r=0;r<29;r++){const m=[];for(let i=0;i<15;i++){const p=[a[i],a[29-i]];m.push((r+i)%2?p.reverse():p)}o.push(m);a.splice(1,0,a.pop())}return o})();
+const zero=()=>CLUBS.slice(0,30).map((c,i)=>({i,j:0,g:0,e:0,p:0,f:0,c:0,pt:0}));
+let S=null,L=null,sel=null,view="home",timer=null;
+try{S=JSON.parse(localStorage.getItem("banco3"))}catch(e){}
+const save=()=>{try{localStorage.setItem("banco3",JSON.stringify(S))}catch(e){}};
+function best(t,form){return FORM[form].flatMap((n,k)=>SQ[t].filter(x=>!x.g&&x.p==POS[k]).sort((a,b)=>b.m-a.m).slice(0,n).map(x=>x.id))}
+function side(t,xi,tac,en){const q=[0,0,0,0],form=t==S.club?S.form:"4-4-2";
+ xi.forEach((id,k)=>{const x=SQ[t][id];let slot=0,acc=0;FORM[form].some((n,s)=>(slot=s,(acc+=n)>k));const fit=x.p==POS[slot]||(t==S.club&&knows(x,POS[slot]))?1:(x.p=="ARQ"||slot==0?.5:.88);q[slot]+=x.m*fit*(.7+.3*(en?en[id]??100:100)/100)});
+ const f=FORM[form],cp=t==S.club&&xi.map(i=>SQ[t][i]).find(x=>x.n==S.cap),lead=cp?1+Math.max(0,Math.min(.03,(cp.e-20)*.0025)):1,av=k=>q[k]/f[k]*lead;
+ return{a:(av(3)*.6+av(2)*.4)*(1+(f[3]-2)*.06)*TAC[tac][0],d:(av(1)*.5+av(2)*.2+av(0)*.3)*(1+(f[1]-4)*.05)*TAC[tac][1],tac}}
+function prob(A,B,home){let p=.0145*Math.pow(A.a/B.d,4)*(home?1.12:.92);if(A.tac=="Contragolpe"&&B.tac=="Ofensivo")p*=1.3;if(B.tac=="Posesión")p*=.92;return Math.min(p,.06)}
+function sim(h,a){const sd=t=>t==S.club?side(t,S.xi,S.tac):side(t,best(t,"4-4-2"),DT[t].s),H=sd(h),A=sd(a);let x=0,y=0;for(let m=0;m<90;m++){if(Math.random()<prob(H,A,1))x++;if(Math.random()<prob(A,H))y++}return[x,y]}
+function add(T,h,a,x,y){[[h,x,y],[a,y,x]].forEach(([i,f,c])=>{const r=T[i];r.j++;r.f+=f;r.c+=c;if(f>c){r.g++;r.pt+=3}else if(f==c){r.e++;r.pt++}else r.p++})}
+const mine=()=>RD[S.r].find(m=>m.includes(S.club));
+const order=T=>[...T].sort((a,b)=>b.pt-a.pt||(b.f-b.c)-(a.f-a.c)||b.f-a.f);
+const CUP={CA:["Copa Argentina",[2,8,14,20,26]],LB:["Libertadores",[5,11,17,23]],SA:["Sudamericana",[5,11,17,23]]};
+const RN=n=>({32:"16avos",16:"Octavos",8:"Cuartos",4:"Semifinal",2:"Final"})[n];
+const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function cups(){const str=i=>best(i,"4-4-2").reduce((s,id)=>s+SQ[i][id].m,0),top=[...Array(30).keys()].sort((a,b)=>str(b)-str(a)),mk=a=>({al:a,k:0,log:[]}),ca=mix([...Array(30).keys()]);ca.splice(1,0,-1);ca.splice(3,0,-1);const ext=(f,n)=>[...Array(n).keys()].map(i=>f+i);
+ S.cup={CA:mk(ca),LB:mk(mix([...top.slice(0,6),...ext(30,10)])),SA:mk(mix([...top.slice(6,12),...ext(40,10)]))};S.res={}}
+const due=()=>Object.keys(CUP).find(c=>{const q=S.cup[c],at=CUP[c][1];return q.k<at.length&&S.r>at[q.k]});
+const pairs=a=>Array.from({length:a.length/2},(_,i)=>[a[2*i],a[2*i+1]]);
+function next(){const c=due();if(c)return{c,m:pairs(S.cup[c].al).find(m=>m.includes(S.club)&&!m.includes(-1))};return S.r<29?{m:mine()}:null}
+function start(){const n=next();L={h:n.m[0],a:n.m[1],cup:n.c,m:0,x:0,y:0,log:[],en:{},subs:0,out:[],on:false,xi:[...S.xi]};view="match";render()}
+function playCup(c,mine_){const q=S.cup[c],nm=RN(q.al.length),win=[],log=[];
+ pairs(q.al).forEach(([h,a])=>{if(h<0||a<0){win.push(h<0?a:h);return}const me=h==S.club||a==S.club,[x,y]=me&&mine_?mine_:sim(h,a),pen=x==y,w=x>y||(pen&&Math.random()<.5)?h:a;win.push(w);
+  const s=`${CLUBS[h]} ${x}-${y} ${CLUBS[a]}${pen?` (pasa ${CLUBS[w]} por penales)`:""}`;log.push(s);if(me)S.res[c+q.k]=s});
+ q.log.push([nm,log]);q.al=win;q.k++}
+function playLeague(mine_){RD[S.r].forEach(([h,a])=>{const me=h==S.club||a==S.club,[x,y]=me&&mine_?mine_:sim(h,a);add(S.t,h,a,x,y);add(S.an,h,a,x,y);if(me)S.res["L"+S.r]=`${CLUBS[h]} ${x}-${y} ${CLUBS[a]}`});S.r++;offer();progress();
+ if(S.r==15){S.champ="Campeón del Apertura: "+CLUBS[order(S.t)[0].i];S.t=zero()}
+ if(S.r==29)S.champ+=". Campeón del Clausura: "+CLUBS[order(S.t)[0].i]+". Campeón de Liga: "+CLUBS[order(S.an)[0].i]}
+function quick(){const c=due();c?playCup(c):playLeague();save();render()}
+const who=(t,ids)=>{const c=ids.flatMap(i=>{const x=SQ[t][i];return Array(POS.indexOf(x.p)**2).fill(x.n)});return c[Math.random()*c.length|0]||"un jugador"};
+function tick(){const rival=L.h==S.club?L.a:L.h,rx=best(rival,"4-4-2");L.m++;
+ S.xi.forEach(i=>L.en[i]=(L.en[i]??100)-(SQ[S.club][i].e>31?.45:.3)*(S.tac=="Ofensivo"?1.2:1));
+ const me=side(S.club,S.xi,S.tac,L.en),op=side(rival,rx,DT[rival].s);
+ [L.h,L.a].forEach((t,k)=>{const mio=t==S.club,A=mio?me:op,B=mio?op:me,n=who(t,mio?S.xi:rx),p=prob(A,B,k==0);
+  if(Math.random()<p){k?L.y++:L.x++;L.log.unshift(`${L.m}' ¡Gol de ${CLUBS[t]}! ${n}`)}
+  else if(Math.random()<p*3)L.log.unshift(`${L.m}' ${n} (${CLUBS[t]}) ${["le pega desde afuera y se va","obliga al arquero a volar","cabecea al palo","no llega a empujarla"][Math.random()*4|0]}`)});
+ [L.h,L.a].forEach((tm,k)=>{const mio=tm==S.club,r=Math.random();if(r>=.008)return;const pen=r<.002,x=mio?taker(pen?S.pk:S.fk):SQ[tm][rx[10]],ok=Math.random()<(pen?.76:.07)+(x.m-75)*.006;if(ok){k?L.y++:L.x++}L.log.unshift(`${L.m}' ${pen?"Penal":"Tiro libre"} para ${CLUBS[tm]}: ${x.n} ${ok?"¡Gol!":pen?"lo erra":"no la mete"}`)});
+ if(L.m==45)L.log.unshift("Entretiempo");
+ if(L.m>=90)finish();render()}
+function finish(){clearInterval(timer);L.on=false;L.end=true;S.xi=L.xi;L.cup?playCup(L.cup,[L.x,L.y]):playLeague([L.x,L.y]);
+ if(L.cup&&L.x==L.y)L.log.unshift(S.res[L.cup+(S.cup[L.cup].k-1)]);save()}
+function play(){L.on=!L.on;clearInterval(timer);if(L.on){sel=null;timer=setInterval(tick,450)}render()}
+function pick(id){const inXI=S.xi.includes(id);if(sel===null||S.xi.includes(sel)==inXI){sel=sel===id?null:id;return render()}
+ const out=inXI?id:sel,inn=inXI?sel:id;sel=null;
+ if(L&&!L.end&&L.m>0){if(L.subs>=5||L.out.includes(inn))return render();L.subs++;L.out.push(out);L.log.unshift(`${L.m}' Cambio: entra ${SQ[S.club][inn].n}, sale ${SQ[S.club][out].n}`)}
+ S.xi[S.xi.indexOf(out)]=inn;save();render()}
+const knows=(x,p)=>((S.alt||{})[x.n]||[]).includes(p);
+const slots=()=>FORM[S.form].flatMap((n,k)=>Array(n).fill(POS[k]));
+const taker=n=>{const xi=S.xi.map(i=>SQ[S.club][i]);return xi.find(x=>x.n==n)||[...xi].sort((a,b)=>(b.p!="ARQ")-(a.p!="ARQ")||b.m-a.m)[0]};
+function squad(){const row=(id,k)=>{const x=SQ[S.club][id],en=L&&!L.end?" · "+Math.round(L.en[id]??100)+"%":"",sl=k==null?null:slots()[k],off=sl&&sl!=x.p&&!knows(x,sl),marks=(x.n==S.cap?" (C)":"")+(x.n==S.pk?" (penales)":"")+(x.n==S.fk?" (libres)":"");
+ return`<button class="p ${sel===id?"s":""} ${off?"off":""}" onclick="pick(${id})" ${L&&L.out.includes(id)&&!L.end?"disabled":""}><span>${sl?`<span class="pill"><b>${sl}</b></span> `:`<span class="pill">${x.p}</span> `}<b>${x.n}</b>${marks}<br><small>${x.e} años · ${[x.p,...(S.alt[x.n]||[])].join("/")}${x.f?" · prueba":""}</small>${off?`<br><span class="tag">⚠ Fuera de posición</span>`:""}</span><span class="ovr">${x.m}${en}</span></button>`};
+ const bench=SQ[S.club].filter(x=>!x.g&&!S.xi.includes(x.id)).sort((a,b)=>POS.indexOf(a.p)-POS.indexOf(b.p)||b.m-a.m);
+ return`<p><small>Tocá un titular y después un suplente para cambiarlos.</small></p><div class="g"><div><h2>Titulares</h2>${S.xi.map(row).join("")}</div><div><h2>Suplentes</h2>${bench.map(x=>row(x.id)).join("")}</div></div>`}
+let tp="",tpos="MED";
+const speed=e=>e<=21?14:e<=24?10:e<=28?7:e<=31?4:2;
+function train(){const x=have(S.club).find(x=>x.n==tp);if(!x||x.p=="ARQ"||x.p==tpos||knows(x,tpos)||Object.keys(S.tr).length>=3)return;S.tr[x.n]={p:tpos,v:0};tp="";save();render()}
+function progress(){for(const n in S.tr){const x=have(S.club).find(x=>x.n==n),q=S.tr[n];if(!x){delete S.tr[n];continue}q.v+=speed(x.e);if(q.v>=100){(S.alt[n]=S.alt[n]||[]).push(q.p);delete S.tr[n]}}}
+function extras(){const all=have(S.club),sel_=(k,label)=>`<p>${label}<br><select aria-label="${label}" onchange="S.${k}=this.value;save();render()"><option value="">Automático</option>${all.map(x=>`<option ${x.n==S[k]?"selected":""}>${x.n}</option>`).join("")}</select></p>`,cur=all.find(x=>x.n==tp);
+ return`<h2>Capitán y pelota parada</h2>${sel_("cap","Capitán")}${sel_("pk","Penales")}${sel_("fk","Tiros libres")}<h2>Entrenar posición</h2>${Object.entries(S.tr).map(([n,q])=>`<div class="ev">${n} a ${q.p}: ${q.v}%<br><progress max="100" value="${q.v}" style="width:100%"></progress></div>`).join("")}<p><select aria-label="Jugador" onchange="tp=this.value;render()"><option value="">Elegí un jugador</option>${all.filter(x=>x.p!="ARQ"&&!S.tr[x.n]).map(x=>`<option value="${x.n}" ${x.n==tp?"selected":""}>${x.n} (${x.p}, ${x.e})</option>`).join("")}</select> <select aria-label="Nueva posición" onchange="tpos=this.value;render()">${POS.slice(1).map(p=>`<option ${p==tpos?"selected":""}>${p}</option>`).join("")}</select> <button onclick="train()">Entrenar</button></p>${cur?`<p><small>Tardaría unas ${Math.ceil(100/speed(cur.e))} fechas de liga.</small></p>`:""}<p><small>Hasta 3 jugadores a la vez.</small></p>`}
+const opts=(o,v)=>Object.keys(o).map(k=>`<option ${k==v?"selected":""}>${k}</option>`).join("");
+function setF(v){S.form=v;const rest=[...S.xi],xi=FORM[v].flatMap((n,k)=>Array(n).fill(POS[k])).map(p=>{const i=rest.findIndex(id=>SQ[S.club][id].p==p);return i<0?null:rest.splice(i,1)[0]});xi.forEach((id,k)=>{if(id!=null)return;const s=FORM[v].flatMap((n,j)=>Array(n).fill(POS[j]))[k],i=rest.findIndex(r=>knows(SQ[S.club][r],s));if(i>=0)xi[k]=rest.splice(i,1)[0]});S.xi=xi.map(id=>id??rest.shift());sel=null;save();render()}
+function setT(v){S.tac=v;save();render()}
+function choose(i){S={club:i,r:0,form:"4-4-2",tac:"Equilibrado",t:zero(),an:zero(),champ:""};build();money();S.dv=9;S.alt={};S.tr={};S.year=2027;S.hist=[];cups();S.xi=best(i,S.form);save();render()}
+let ask=false;
+function reset(){if(!ask){ask=true;return render()}ask=false;S=L=null;view="home";build();try{localStorage.removeItem("banco3")}catch(e){}render()}
+function go(v){view=v;if(v!="match")L=null;sel=null;render()}
+function table(T){return`<div class="w"><table><tr><th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>DG</th><th>Pts</th></tr>${order(T).map((r,k)=>`<tr class="${r.i==S.club?"me":""}"><td>${k+1}</td><td>${CLUBS[r.i]}</td><td>${r.j}</td><td>${r.g}</td><td>${r.e}</td><td>${r.p}</td><td>${r.f-r.c}</td><td>${r.pt}</td></tr>`).join("")}</table></div>`}
+let tb="";
+const minus=(A,B)=>A.map((r,i)=>Object.fromEntries(Object.keys(r).map(k=>[k,k=="i"?r.i:r[k]-B[i][k]])));
+function tables(){const cur=S.r<15?"Apertura":"Clausura",v=tb||cur,T=v=="Anual"?S.an:v==cur?S.t:v=="Apertura"?minus(S.an,S.t):zero();
+ return`<h1>Tablas</h1><p>${["Apertura","Clausura","Anual","Historial"].map(n=>`<button class="${n==v?"on":""}" onclick="tb='${n}';render()">${n}</button>`).join("")}</p>${v=="Historial"?(S.hist.map(h=>`<details class="ev"><summary>Temporada ${h.y}</summary><p>${h.champ}</p>${table(h.an)}</details>`).reverse().join("")||"<p>Acá van a quedar las temporadas terminadas.</p>"):table(T)}`}
+let cf="todo";
+function calendar(){
+  const card=(badge,fase,title,sub,cls,extra="")=>`<div class="cal-card ${cls}"><div class="cal-top"><span>${badge}</span><span>${fase}</span></div><div class="cal-match">${title}</div><div class="cal-res">${sub}</div>${extra}</div>`;
+  let items=[];
+  for(let i=0;i<29;i++){
+    const fase=i<15?"Apertura":"Clausura";
+    if(cf==="ap"&&i>=15)continue;
+    if(cf==="cl"&&i<15)continue;
+    if(cf==="copas"){}else{
+      const m=RD[i].find(m=>m.includes(S.club));
+      const played=S.res["L"+i];
+      const isNext=!played&&i===S.r;
+      const rival=m[0]==S.club?CLUBS[m[1]]:CLUBS[m[0]];
+      const loc=m[0]==S.club?"Local":"Visitante";
+      items.push(card(`Fecha ${i+1}`,fase,`${loc} vs ${rival}`,played?played:(isNext?"Próximo partido":"Pendiente"),played?"done":(isNext?"next":"")));
+    }
+    for(const c in CUP){
+      const k=CUP[c][1].indexOf(i);if(k<0)continue;
+      if(cf==="ap"||cf==="cl")continue;
+      const q=S.cup[c],done=q.log[k],res=S.res[c+k];
+      items.push(card(CUP[c][0],done?done[0]:RN(c=="CA"?32>>k:16>>k),done?"Ronda disputada":"Cruce eliminatorio",res||(done?"Jugada":"Pendiente"),done?"done cup":"cup",done?`<details style="margin-top:4px"><summary style="font-size:11px;cursor:pointer">Resultados</summary><div style="font-size:11px;color:var(--mut)">${done[1].join("<br>")}</div></details>`:""));
+    }
+  }
+  return `<h1>Calendario ${S.year}</h1>
+  <div class="cal-tabs">${[["todo","Todo"],["ap","Apertura"],["cl","Clausura"],["copas","Copas"]].map(([v,n])=>`<button class="${cf==v?"on":""}" onclick="cf='${v}';render()">${n}</button>`).join("")}</div>
+  <div class="cal-grid">${items.join("")}</div>`;
+}
+function newSeason(){S.hist.push({y:S.year,champ:S.champ+". "+Object.keys(CUP).map(c=>CUP[c][0]+": "+CLUBS[S.cup[c].al[0]]).join(", "),an:S.an});S.year++;S.r=0;S.t=zero();S.an=zero();S.champ="";S.of=null;cups();tb="";save();render()}
+const nav=()=>`<nav>${[["home","Club"],["cal","Calendario"],["tab","Tablas"],["mk","Mercado"+(S.of?" (1)":"")]].map(([v,n])=>`<button class="${view==v?"on":""}" onclick="go('${v}')">${n}</button>`).join("")}</nav>`;
+function render(){const el=document.getElementById("app");try{
+ if(!S)return el.innerHTML=`<div class="topbar"><div class="club-meta"><span class="pill">LIGA PROFESIONAL · 30 EQUIPOS</span><h1>El Banco — Manager</h1><small>Elegí tu club para iniciar la temporada 2027</small></div></div><div class="panel"><div class="club-grid">${CLUBS.slice(0,30).map((c,i)=>({c,i})).sort((a,b)=>a.c.localeCompare(b.c,"es")).map(({c,i})=>`<button class="club-btn" onclick="choose(${i})">${c}</button>`).join("")}</div></div>`;
+ if(view=="match"){const r=L.h==S.club?L.a:L.h;
+  el.innerHTML=`<div class="score">${CLUBS[L.h]} ${L.x} - ${L.y} ${CLUBS[L.a]}<br><small>${L.cup?CUP[L.cup][0]+", ":""}${L.end?"Final":L.m+"'"} | DT rival: ${DT[r].n} (${DT[r].s})</small></div><p>${L.end?`<button class="go" onclick="go('home')">Continuar</button>`:`<button class="go" onclick="play()">${L.on?"Pausar y hacer cambios":L.m?"Seguir":"Empezar partido"}</button> <select onchange="setT(this.value)" aria-label="Táctica">${opts(TAC,S.tac)}</select> Cambios: ${L.subs}/5`}</p><div class="log">${L.log.map(l=>`<div>${l}</div>`).join("")||"Los equipos están en la cancha."}</div>${L.on||L.end?"":squad()}`;return}
+ let body;
+ if(view=="mk")body=market();else if(view=="tab")body=tables();else if(view=="cal")body=calendar();else{const n=next();
+  const head=!n?`<p>Temporada ${S.year} terminada.</p><button class="go" onclick="newSeason()">Empezar temporada ${S.year+1}</button>`:`<p>${n.c?CUP[n.c][0]+", "+RN(S.cup[n.c].al.length):`Fecha ${S.r+1}, ${S.r<15?"Apertura":"Clausura"}`}<br><b>${n.m?CLUBS[n.m[0]]+" vs "+CLUBS[n.m[1]]:"Tu club no juega esta fecha"}</b></p>${n.m?`<button class="go" onclick="start()">Jugar partido</button>`:""}<button onclick="quick()">Simular</button>`;
+  body=`${hud()}${S.champ?`<p><b>${S.champ}</b></p>`:""}${(()=>{const xi=(S.xi||[]).map(i=>SQ[S.club]&&SQ[S.club][i]).filter(Boolean);const gks=xi.filter(x=>x.p=="ARQ").length;return (xi.length!==11||gks!==1)?`<div class="warn">⚠ Revisá tu 11: tenés ${xi.length}/11 titulares y ${gks} arquero${gks===1?"":"s"}.</div>`:""})()}${head}<p><select onchange="setF(this.value)" aria-label="Formación">${opts(FORM,S.form)}</select> <select onchange="setT(this.value)" aria-label="Táctica">${opts(TAC,S.tac)}</select></p>${squad()}${extras()}<div class="row-actions"><button onclick="reset()">${ask?"Confirmar: borrar partida":"Nueva partida"}</button><button onclick="exportSave()">Exportar JSON</button><label><input type="file" accept=".json" style="display:none" onchange="importSave(event)"><span class="file-btn">Importar JSON</span></label></div>`}
+ el.innerHTML=body+nav()}catch(err){el.innerHTML=`<div class='warn'>Error al renderizar: ${err.message}</div>`}}
+const M=v=>"US$ "+(v/1e6).toFixed(1).replace(".",",")+" M";
+const open_=()=>S.r<3||(S.r>=15&&S.r<18);
+const have=t=>SQ[t].filter(x=>!x.g);
+const canLose=(t,x)=>have(t).filter(y=>y.p==x.p).length>MIN[POS.indexOf(x.p)];
+function move(from,n,to){const x=have(from).find(y=>y.n==n);if(!x)return;x.g=1;SQ[to].push({...x,g:0,id:SQ[to].length});
+ if(S&&from==S.club){const k=S.xi.indexOf(x.id);if(k>=0){const r=have(from).filter(y=>!S.xi.includes(y.id)).sort((a,b)=>(b.p==x.p)-(a.p==x.p)||b.m-a.m)[0];S.xi[k]=r.id}}}
+function deal(from,n,to){move(from,n,to);S.mv.push([from,n,to])}
+function money(){S.mv=[];S.of=null;S.cash=Math.max(3e6,Math.round(have(S.club).reduce((a,x)=>a+x.v,0)*.2/1e5)*1e5)}
+const price=(t,x)=>Math.round(x.v*(best(t,"4-4-2").includes(x.id)?1.5:1.15)/1e5)*1e5;
+const bid=x=>Math.round(x.v*(.75+rng([...x.n].reduce((a,c)=>a+c.charCodeAt(0),S.r*31+7))()*.4)/1e5)*1e5;
+function offer(){S.of=null;if(!open_()||Math.random()>.7)return;const c=have(S.club).filter(x=>canLose(S.club,x)).sort((a,b)=>b.m-a.m).slice(0,8),x=c[Math.random()*c.length|0];if(!x)return;let to=Math.random()*30|0;if(to==S.club)to=(to+1)%30;S.of={n:x.n,to,v:Math.round(x.v*(1+Math.random()*.6)/1e5)*1e5}}
+let conf="",fp="TODOS",fc=-1,fmax=0,fsort="media",msg="";
+function buy(t,id){const x=SQ[t][id],c=price(t,x);conf="";if(!open_()||c>S.cash||have(S.club).length>=45)return;S.cash-=c;deal(t,x.n,S.club);msg=`✅ Fichaje confirmado: ${x.n} (${x.p}, ${x.m}) por ${M(c)}`;save();render()}
+function sell(n,to,v){conf="";const x=have(S.club).find(y=>y.n==n);S.of=null;if(x&&open_()&&canLose(S.club,x)){S.cash+=v;deal(S.club,n,to);msg=`💰 Venta cerrada: ${n} a ${CLUBS[to]} por ${M(v)}`}save();render()}
+function step(k,f){if(conf==k)return f();conf=k;render()}
+function market(){
+  const o=open_(),ventana=o?(S.r<3?`Ventana abierta (cierra en fecha 3)`:`Ventana abierta (cierra en fecha 18)`):(S.r<15?"Cerrado — reabre en Fecha 16":"Cerrado hasta la próxima temporada");
+  const head=`<div class="topbar"><div class="club-meta"><span class="pill">${ventana}</span><h1>Mercado de pases</h1></div><span class="pill">Presupuesto <b>${M(S.cash)}</b></span></div>${msg?`<div class="mk-toast">${msg}</div>`:""}`;
+  if(!o)return head+`<div class="panel"><small>Durante el mercado vas a poder filtrar jugadores por posición, club y presupuesto, además de recibir ofertas por tus figuras.</small></div>`;
+  const of=S.of?`<div class="mk-offer"><div><span class="pill">Oferta entrante</span><br><b>${CLUBS[S.of.to]}</b> ofrece <b>${M(S.of.v)}</b> por <b>${S.of.n}</b>.</div><div class="controls"><button class="ok" onclick="sell(S.of.n,S.of.to,S.of.v)">Aceptar</button><button onclick="S.of=null;save();render()">Rechazar</button></div></div>`:"";
+  const list=CLUBS.flatMap((c,t)=>t>29||t==S.club||(fc>=0&&fc!=t)?[]:have(t).filter(x=>(fp=="TODOS"||x.p==fp)&&canLose(t,x)).map(x=>({t,x,c:price(t,x)}))).filter(it=>!fmax||it.c<=S.cash);
+  list.sort((a,b)=>fsort=="media"?b.x.m-a.x.m:fsort=="precio"?a.c-b.c:a.x.e-b.x.e);
+  const buys=list.slice(0,24).map(({t,x,c})=>{
+    const cant=c>S.cash||have(S.club).length>=45,k=`b${t}-${x.id}`;
+    return `<div class="mk-card"><div class="mk-meta"><div><span class="pill">${x.p}</span> <b>${x.n}</b></div><div class="mk-sub">${CLUBS[t]} · ${x.e} años · Media <b>${x.m}</b></div></div><div class="mk-price"><span style="font-size:13px;font-weight:700">${M(c)}</span><button class="${conf==k?"ok":"go"}" style="min-height:34px;padding:5px 10px;font-size:13px" ${cant?"disabled":""} onclick="step('${k}',()=>buy(${t},${x.id}))">${conf==k?"Confirmar":"Fichar"}</button></div></div>`;
+  }).join("");
+  const sells=have(S.club).filter(x=>canLose(S.club,x)).sort((a,b)=>b.v-a.v).map((x,idx)=>{
+    const to=(S.club+1+idx)%30,k='s_'+encodeURIComponent(x.n),v=bid(x);
+    return `<div class="mk-card"><div class="mk-meta"><div><span class="pill">${x.p}</span> <b>${x.n}</b></div><div class="mk-sub">Interés: ${CLUBS[to]} · ${x.e} años · Media <b>${x.m}</b></div></div><div class="mk-price"><span style="font-size:13px;font-weight:700">${M(v)}</span><button class="${conf==k?"ok":""}" style="min-height:34px;padding:5px 10px;font-size:13px" onclick="step('${k}',()=>sell(decodeURIComponent('${encodeURIComponent(x.n)}'),${to},${v}))">${conf==k?"Confirmar":"Vender"}</button></div></div>`;
+  }).join("");
+  return head+of+`<div class="g"><div class="panel"><h2>Comprar jugadores</h2><div class="mk-bar"><select aria-label="Posición" onchange="fp=this.value;render()"><option value="TODOS" ${fp=="TODOS"?"selected":""}>Todas las pos.</option>${POS.map(p=>`<option ${p==fp?"selected":""}>${p}</option>`).join("")}</select><select aria-label="Orden" onchange="fsort=this.value;render()"><option value="media" ${fsort=="media"?"selected":""}>Mejor media</option><option value="precio" ${fsort=="precio"?"selected":""}>Más barato</option><option value="edad" ${fsort=="edad"?"selected":""}>Más joven</option></select><select aria-label="Club" onchange="fc=+this.value;render()"><option value="-1">Todos los clubes</option>${CLUBS.map((c,i)=>i==S.club||i>29?"":`<option value="${i}" ${i==fc?"selected":""}>${c}</option>`).join("")}</select><button class="${fmax?"on":""}" onclick="fmax=fmax?0:1;render()" style="min-height:42px;padding:6px 10px;font-size:13px">Solo alcanzables</button></div>${buys||"<small>No hay jugadores que coincidan con el filtro.</small>"}</div><div class="panel"><h2>Vender del plantel</h2>${sells||"<small>No podés vender sin quedarte corto de jugadores.</small>"}</div></div>`;
+}
+if(S&&(typeof S.club!=='number'||S.club<0||S.club>=30)){S=null;try{localStorage.removeItem('banco3')}catch(e){}}if(S){if(S.dv!=9){S.dv=9;S.xi=best(S.club,S.form||"4-4-2")}S.alt=S.alt||{};S.tr=S.tr||{};if(!S.cup){S.year=2027;S.hist=[];cups()}if(!S.mv)money();else S.mv.forEach(m=>move(...m));if(!Array.isArray(S.xi)||S.xi.length!==11||S.xi.some(i=>!SQ[S.club][i]||SQ[S.club][i].g))S.xi=best(S.club,S.form||"4-4-2")}
+render();
+
+
+function exportSave(){if(!S)return;const b=new Blob([JSON.stringify(S,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="el-banco-partida.json";a.click();URL.revokeObjectURL(a.href)}
+function importSave(ev){const f=ev.target.files&&ev.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(typeof d.club==="number"&&d.t){S=d;save();build();if(S.mv)S.mv.forEach(m=>move(...m));render()}}catch(e){alert("Archivo de partida inválido.")}};r.readAsText(f)}
+
+
+
+</script></body></html>
