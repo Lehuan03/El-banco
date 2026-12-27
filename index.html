@@ -569,9 +569,7 @@ const NOM=["Ariel","Bruno","Ciro","Dante","Enzo","Fabio","Gael","Iván","Joel","
 function rng(s){return()=>(s=(s*16807)%2147483647)/2147483647}
 const SQ=CLUBS.map(()=>[]);
 function build(){SQ.forEach(s=>s.length=0);
-CSV.trim().split(/
-?
-/).slice(1).forEach(l=>{const [c,n,p,e,m,v]=l.replace(/\*/g,"").split(",");const i=CLUBS.indexOf(c);if(i>=0)SQ[i].push({n,p,e:+e,m:+m,v:+v})});
+CSV.trim().split(/\r?\n/).slice(1).forEach(l=>{const [c,n,p,e,m,v]=l.replace(/\*/g,"").split(",");const i=CLUBS.indexOf(c);if(i>=0)SQ[i].push({n,p,e:+e,m:+m,v:+v})});
 SQ.forEach((s,i)=>{const r=rng(i*977+13),base=s.length?68:64+Math.floor(r()*9);POS.forEach((p,k)=>{while(s.filter(x=>x.p==p).length<MIN[k])s.push({n:NOM[r()*12|0]+" "+APE[r()*15|0],p,e:18+(r()*16|0),m:base-4+(r()*8|0),f:1})});s.forEach((x,j)=>{x.id=j;if(x.f&&s.some((y,k)=>k<j&&y.n==x.n))x.n+=" Jr.";if(!x.v)x.v=Math.round(10*1.11**(x.m-68))*1e5})})}
 build();
 const DT=CLUBS.map((c,i)=>({n:NOM[(i*5+2)%12]+" "+APE[(i*7+3)%15],s:STY[(i*3+1)%5]}));
