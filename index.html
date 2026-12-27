@@ -555,13 +555,13 @@ function hud(){
   if(!S)return "";
   const pos=order(S.t).findIndex(r=>r.i==S.club)+1;
   const fase=S.r<15?"Apertura":"Clausura";
-  return `<div class="topbar"><div class="club-meta"><span class="pill">${fase} · Fecha ${Math.min(S.r+1,29)}/29 · Temp. ${S.year}</span><h1>${CLUBS[S.club]}</h1></div><span class="pill">Posición <b>#${pos||"-"}</b></span></div>
-  <div class="hud">
-    <div class="kpi"><div class="lbl">Presupuesto</div><div class="val">${M(S.cash||0)}</div></div>
-    <div class="kpi"><div class="lbl">Puntos (${fase})</div><div class="val">${(S.t.find(r=>r.i==S.club)||{}).pt||0} pts</div></div>
-    <div class="kpi"><div class="lbl">Anual</div><div class="val">${(S.an.find(r=>r.i==S.club)||{}).pt||0} pts</div></div>
-    <div class="kpi"><div class="lbl">Formación</div><div class="val">${S.form}</div></div>
-  </div>`;
+  return '<div class="topbar"><div class="club-meta"><span class="pill">'+fase+' · Fecha '+Math.min(S.r+1,29)+'/29 · Temp. '+S.year+'</span><h1>'+CLUBS[S.club]+'</h1></div><span class="pill">Posición <b>'+(pos||"-")+'</b></span></div>'+
+  '<div class="hud">'+
+    '<div class="kpi"><div class="lbl">Presupuesto</div><div class="val">'+M(S.cash||0)+'</div></div>'+
+    '<div class="kpi"><div class="lbl">Puntos ('+fase+')</div><div class="val">'+((S.t.find(r=>r.i==S.club)||{}).pt||0)+' pts</div></div>'+
+    '<div class="kpi"><div class="lbl">Anual</div><div class="val">'+((S.an.find(r=>r.i==S.club)||{}).pt||0)+' pts</div></div>'+
+    '<div class="kpi"><div class="lbl">Formación</div><div class="val">'+S.form+'</div></div>'+
+  '</div>';
 }
 
 
@@ -569,7 +569,8 @@ const NOM=["Ariel","Bruno","Ciro","Dante","Enzo","Fabio","Gael","Iván","Joel","
 function rng(s){return()=>(s=(s*16807)%2147483647)/2147483647}
 const SQ=CLUBS.map(()=>[]);
 function build(){SQ.forEach(s=>s.length=0);
-CSV.trim().split(/?
+CSV.trim().split(/
+?
 /).slice(1).forEach(l=>{const [c,n,p,e,m,v]=l.replace(/\*/g,"").split(",");const i=CLUBS.indexOf(c);if(i>=0)SQ[i].push({n,p,e:+e,m:+m,v:+v})});
 SQ.forEach((s,i)=>{const r=rng(i*977+13),base=s.length?68:64+Math.floor(r()*9);POS.forEach((p,k)=>{while(s.filter(x=>x.p==p).length<MIN[k])s.push({n:NOM[r()*12|0]+" "+APE[r()*15|0],p,e:18+(r()*16|0),m:base-4+(r()*8|0),f:1})});s.forEach((x,j)=>{x.id=j;if(x.f&&s.some((y,k)=>k<j&&y.n==x.n))x.n+=" Jr.";if(!x.v)x.v=Math.round(10*1.11**(x.m-68))*1e5})})}
 build();
