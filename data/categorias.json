@@ -1,1 +1,25 @@
-
+[
+  {
+    "id": "primera",
+    "nombre": "Liga Profesional",
+    "archivo": "./data/primera.json",
+    "equipos": [
+      "River Plate", "Boca Juniors", "Racing Club", "Independiente", "San Lorenzo",
+      "Estudiantes de La Plata", "Vélez Sarsfield", "Rosario Central", "Talleres de Córdoba",
+      "Huracán", "Argentinos Juniors", "Lanús", "Newell's Old Boys", "Godoy Cruz",
+      "Belgrano", "Defensa y Justicia", "Gimnasia y Esgrima La Plata", "Unión de Santa Fe",
+      "Banfield", "Platense", "Instituto", "Atlético Tucumán", "Tigre",
+      "Barracas Central", "Central Córdoba (SdE)", "Sarmiento (Junín)",
+      "Independiente Rivadavia", "Deportivo Riestra", "Deportivo Madryn",
+      "Gimnasia y Esgrima (Mendoza)"
+    ]
+  },
+  {
+    "id": "nacional",
+    "nombre": "Primera Nacional (prueba)",
+    "archivo": "./data/nacional.json",
+    "equipos": [
+      "Chacarita", "Quilmes", "Colón", "San Martín (T)", "Nueva Chicago", "Ferro"
+    ]
+  }
+]
