@@ -1,3610 +1,5866 @@
 [
-  {
-    "equipo": "River Plate",
-    "jugador": "Santiago Beltrán",
-    "posicion": "ARQ",
-    "edad": 21,
-    "media": 74,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Ezequiel Centurión",
-    "posicion": "ARQ",
-    "edad": 29,
-    "media": 73,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Nicolás Otamendi",
-    "posicion": "DEF",
-    "edad": 38,
-    "media": 81,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Gonzalo Montiel",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 82,
-    "valor_usd": 9000000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Lucas Martínez Quarta",
-    "posicion": "DEF",
-    "edad": 30,
-    "media": 81,
-    "valor_usd": 8500000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Marcos Acuña",
-    "posicion": "DEF",
-    "edad": 34,
-    "media": 79,
-    "valor_usd": 3000000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Francisco Ortega",
-    "posicion": "DEF",
-    "edad": 27,
-    "media": 75,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Giovanni González",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 74,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Thiago Almada",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 85,
-    "valor_usd": 22000000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Lucas Beltrán",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 80,
-    "valor_usd": 12000000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Tomás Galván",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 76,
-    "valor_usd": 4000000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Aníbal Moreno",
-    "posicion": "MED",
-    "edad": 27,
-    "media": 80,
-    "valor_usd": 10000000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Fausto Vera",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 78,
-    "valor_usd": 6500000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Ángel Correa",
-    "posicion": "DEL",
-    "edad": 31,
-    "media": 83,
-    "valor_usd": 14000000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Sebastián Driussi",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 80,
-    "valor_usd": 7000000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Rafael Borré",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 79,
-    "valor_usd": 6500000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Agustín Ruberto",
-    "posicion": "DEL",
-    "edad": 20,
-    "media": 74,
-    "valor_usd": 5000000
-  },
-  {
-    "equipo": "River Plate",
-    "jugador": "Lautaro Pereyra",
-    "posicion": "DEL",
-    "edad": 18,
-    "media": 68,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Álvaro Montero",
-    "posicion": "ARQ",
-    "edad": 31,
-    "media": 76,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Agustín Marchesín",
-    "posicion": "ARQ",
-    "edad": 38,
-    "media": 76,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Leandro Brey",
-    "posicion": "ARQ",
-    "edad": 24,
-    "media": 75,
-    "valor_usd": 4500000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Javier García",
-    "posicion": "ARQ",
-    "edad": 39,
-    "media": 67,
-    "valor_usd": 150000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Malcom Braida",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 74,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Nicolás Figal",
-    "posicion": "DEF",
-    "edad": 32,
-    "media": 75,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Dylan Gorosito",
-    "posicion": "DEF",
-    "edad": 20,
-    "media": 69,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Matías Satas",
-    "posicion": "DEF",
-    "edad": 18,
-    "media": 66,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Milton Delgado",
-    "posicion": "MED",
-    "edad": 21,
-    "media": 76,
-    "valor_usd": 6000000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Leandro Paredes",
-    "posicion": "MED",
-    "edad": 32,
-    "media": 84,
-    "valor_usd": 12000000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Tomás Aranda",
-    "posicion": "MED",
-    "edad": 19,
-    "media": 68,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Tomás Belmonte",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 74,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Milton Giménez",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 76,
-    "valor_usd": 4500000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Exequiel Zeballos",
-    "posicion": "DEL",
-    "edad": 24,
-    "media": 78,
-    "valor_usd": 8500000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Kevin Zenón",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 79,
-    "valor_usd": 9500000
-  },
-  {
-    "equipo": "Boca Juniors",
-    "jugador": "Gonzalo Gelini",
-    "posicion": "DEL",
-    "edad": 20,
-    "media": 70,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Facundo Cambeses",
-    "posicion": "ARQ",
-    "edad": 29,
-    "media": 78,
-    "valor_usd": 4500000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Thiago De Bellis",
-    "posicion": "ARQ",
-    "edad": 21,
-    "media": 67,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Francisco Gómez",
-    "posicion": "ARQ",
-    "edad": 22,
-    "media": 67,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Matías Tagliamonte",
-    "posicion": "ARQ",
-    "edad": 28,
-    "media": 73,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Juan Barinaga",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 75,
-    "valor_usd": 3000000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Ezequiel Cannavo",
-    "posicion": "DEF",
-    "edad": 24,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Nazareno Colombo",
-    "posicion": "DEF",
-    "edad": 27,
-    "media": 76,
-    "valor_usd": 3800000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Marco Di Cesare",
-    "posicion": "DEF",
-    "edad": 24,
-    "media": 78,
-    "valor_usd": 6500000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Gonzalo Escudero",
-    "posicion": "DEF",
-    "edad": 19,
-    "media": 70,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Alfonso Espino",
-    "posicion": "DEF",
-    "edad": 34,
-    "media": 72,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Mateo Martínez",
-    "posicion": "DEF",
-    "edad": 18,
-    "media": 67,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Matías Pérez",
-    "posicion": "DEF",
-    "edad": 27,
-    "media": 73,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Matías Kranevitter",
-    "posicion": "MED",
-    "edad": 33,
-    "media": 75,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Alan Forneris",
-    "posicion": "MED",
-    "edad": 21,
-    "media": 71,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Matko Miljevic",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 75,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Ulises Ortegoza",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 75,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Gastón Lodico",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 74,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Adrián Fernández",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 73,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Leonel Pérez",
-    "posicion": "MED",
-    "edad": 22,
-    "media": 71,
-    "valor_usd": 1600000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Matías Zaracho",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 79,
-    "valor_usd": 6000000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Valentín Carboni",
-    "posicion": "DEL",
-    "edad": 21,
-    "media": 78,
-    "valor_usd": 12000000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Tomás Conechny",
-    "posicion": "DEL",
-    "edad": 28,
-    "media": 74,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Lautaro Díaz",
-    "posicion": "DEL",
-    "edad": 28,
-    "media": 74,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Adrián Martínez",
-    "posicion": "DEL",
-    "edad": 34,
-    "media": 81,
-    "valor_usd": 4000000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Elías Torres",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 72,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Racing Club",
-    "jugador": "Duván Vergara",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 75,
-    "valor_usd": 2400000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Rodrigo Rey",
-    "posicion": "ARQ",
-    "edad": 35,
-    "media": 78,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Santiago Mele",
-    "posicion": "ARQ",
-    "edad": 29,
-    "media": 76,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Juan Centurión",
-    "posicion": "ARQ",
-    "edad": 28,
-    "media": 69,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Joaquín Blázquez",
-    "posicion": "ARQ",
-    "edad": 25,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Santiago Arias",
-    "posicion": "DEF",
-    "edad": 34,
-    "media": 75,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Leonardo Godoy",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 74,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Facundo Zabala",
-    "posicion": "DEF",
-    "edad": 27,
-    "media": 72,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Sebastián Valdéz",
-    "posicion": "DEF",
-    "edad": 30,
-    "media": 72,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Franco Calderón",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 73,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Juan Fedorco",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 71,
-    "valor_usd": 1300000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Iván Marcone",
-    "posicion": "MED",
-    "edad": 36,
-    "media": 71,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Maximiliano Meza",
-    "posicion": "MED",
-    "edad": 34,
-    "media": 74,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Lautaro Millán",
-    "posicion": "MED",
-    "edad": 21,
-    "media": 71,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Luciano Cabral",
-    "posicion": "MED",
-    "edad": 31,
-    "media": 76,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Imanol Machuca",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 74,
-    "valor_usd": 3000000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Iván Morales",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 68,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Ezequiel Ávila",
-    "posicion": "DEL",
-    "edad": 32,
-    "media": 73,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Santiago Montiel",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 75,
-    "valor_usd": 3200000
-  },
-  {
-    "equipo": "Independiente",
-    "jugador": "Matías Abaldo",
-    "posicion": "DEL",
-    "edad": 22,
-    "media": 73,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Mateo Clemente",
-    "posicion": "ARQ",
-    "edad": 22,
-    "media": 67,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Facundo Altamirano",
-    "posicion": "ARQ",
-    "edad": 30,
-    "media": 71,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "José Devecchi",
-    "posicion": "ARQ",
-    "edad": 31,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Gastón Hernández",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 75,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Jhohan Romaña",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 75,
-    "valor_usd": 3800000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Daniel Herrera",
-    "posicion": "DEF",
-    "edad": 22,
-    "media": 69,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Ezequiel Herrera",
-    "posicion": "DEF",
-    "edad": 23,
-    "media": 68,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Elías Báez",
-    "posicion": "DEF",
-    "edad": 21,
-    "media": 69,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Nicolás Tripichio",
-    "posicion": "MED",
-    "edad": 30,
-    "media": 73,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Elián Irala",
-    "posicion": "MED",
-    "edad": 22,
-    "media": 73,
-    "valor_usd": 4500000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Iker Muniain",
-    "posicion": "MED",
-    "edad": 34,
-    "media": 78,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Eric Remedi",
-    "posicion": "MED",
-    "edad": 31,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Manuel Insaurralde",
-    "posicion": "MED",
-    "edad": 27,
-    "media": 69,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Francisco Perruzzi",
-    "posicion": "MED",
-    "edad": 22,
-    "media": 67,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Ezequiel Cerutti",
-    "posicion": "DEL",
-    "edad": 34,
-    "media": 69,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Alexis Cuello",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 72,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Agustín Ladstatter",
-    "posicion": "DEL",
-    "edad": 21,
-    "media": 68,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Diego Herazo",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 70,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Gustavo Del Prete",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 70,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Branco Salinardi",
-    "posicion": "DEL",
-    "edad": 20,
-    "media": 67,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Rodrigo Auzmendi",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 69,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "San Lorenzo",
-    "jugador": "Alan Salas",
-    "posicion": "DEL",
-    "edad": 21,
-    "media": 66,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Matías Mansilla",
-    "posicion": "ARQ",
-    "edad": 30,
-    "media": 75,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Fabricio Iacovich",
-    "posicion": "ARQ",
-    "edad": 24,
-    "media": 69,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Santiago Núñez",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 74,
-    "valor_usd": 3000000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Facundo Rodríguez",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 73,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Eric Meza",
-    "posicion": "DEF",
-    "edad": 27,
-    "media": 74,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Gastón Benedetti",
-    "posicion": "DEF",
-    "edad": 25,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Santiago Ascacíbar",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 79,
-    "valor_usd": 6500000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Enzo Pérez",
-    "posicion": "MED",
-    "edad": 40,
-    "media": 73,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "José Sosa",
-    "posicion": "MED",
-    "edad": 41,
-    "media": 74,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Tiago Palacios",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 76,
-    "valor_usd": 4800000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Gabriel Neves",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 74,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Guido Carrillo",
-    "posicion": "DEL",
-    "edad": 35,
-    "media": 76,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Edwuin Cetré",
-    "posicion": "DEL",
-    "edad": 28,
-    "media": 75,
-    "valor_usd": 3200000
-  },
-  {
-    "equipo": "Estudiantes de La Plata",
-    "jugador": "Luciano Giménez",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Tomás Marchiori",
-    "posicion": "ARQ",
-    "edad": 31,
-    "media": 76,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Randall Rodríguez",
-    "posicion": "ARQ",
-    "edad": 23,
-    "media": 68,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Valentín Gómez",
-    "posicion": "DEF",
-    "edad": 23,
-    "media": 78,
-    "valor_usd": 9500000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Emanuel Mammana",
-    "posicion": "DEF",
-    "edad": 30,
-    "media": 74,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Elías Gómez",
-    "posicion": "DEF",
-    "edad": 32,
-    "media": 73,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Joaquín García",
-    "posicion": "DEF",
-    "edad": 25,
-    "media": 74,
-    "valor_usd": 3000000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Agustín Bouzat",
-    "posicion": "MED",
-    "edad": 32,
-    "media": 74,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Christian Ordóñez",
-    "posicion": "MED",
-    "edad": 22,
-    "media": 75,
-    "valor_usd": 6000000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Claudio Aquino",
-    "posicion": "MED",
-    "edad": 35,
-    "media": 78,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Thiago Fernández",
-    "posicion": "MED",
-    "edad": 22,
-    "media": 76,
-    "valor_usd": 6500000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Maher Carrizo",
-    "posicion": "DEL",
-    "edad": 20,
-    "media": 71,
-    "valor_usd": 3000000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Braian Romero",
-    "posicion": "DEL",
-    "edad": 35,
-    "media": 76,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Francisco Pizzini",
-    "posicion": "DEL",
-    "edad": 33,
-    "media": 73,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Vélez Sarsfield",
-    "jugador": "Michael Santos",
-    "posicion": "DEL",
-    "edad": 33,
-    "media": 73,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Jorge Broun",
-    "posicion": "ARQ",
-    "edad": 40,
-    "media": 74,
-    "valor_usd": 4000000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Axel Werner",
-    "posicion": "ARQ",
-    "edad": 30,
-    "media": 71,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Carlos Quintana",
-    "posicion": "DEF",
-    "edad": 38,
-    "media": 73,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Facundo Mallo",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 74,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Agustín Sández",
-    "posicion": "DEF",
-    "edad": 25,
-    "media": 73,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Emanuel Coronel",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Ignacio Malcorra",
-    "posicion": "MED",
-    "edad": 39,
-    "media": 75,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Franco Ibarra",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Kevin Ortiz",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 71,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Jonatan Gómez",
-    "posicion": "MED",
-    "edad": 36,
-    "media": 71,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Jaminton Campaz",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 76,
-    "valor_usd": 4500000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Enzo Copetti",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 74,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Marco Ruben",
-    "posicion": "DEL",
-    "edad": 40,
-    "media": 72,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Rosario Central",
-    "jugador": "Maximiliano Lovera",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Guido Herrera",
-    "posicion": "ARQ",
-    "edad": 34,
-    "media": 77,
-    "valor_usd": 3000000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Lautaro Morales",
-    "posicion": "ARQ",
-    "edad": 27,
-    "media": 72,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Matías Catalán",
-    "posicion": "DEF",
-    "edad": 34,
-    "media": 76,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Juan Carlos Portillo",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 74,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Blas Riveros",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Gastón Benavídez",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 73,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Ulises Ortegoza",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 74,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Matías Galarza Fonda",
-    "posicion": "MED",
-    "edad": 24,
-    "media": 74,
-    "valor_usd": 3200000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Rubén Botta",
-    "posicion": "MED",
-    "edad": 36,
-    "media": 75,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Marcos Portillo",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Federico Girotti",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 74,
-    "valor_usd": 3000000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Cristian Tarragona",
-    "posicion": "DEL",
-    "edad": 35,
-    "media": 71,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Bruno Barticciotto",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 73,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Talleres de Córdoba",
-    "jugador": "Valentín Depietri",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Hernán Galíndez",
-    "posicion": "ARQ",
-    "edad": 39,
-    "media": 76,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Sebastián Meza",
-    "posicion": "ARQ",
-    "edad": 26,
-    "media": 69,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Fabio Pereyra",
-    "posicion": "DEF",
-    "edad": 36,
-    "media": 72,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Lucas Carrizo",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 72,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Hernán De La Fuente",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 71,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "César Ibáñez",
-    "posicion": "DEF",
-    "edad": 27,
-    "media": 72,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Rodrigo Echeverría",
-    "posicion": "MED",
-    "edad": 31,
-    "media": 76,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Williams Alarcón",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 76,
-    "valor_usd": 5000000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Federico Fattori",
-    "posicion": "MED",
-    "edad": 34,
-    "media": 73,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Héctor Fértoli",
-    "posicion": "MED",
-    "edad": 32,
-    "media": 71,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Walter Mazzantti",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 74,
-    "valor_usd": 3200000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Ignacio Pussetto",
-    "posicion": "DEL",
-    "edad": 31,
-    "media": 74,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Ramón Ábila",
-    "posicion": "DEL",
-    "edad": 37,
-    "media": 71,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Huracán",
-    "jugador": "Eric Ramírez",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 71,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Diego Rodríguez",
-    "posicion": "ARQ",
-    "edad": 37,
-    "media": 75,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Gonzalo Siri",
-    "posicion": "ARQ",
-    "edad": 23,
-    "media": 68,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Jonathan Galván",
-    "posicion": "DEF",
-    "edad": 34,
-    "media": 72,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Francisco Álvarez",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Tobías Palacio",
-    "posicion": "DEF",
-    "edad": 20,
-    "media": 70,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Román Vega",
-    "posicion": "DEF",
-    "edad": 22,
-    "media": 73,
-    "valor_usd": 3800000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Alan Lescano",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 75,
-    "valor_usd": 4500000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Nicolás Oroz",
-    "posicion": "MED",
-    "edad": 32,
-    "media": 72,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Alan Rodríguez",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 73,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Francis Mac Allister",
-    "posicion": "MED",
-    "edad": 31,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "José Herrera",
-    "posicion": "DEL",
-    "edad": 23,
-    "media": 71,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Maximiliano Romero",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 73,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Gastón Verón",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Argentinos Juniors",
-    "jugador": "Santiago Montiel",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 73,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Nahuel Losada",
-    "posicion": "ARQ",
-    "edad": 33,
-    "media": 75,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Lautaro Morales",
-    "posicion": "ARQ",
-    "edad": 27,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Carlos Izquierdoz",
-    "posicion": "DEF",
-    "edad": 38,
-    "media": 74,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Ezequiel Muñoz",
-    "posicion": "DEF",
-    "edad": 36,
-    "media": 71,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Julio Soler",
-    "posicion": "DEF",
-    "edad": 21,
-    "media": 74,
-    "valor_usd": 5000000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Juan José Cáceres",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 73,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Felipe Peña Biafore",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 74,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Raúl Loaiza",
-    "posicion": "MED",
-    "edad": 32,
-    "media": 72,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Marcelino Moreno",
-    "posicion": "MED",
-    "edad": 31,
-    "media": 77,
-    "valor_usd": 4000000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Eduardo Salvio",
-    "posicion": "MED",
-    "edad": 36,
-    "media": 73,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Ramiro Carrera",
-    "posicion": "MED",
-    "edad": 33,
-    "media": 72,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Walter Bou",
-    "posicion": "DEL",
-    "edad": 33,
-    "media": 75,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Jonathan Torres",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Lanús",
-    "jugador": "Dylan Aquino",
-    "posicion": "DEL",
-    "edad": 21,
-    "media": 69,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Lucas Hoyos",
-    "posicion": "ARQ",
-    "edad": 37,
-    "media": 72,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Ramiro Macagno",
-    "posicion": "ARQ",
-    "edad": 29,
-    "media": 73,
-    "valor_usd": 1600000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Gustavo Velázquez",
-    "posicion": "DEF",
-    "edad": 35,
-    "media": 73,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Saúl Salcedo",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 73,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Ángelo Martino",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 72,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Armando Méndez",
-    "posicion": "DEF",
-    "edad": 30,
-    "media": 72,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Éver Banega",
-    "posicion": "MED",
-    "edad": 38,
-    "media": 75,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Rodrigo Fernández",
-    "posicion": "MED",
-    "edad": 30,
-    "media": 72,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Mateo Silvetti",
-    "posicion": "MED",
-    "edad": 20,
-    "media": 71,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Matko Miljevic",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 72,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Juan Ignacio Ramírez",
-    "posicion": "DEL",
-    "edad": 29,
-    "media": 73,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Juan Manuel García",
-    "posicion": "DEL",
-    "edad": 34,
-    "media": 70,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Francisco González",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 71,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Newell's Old Boys",
-    "jugador": "Giovani Chiaverano",
-    "posicion": "DEL",
-    "edad": 21,
-    "media": 68,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Franco Petroli",
-    "posicion": "ARQ",
-    "edad": 28,
-    "media": 75,
-    "valor_usd": 3000000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Roberto Ramírez",
-    "posicion": "ARQ",
-    "edad": 30,
-    "media": 69,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Pier Barrios",
-    "posicion": "DEF",
-    "edad": 36,
-    "media": 72,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Federico Rasmussen",
-    "posicion": "DEF",
-    "edad": 34,
-    "media": 73,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Lucas Arce",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 73,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Elías Pereyra",
-    "posicion": "DEF",
-    "edad": 27,
-    "media": 70,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Gonzalo Ábrego",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 73,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Bruno Leyes",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Vicente Poggi",
-    "posicion": "MED",
-    "edad": 24,
-    "media": 72,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Nicolás Fernández",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 73,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Daniel Barrea",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 70,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Salomón Rodríguez",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 72,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Santino Andino",
-    "posicion": "DEL",
-    "edad": 21,
-    "media": 69,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Godoy Cruz",
-    "jugador": "Facundo Altamira",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 70,
-    "valor_usd": 1300000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Juan Espínola",
-    "posicion": "ARQ",
-    "edad": 32,
-    "media": 73,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Ignacio Chicco",
-    "posicion": "ARQ",
-    "edad": 30,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Alejandro Rébola",
-    "posicion": "DEF",
-    "edad": 38,
-    "media": 71,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Aníbal Leguizamón",
-    "posicion": "DEF",
-    "edad": 34,
-    "media": 71,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Mariano Troilo",
-    "posicion": "DEF",
-    "edad": 23,
-    "media": 71,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Juan Barinaga",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 73,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Santiago Longo",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 74,
-    "valor_usd": 3000000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Esteban Rolón",
-    "posicion": "MED",
-    "edad": 31,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Francisco González Metilli",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Lucas Zelarayán",
-    "posicion": "MED",
-    "edad": 34,
-    "media": 77,
-    "valor_usd": 3200000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Bryan Reyna",
-    "posicion": "DEL",
-    "edad": 28,
-    "media": 73,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Nicolás Fernández",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 75,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Franco Jara",
-    "posicion": "DEL",
-    "edad": 38,
-    "media": 73,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Belgrano",
-    "jugador": "Lucas Passerini",
-    "posicion": "DEL",
-    "edad": 32,
-    "media": 74,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Enrique Bologna",
-    "posicion": "ARQ",
-    "edad": 44,
-    "media": 70,
-    "valor_usd": 200000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Cristopher Fiermarín",
-    "posicion": "ARQ",
-    "edad": 28,
-    "media": 73,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Ezequiel Cannavo",
-    "posicion": "DEF",
-    "edad": 24,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Santiago Ramos Mingo",
-    "posicion": "DEF",
-    "edad": 25,
-    "media": 74,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Alexis Soto",
-    "posicion": "DEF",
-    "edad": 33,
-    "media": 72,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Lucas Ferreira",
-    "posicion": "DEF",
-    "edad": 25,
-    "media": 71,
-    "valor_usd": 1600000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Kevin Gutiérrez",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 73,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "César Pérez",
-    "posicion": "MED",
-    "edad": 24,
-    "media": 73,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Aarón Molinas",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 72,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Benjamín Schamine",
-    "posicion": "MED",
-    "edad": 22,
-    "media": 69,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Juan Miritello",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Abiel Osorio",
-    "posicion": "DEL",
-    "edad": 24,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Luciano Herrera",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 70,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Defensa y Justicia",
-    "jugador": "Matías Ramírez",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Marcos Ledesma",
-    "posicion": "ARQ",
-    "edad": 30,
-    "media": 73,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Nelson Insfrán",
-    "posicion": "ARQ",
-    "edad": 31,
-    "media": 71,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Leonardo Morales",
-    "posicion": "DEF",
-    "edad": 35,
-    "media": 72,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Yonathan Cabral",
-    "posicion": "DEF",
-    "edad": 34,
-    "media": 70,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Juan Pintado",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 73,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Nicolás Colazo",
-    "posicion": "DEF",
-    "edad": 36,
-    "media": 69,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Lucas Castro",
-    "posicion": "MED",
-    "edad": 37,
-    "media": 71,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Pablo De Blasis",
-    "posicion": "MED",
-    "edad": 38,
-    "media": 73,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Martín Fernández",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Nicolás Garayalde",
-    "posicion": "MED",
-    "edad": 27,
-    "media": 71,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Rodrigo Castillo",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Matías Abaldo",
-    "posicion": "DEL",
-    "edad": 22,
-    "media": 73,
-    "valor_usd": 2800000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "Franco Troyansky",
-    "posicion": "DEL",
-    "edad": 29,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima La Plata",
-    "jugador": "David Zalazar",
-    "posicion": "DEL",
-    "edad": 24,
-    "media": 69,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Thiago Cardozo",
-    "posicion": "ARQ",
-    "edad": 30,
-    "media": 73,
-    "valor_usd": 1600000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Nicolás Campisi",
-    "posicion": "ARQ",
-    "edad": 30,
-    "media": 70,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Nicolás Paz",
-    "posicion": "DEF",
-    "edad": 24,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Franco Pardo",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 72,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Claudio Corvalán",
-    "posicion": "DEF",
-    "edad": 37,
-    "media": 71,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Lautaro Vargas",
-    "posicion": "DEF",
-    "edad": 21,
-    "media": 69,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Joaquín Mosqueira",
-    "posicion": "MED",
-    "edad": 22,
-    "media": 72,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Mauro Pittón",
-    "posicion": "MED",
-    "edad": 32,
-    "media": 72,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Bruno Pittón",
-    "posicion": "MED",
-    "edad": 33,
-    "media": 71,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Simón Rivero",
-    "posicion": "MED",
-    "edad": 23,
-    "media": 70,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Adrián Balboa",
-    "posicion": "DEL",
-    "edad": 32,
-    "media": 73,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Nicolás Orsini",
-    "posicion": "DEL",
-    "edad": 32,
-    "media": 71,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Jerónimo Dómina",
-    "posicion": "DEL",
-    "edad": 21,
-    "media": 70,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Unión de Santa Fe",
-    "jugador": "Lucas Gamba",
-    "posicion": "DEL",
-    "edad": 39,
-    "media": 70,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Facundo Sanguinetti",
-    "posicion": "ARQ",
-    "edad": 25,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "José Devecchi",
-    "posicion": "ARQ",
-    "edad": 31,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Alejandro Maciel",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 71,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Nicolás Hernández",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 71,
-    "valor_usd": 1300000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Ramiro Di Luciano",
-    "posicion": "DEF",
-    "edad": 22,
-    "media": 69,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Mathías De Ritis",
-    "posicion": "DEF",
-    "edad": 23,
-    "media": 68,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Cristian Núñez",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 70,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Jesús Soraire",
-    "posicion": "MED",
-    "edad": 38,
-    "media": 69,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Braian Galván",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Damián Díaz",
-    "posicion": "MED",
-    "edad": 40,
-    "media": 72,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Ignacio Rodríguez",
-    "posicion": "MED",
-    "edad": 24,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Bruno Sepúlveda",
-    "posicion": "DEL",
-    "edad": 34,
-    "media": 71,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Marcos Echeverría",
-    "posicion": "DEL",
-    "edad": 23,
-    "media": 69,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Banfield",
-    "jugador": "Juan Bisanz",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 72,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Juan Pablo Cozzani",
-    "posicion": "ARQ",
-    "edad": 28,
-    "media": 74,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Andrés Desábato",
-    "posicion": "ARQ",
-    "edad": 36,
-    "media": 69,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Ignacio Vázquez",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 72,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Gastón Suso",
-    "posicion": "DEF",
-    "edad": 35,
-    "media": 71,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Juan Ignacio Saborido",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 71,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Sasha Marcich",
-    "posicion": "DEF",
-    "edad": 30,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Leonel Picco",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 72,
-    "valor_usd": 1600000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Fernando Juárez",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Guido Mainero",
-    "posicion": "MED",
-    "edad": 31,
-    "media": 72,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Franco Minerva",
-    "posicion": "MED",
-    "edad": 20,
-    "media": 68,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Mateo Pellegrino",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 74,
-    "valor_usd": 3500000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Ronaldo Martínez",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Augusto Lotti",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 70,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Platense",
-    "jugador": "Ignacio Schor",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 70,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Manuel Roffo",
-    "posicion": "ARQ",
-    "edad": 26,
-    "media": 74,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Joaquín Papaleo",
-    "posicion": "ARQ",
-    "edad": 32,
-    "media": 69,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Fernando Alarcón",
-    "posicion": "DEF",
-    "edad": 32,
-    "media": 72,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Miguel Brizuela",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 71,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Juan Franco",
-    "posicion": "DEF",
-    "edad": 34,
-    "media": 71,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Jonathan Bay",
-    "posicion": "DEF",
-    "edad": 33,
-    "media": 70,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Gastón Lodico",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 73,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Nicolás Dubersarsky",
-    "posicion": "MED",
-    "edad": 22,
-    "media": 71,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Stefano Moreyra",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 70,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Damián Puebla",
-    "posicion": "MED",
-    "edad": 24,
-    "media": 72,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Jonás Acevedo",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 71,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Facundo Suárez",
-    "posicion": "DEL",
-    "edad": 32,
-    "media": 71,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Ignacio Russo",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 70,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Instituto",
-    "jugador": "Gregorio Rodríguez",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 70,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Tomás Durso",
-    "posicion": "ARQ",
-    "edad": 27,
-    "media": 73,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Juan González",
-    "posicion": "ARQ",
-    "edad": 23,
-    "media": 68,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Gianluca Ferrari",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 71,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Néstor Breitenbruch",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Moises Brandán",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Juan Infante",
-    "posicion": "DEF",
-    "edad": 30,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Guillermo Acosta",
-    "posicion": "MED",
-    "edad": 38,
-    "media": 71,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Adrián Sánchez",
-    "posicion": "MED",
-    "edad": 27,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Renzo Tesuri",
-    "posicion": "MED",
-    "edad": 30,
-    "media": 73,
-    "valor_usd": 2200000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Joaquín Pereyra",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 73,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Mateo Bajamich",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 71,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Marcelo Estigarribia",
-    "posicion": "DEL",
-    "edad": 31,
-    "media": 72,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Mateo Coronel",
-    "posicion": "DEL",
-    "edad": 28,
-    "media": 71,
-    "valor_usd": 1600000
-  },
-  {
-    "equipo": "Atlético Tucumán",
-    "jugador": "Luis Miguel Rodríguez",
-    "posicion": "DEL",
-    "edad": 41,
-    "media": 70,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Felipe Zenobio",
-    "posicion": "ARQ",
-    "edad": 26,
-    "media": 72,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Alan Sosa",
-    "posicion": "ARQ",
-    "edad": 23,
-    "media": 68,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Ramón Arias",
-    "posicion": "DEF",
-    "edad": 34,
-    "media": 71,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Nehuén Paz",
-    "posicion": "DEF",
-    "edad": 33,
-    "media": 70,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Martín Ortega",
-    "posicion": "DEF",
-    "edad": 27,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Nahuel Banegas",
-    "posicion": "DEF",
-    "edad": 30,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Agustín Cardozo",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 72,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Santiago González",
-    "posicion": "MED",
-    "edad": 23,
-    "media": 70,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Gonzalo Maroni",
-    "posicion": "MED",
-    "edad": 27,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Tomás Galván",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 72,
-    "valor_usd": 2000000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Blas Armoa",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 71,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Florián Monzón",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Facundo Ferreyra",
-    "posicion": "DEL",
-    "edad": 35,
-    "media": 70,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Tigre",
-    "jugador": "Eric Ramírez",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 70,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Marcelo Miño",
-    "posicion": "ARQ",
-    "edad": 29,
-    "media": 70,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Rafael Ferrario",
-    "posicion": "ARQ",
-    "edad": 26,
-    "media": 69,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Nicolás Capraro",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Gonzalo Goñi",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Rodrigo Insúa",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 71,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Facundo Mater",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Rodrigo Herrera",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 71,
-    "valor_usd": 1400000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Siro Rosané",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 70,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Iván Tapia",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Maximiliano Puig",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 69,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Jhonatan Candia",
-    "posicion": "DEL",
-    "edad": 31,
-    "media": 71,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Facundo Bruera",
-    "posicion": "DEL",
-    "edad": 28,
-    "media": 71,
-    "valor_usd": 1300000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Alexis Domínguez",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Barracas Central",
-    "jugador": "Javier Ruiz",
-    "posicion": "DEL",
-    "edad": 22,
-    "media": 69,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Luis Ingolotti",
-    "posicion": "ARQ",
-    "edad": 26,
-    "media": 73,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Lautaro Bursich",
-    "posicion": "ARQ",
-    "edad": 24,
-    "media": 67,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Lucas Abascia",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Sebastián Valdez",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 71,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Rafael Barrios",
-    "posicion": "DEF",
-    "edad": 33,
-    "media": 70,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Juan Andrés Meli",
-    "posicion": "DEF",
-    "edad": 25,
-    "media": 70,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Kevin Vázquez",
-    "posicion": "MED",
-    "edad": 25,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "José Florentín",
-    "posicion": "MED",
-    "edad": 30,
-    "media": 72,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Rodrigo Atencio",
-    "posicion": "MED",
-    "edad": 24,
-    "media": 72,
-    "valor_usd": 2500000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Matías Godoy",
-    "posicion": "MED",
-    "edad": 24,
-    "media": 71,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Lucas Varaldo",
-    "posicion": "DEL",
-    "edad": 24,
-    "media": 70,
-    "valor_usd": 1100000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Favio Cabral",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 70,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Luis Angulo",
-    "posicion": "DEL",
-    "edad": 22,
-    "media": 71,
-    "valor_usd": 1800000
-  },
-  {
-    "equipo": "Central Córdoba (SdE)",
-    "jugador": "Elías Cabrera",
-    "posicion": "DEL",
-    "edad": 23,
-    "media": 69,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Lucas Acosta",
-    "posicion": "ARQ",
-    "edad": 31,
-    "media": 72,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Thyago Ayala",
-    "posicion": "ARQ",
-    "edad": 25,
-    "media": 67,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Juan Manuel Insaurralde",
-    "posicion": "DEF",
-    "edad": 42,
-    "media": 70,
-    "valor_usd": 200000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Franco Paredes",
-    "posicion": "DEF",
-    "edad": 27,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Elías López",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Gabriel Díaz",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 69,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Emiliano Méndez",
-    "posicion": "MED",
-    "edad": 37,
-    "media": 69,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Manuel García",
-    "posicion": "MED",
-    "edad": 27,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Nicolás Gaitán",
-    "posicion": "MED",
-    "edad": 38,
-    "media": 73,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Valentín Burgoa",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 70,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Iván Morales",
-    "posicion": "DEL",
-    "edad": 27,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Lisandro López",
-    "posicion": "DEL",
-    "edad": 43,
-    "media": 69,
-    "valor_usd": 1500000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Joaquín Gho",
-    "posicion": "DEL",
-    "edad": 23,
-    "media": 69,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Sarmiento (Junín)",
-    "jugador": "Gabriel Gudiño",
-    "posicion": "DEL",
-    "edad": 34,
-    "media": 69,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Ezequiel Centurión",
-    "posicion": "ARQ",
-    "edad": 29,
-    "media": 73,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Gonzalo Marinelli",
-    "posicion": "ARQ",
-    "edad": 37,
-    "media": 69,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Sheyko Studer",
-    "posicion": "DEF",
-    "edad": 24,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Iván Villalba",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Luciano Abecasis",
-    "posicion": "DEF",
-    "edad": 36,
-    "media": 69,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Tobías Ostchega",
-    "posicion": "DEF",
-    "edad": 28,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Franco Romero",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 71,
-    "valor_usd": 1200000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Ezequiel Ham",
-    "posicion": "MED",
-    "edad": 32,
-    "media": 71,
-    "valor_usd": 1000000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Lautaro Ríos",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 70,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Diego Tonetto",
-    "posicion": "MED",
-    "edad": 37,
-    "media": 68,
-    "valor_usd": 250000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Sebastián Villa",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 76,
-    "valor_usd": 4500000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Victorio Ramis",
-    "posicion": "DEL",
-    "edad": 32,
-    "media": 70,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Mauricio Asenjo",
-    "posicion": "DEL",
-    "edad": 32,
-    "media": 69,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Independiente Rivadavia",
-    "jugador": "Luis Sequeira",
-    "posicion": "DEL",
-    "edad": 23,
-    "media": 69,
-    "valor_usd": 900000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Ignacio Arce",
-    "posicion": "ARQ",
-    "edad": 34,
-    "media": 72,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Nahuel Manganelli",
-    "posicion": "ARQ",
-    "edad": 25,
-    "media": 67,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Nicolás Caro Torres",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 70,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Alan Barrionuevo",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 70,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Cristian Paz",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 69,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Pedro Ramírez",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 69,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Jonatan Goitía",
-    "posicion": "MED",
-    "edad": 32,
-    "media": 70,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Pablo Monje",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 69,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Milton Celiz",
-    "posicion": "MED",
-    "edad": 34,
-    "media": 70,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Guillermo Pereira",
-    "posicion": "MED",
-    "edad": 32,
-    "media": 69,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Jonathan Herrera",
-    "posicion": "DEL",
-    "edad": 35,
-    "media": 71,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Nicolás Benegas",
-    "posicion": "DEL",
-    "edad": 30,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Antony Alonso",
-    "posicion": "DEL",
-    "edad": 28,
-    "media": 69,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Deportivo Riestra",
-    "jugador": "Brian Sánchez",
-    "posicion": "DEL",
-    "edad": 33,
-    "media": 69,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Yair Bonnin",
-    "posicion": "ARQ",
-    "edad": 35,
-    "media": 69,
-    "valor_usd": 350000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Fabricio Hass",
-    "posicion": "ARQ",
-    "edad": 27,
-    "media": 67,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Facundo Giacopuzzi",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 69,
-    "valor_usd": 550000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Diego Braghieri",
-    "posicion": "DEF",
-    "edad": 39,
-    "media": 69,
-    "valor_usd": 250000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Mauro Peinipil",
-    "posicion": "DEF",
-    "edad": 27,
-    "media": 69,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Hernán Zuliani",
-    "posicion": "DEF",
-    "edad": 23,
-    "media": 68,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Federico Recalde",
-    "posicion": "MED",
-    "edad": 29,
-    "media": 69,
-    "valor_usd": 550000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Bruno Pérez",
-    "posicion": "MED",
-    "edad": 26,
-    "media": 69,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Nicolás Sánchez",
-    "posicion": "MED",
-    "edad": 34,
-    "media": 68,
-    "valor_usd": 350000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Julián Cosi",
-    "posicion": "MED",
-    "edad": 24,
-    "media": 69,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Luis Silba",
-    "posicion": "DEL",
-    "edad": 36,
-    "media": 69,
-    "valor_usd": 350000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Brian Ferreyra",
-    "posicion": "DEL",
-    "edad": 28,
-    "media": 70,
-    "valor_usd": 800000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Germán Rivero",
-    "posicion": "DEL",
-    "edad": 34,
-    "media": 68,
-    "valor_usd": 400000
-  },
-  {
-    "equipo": "Deportivo Madryn",
-    "jugador": "Juan Peinipil",
-    "posicion": "DEL",
-    "edad": 25,
-    "media": 68,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Lautaro Petruchi",
-    "posicion": "ARQ",
-    "edad": 28,
-    "media": 70,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Matías Tagliamonte",
-    "posicion": "ARQ",
-    "edad": 28,
-    "media": 69,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Diego Mondino",
-    "posicion": "DEF",
-    "edad": 32,
-    "media": 69,
-    "valor_usd": 450000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Maximiliano Padilla",
-    "posicion": "DEF",
-    "edad": 31,
-    "media": 69,
-    "valor_usd": 500000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Facundo Nadalín",
-    "posicion": "DEF",
-    "edad": 29,
-    "media": 69,
-    "valor_usd": 550000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Matías Recalde",
-    "posicion": "DEF",
-    "edad": 26,
-    "media": 69,
-    "valor_usd": 600000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Ignacio Antonio",
-    "posicion": "MED",
-    "edad": 31,
-    "media": 70,
-    "valor_usd": 650000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Fermín Antonini",
-    "posicion": "MED",
-    "edad": 28,
-    "media": 69,
-    "valor_usd": 550000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Jeremías Puch",
-    "posicion": "MED",
-    "edad": 24,
-    "media": 69,
-    "valor_usd": 700000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Nazareno Solís",
-    "posicion": "MED",
-    "edad": 32,
-    "media": 70,
-    "valor_usd": 750000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Nicolás Romano",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 70,
-    "valor_usd": 850000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Luis Silba",
-    "posicion": "DEL",
-    "edad": 36,
-    "media": 68,
-    "valor_usd": 300000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Gastón Espósito",
-    "posicion": "DEL",
-    "edad": 28,
-    "media": 69,
-    "valor_usd": 550000
-  },
-  {
-    "equipo": "Gimnasia y Esgrima (Mendoza)",
-    "jugador": "Aaron Spetale",
-    "posicion": "DEL",
-    "edad": 26,
-    "media": 68,
-    "valor_usd": 450000
-  }
+ {
+  "equipo": "River Plate",
+  "jugador": "Santiago Beltrán",
+  "posicion": "ARQ",
+  "edad": 21,
+  "media": 74,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Ezequiel Centurión",
+  "posicion": "ARQ",
+  "edad": 29,
+  "media": 73,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Gonzalo Montiel",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 82,
+  "valor_usd": 9000000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Lucas Martínez Quarta",
+  "posicion": "DEF",
+  "edad": 30,
+  "media": 81,
+  "valor_usd": 8500000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Marcos Acuña",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 79,
+  "valor_usd": 3000000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Tomás Galván",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 76,
+  "valor_usd": 4000000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Aníbal Moreno",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 80,
+  "valor_usd": 10000000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Sebastián Driussi",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 80,
+  "valor_usd": 7000000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Agustín Ruberto",
+  "posicion": "DEL",
+  "edad": 20,
+  "media": 74,
+  "valor_usd": 5000000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Leandro Brey",
+  "posicion": "ARQ",
+  "edad": 24,
+  "media": 75,
+  "valor_usd": 4500000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Javier García",
+  "posicion": "ARQ",
+  "edad": 39,
+  "media": 67,
+  "valor_usd": 150000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Malcom Braida",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 74,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Nicolás Figal",
+  "posicion": "DEF",
+  "edad": 32,
+  "media": 75,
+  "valor_usd": 2000000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Milton Delgado",
+  "posicion": "MED",
+  "edad": 21,
+  "media": 76,
+  "valor_usd": 6000000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Leandro Paredes",
+  "posicion": "MED",
+  "edad": 32,
+  "media": 84,
+  "valor_usd": 12000000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Tomás Aranda",
+  "posicion": "MED",
+  "edad": 19,
+  "media": 68,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Tomás Belmonte",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 74,
+  "valor_usd": 3500000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Milton Giménez",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 76,
+  "valor_usd": 4500000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Facundo Cambeses",
+  "posicion": "ARQ",
+  "edad": 29,
+  "media": 78,
+  "valor_usd": 4500000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Thiago De Bellis",
+  "posicion": "ARQ",
+  "edad": 21,
+  "media": 67,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Francisco Gómez",
+  "posicion": "ARQ",
+  "edad": 22,
+  "media": 67,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Matías Tagliamonte",
+  "posicion": "ARQ",
+  "edad": 28,
+  "media": 73,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Nazareno Colombo",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 76,
+  "valor_usd": 3800000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Marco Di Cesare",
+  "posicion": "DEF",
+  "edad": 24,
+  "media": 78,
+  "valor_usd": 6500000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Gonzalo Escudero",
+  "posicion": "DEF",
+  "edad": 19,
+  "media": 70,
+  "valor_usd": 2000000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Mateo Martínez",
+  "posicion": "DEF",
+  "edad": 18,
+  "media": 67,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Alan Forneris",
+  "posicion": "MED",
+  "edad": 21,
+  "media": 71,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Matko Miljevic",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 75,
+  "valor_usd": 3500000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Adrián Fernández",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 73,
+  "valor_usd": 2200000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Matías Zaracho",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 79,
+  "valor_usd": 6000000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Valentín Carboni",
+  "posicion": "DEL",
+  "edad": 21,
+  "media": 78,
+  "valor_usd": 12000000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Tomás Conechny",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 74,
+  "valor_usd": 2800000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Adrián Martínez",
+  "posicion": "DEL",
+  "edad": 34,
+  "media": 81,
+  "valor_usd": 4000000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Elías Torres",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 72,
+  "valor_usd": 2000000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Duván Vergara",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 75,
+  "valor_usd": 2400000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Juan Centurión",
+  "posicion": "ARQ",
+  "edad": 28,
+  "media": 69,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Santiago Arias",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 75,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Leonardo Godoy",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 74,
+  "valor_usd": 2200000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Facundo Zabala",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 72,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Sebastián Valdéz",
+  "posicion": "DEF",
+  "edad": 30,
+  "media": 72,
+  "valor_usd": 1400000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Juan Fedorco",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 71,
+  "valor_usd": 1300000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Iván Marcone",
+  "posicion": "MED",
+  "edad": 36,
+  "media": 71,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Lautaro Millán",
+  "posicion": "MED",
+  "edad": 21,
+  "media": 71,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Luciano Cabral",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 76,
+  "valor_usd": 2800000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Santiago Montiel",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 75,
+  "valor_usd": 3200000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Mateo Clemente",
+  "posicion": "ARQ",
+  "edad": 22,
+  "media": 67,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Facundo Altamirano",
+  "posicion": "ARQ",
+  "edad": 30,
+  "media": 71,
+  "valor_usd": 1100000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "José Devecchi",
+  "posicion": "ARQ",
+  "edad": 31,
+  "media": 70,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Gastón Hernández",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 75,
+  "valor_usd": 3500000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Daniel Herrera",
+  "posicion": "DEF",
+  "edad": 22,
+  "media": 69,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Ezequiel Herrera",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 68,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Elías Báez",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 69,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Nicolás Tripichio",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 73,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Elián Irala",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 73,
+  "valor_usd": 4500000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Iker Muniain",
+  "posicion": "MED",
+  "edad": 34,
+  "media": 78,
+  "valor_usd": 3500000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Eric Remedi",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 71,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Manuel Insaurralde",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 69,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Ezequiel Cerutti",
+  "posicion": "DEL",
+  "edad": 34,
+  "media": 69,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Alexis Cuello",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 72,
+  "valor_usd": 2200000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Agustín Ladstatter",
+  "posicion": "DEL",
+  "edad": 21,
+  "media": 68,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Diego Herazo",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 70,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Alan Salas",
+  "posicion": "DEL",
+  "edad": 21,
+  "media": 66,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Fabricio Iacovich",
+  "posicion": "ARQ",
+  "edad": 24,
+  "media": 69,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Santiago Núñez",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 74,
+  "valor_usd": 3000000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Eric Meza",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 74,
+  "valor_usd": 2800000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Gastón Benedetti",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 72,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Santiago Ascacíbar",
+  "posicion": "MED",
+  "edad": 29,
+  "media": 79,
+  "valor_usd": 6500000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Enzo Pérez",
+  "posicion": "MED",
+  "edad": 40,
+  "media": 73,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "José Sosa",
+  "posicion": "MED",
+  "edad": 41,
+  "media": 74,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Tiago Palacios",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 76,
+  "valor_usd": 4800000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Gabriel Neves",
+  "posicion": "MED",
+  "edad": 29,
+  "media": 74,
+  "valor_usd": 2200000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Guido Carrillo",
+  "posicion": "DEL",
+  "edad": 35,
+  "media": 76,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Edwuin Cetré",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 75,
+  "valor_usd": 3200000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Tomás Marchiori",
+  "posicion": "ARQ",
+  "edad": 31,
+  "media": 76,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Randall Rodríguez",
+  "posicion": "ARQ",
+  "edad": 23,
+  "media": 68,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Valentín Gómez",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 78,
+  "valor_usd": 9500000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Emanuel Mammana",
+  "posicion": "DEF",
+  "edad": 30,
+  "media": 74,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Elías Gómez",
+  "posicion": "DEF",
+  "edad": 32,
+  "media": 73,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Joaquín García",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 74,
+  "valor_usd": 3000000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Agustín Bouzat",
+  "posicion": "MED",
+  "edad": 32,
+  "media": 74,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Christian Ordóñez",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 75,
+  "valor_usd": 6000000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Claudio Aquino",
+  "posicion": "MED",
+  "edad": 35,
+  "media": 78,
+  "valor_usd": 2000000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Thiago Fernández",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 76,
+  "valor_usd": 6500000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Maher Carrizo",
+  "posicion": "DEL",
+  "edad": 20,
+  "media": 71,
+  "valor_usd": 3000000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Francisco Pizzini",
+  "posicion": "DEL",
+  "edad": 33,
+  "media": 73,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Facundo Mallo",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 74,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Agustín Sández",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 73,
+  "valor_usd": 2200000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Emanuel Coronel",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 71,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Franco Ibarra",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 72,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Jonatan Gómez",
+  "posicion": "MED",
+  "edad": 36,
+  "media": 71,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Jaminton Campaz",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 76,
+  "valor_usd": 4500000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Enzo Copetti",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 74,
+  "valor_usd": 2800000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Marco Ruben",
+  "posicion": "DEL",
+  "edad": 40,
+  "media": 72,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Juan Carlos Portillo",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 74,
+  "valor_usd": 3500000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Blas Riveros",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 72,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Gastón Benavídez",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 73,
+  "valor_usd": 2000000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Matías Galarza Fonda",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 74,
+  "valor_usd": 3200000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Rubén Botta",
+  "posicion": "MED",
+  "edad": 36,
+  "media": 75,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Federico Girotti",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 74,
+  "valor_usd": 3000000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Cristian Tarragona",
+  "posicion": "DEL",
+  "edad": 35,
+  "media": 71,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Valentín Depietri",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 71,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Hernán Galíndez",
+  "posicion": "ARQ",
+  "edad": 39,
+  "media": 76,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Sebastián Meza",
+  "posicion": "ARQ",
+  "edad": 26,
+  "media": 69,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Fabio Pereyra",
+  "posicion": "DEF",
+  "edad": 36,
+  "media": 72,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Hernán De La Fuente",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 71,
+  "valor_usd": 1100000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "César Ibáñez",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 72,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Rodrigo Echeverría",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 76,
+  "valor_usd": 3500000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Williams Alarcón",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 76,
+  "valor_usd": 5000000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Ramón Ábila",
+  "posicion": "DEL",
+  "edad": 37,
+  "media": 71,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Gonzalo Siri",
+  "posicion": "ARQ",
+  "edad": 23,
+  "media": 68,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Jonathan Galván",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 72,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Francisco Álvarez",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 72,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Tobías Palacio",
+  "posicion": "DEF",
+  "edad": 20,
+  "media": 70,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Román Vega",
+  "posicion": "DEF",
+  "edad": 22,
+  "media": 73,
+  "valor_usd": 3800000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Nicolás Oroz",
+  "posicion": "MED",
+  "edad": 32,
+  "media": 72,
+  "valor_usd": 1400000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Francis Mac Allister",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 71,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "José Herrera",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 71,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Gastón Verón",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 71,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Nahuel Losada",
+  "posicion": "ARQ",
+  "edad": 33,
+  "media": 75,
+  "valor_usd": 2200000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Carlos Izquierdoz",
+  "posicion": "DEF",
+  "edad": 38,
+  "media": 74,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Ezequiel Muñoz",
+  "posicion": "DEF",
+  "edad": 36,
+  "media": 71,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Julio Soler",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 74,
+  "valor_usd": 5000000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Juan José Cáceres",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 73,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Felipe Peña Biafore",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 74,
+  "valor_usd": 3500000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Raúl Loaiza",
+  "posicion": "MED",
+  "edad": 32,
+  "media": 72,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Marcelino Moreno",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 77,
+  "valor_usd": 4000000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Eduardo Salvio",
+  "posicion": "MED",
+  "edad": 36,
+  "media": 73,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Jonathan Torres",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 71,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Lucas Hoyos",
+  "posicion": "ARQ",
+  "edad": 37,
+  "media": 72,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Ramiro Macagno",
+  "posicion": "ARQ",
+  "edad": 29,
+  "media": 73,
+  "valor_usd": 1600000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Gustavo Velázquez",
+  "posicion": "DEF",
+  "edad": 35,
+  "media": 73,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Saúl Salcedo",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 73,
+  "valor_usd": 2200000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Ángelo Martino",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 72,
+  "valor_usd": 2000000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Éver Banega",
+  "posicion": "MED",
+  "edad": 38,
+  "media": 75,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Mateo Silvetti",
+  "posicion": "MED",
+  "edad": 20,
+  "media": 71,
+  "valor_usd": 3500000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Juan Ignacio Ramírez",
+  "posicion": "DEL",
+  "edad": 29,
+  "media": 73,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Juan Manuel García",
+  "posicion": "DEL",
+  "edad": 34,
+  "media": 70,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Francisco González",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 71,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Franco Petroli",
+  "posicion": "ARQ",
+  "edad": 28,
+  "media": 75,
+  "valor_usd": 3000000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Roberto Ramírez",
+  "posicion": "ARQ",
+  "edad": 30,
+  "media": 69,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Pier Barrios",
+  "posicion": "DEF",
+  "edad": 36,
+  "media": 72,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Lucas Arce",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 73,
+  "valor_usd": 2000000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Gonzalo Ábrego",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 73,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Vicente Poggi",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 72,
+  "valor_usd": 2000000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Nicolás Fernández",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 73,
+  "valor_usd": 2800000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Salomón Rodríguez",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 72,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Santino Andino",
+  "posicion": "DEL",
+  "edad": 21,
+  "media": 69,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Ignacio Chicco",
+  "posicion": "ARQ",
+  "edad": 30,
+  "media": 70,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Alejandro Rébola",
+  "posicion": "DEF",
+  "edad": 38,
+  "media": 71,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Aníbal Leguizamón",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 71,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Mariano Troilo",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 71,
+  "valor_usd": 2200000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Santiago Longo",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 74,
+  "valor_usd": 3000000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Lucas Zelarayán",
+  "posicion": "MED",
+  "edad": 34,
+  "media": 77,
+  "valor_usd": 3200000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Franco Jara",
+  "posicion": "DEL",
+  "edad": 38,
+  "media": 73,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Lucas Passerini",
+  "posicion": "DEL",
+  "edad": 32,
+  "media": 74,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Enrique Bologna",
+  "posicion": "ARQ",
+  "edad": 44,
+  "media": 70,
+  "valor_usd": 200000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Santiago Ramos Mingo",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 74,
+  "valor_usd": 3500000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "César Pérez",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 73,
+  "valor_usd": 2800000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Aarón Molinas",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 72,
+  "valor_usd": 2000000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Luciano Herrera",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 70,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Matías Ramírez",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 70,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Nelson Insfrán",
+  "posicion": "ARQ",
+  "edad": 31,
+  "media": 71,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Leonardo Morales",
+  "posicion": "DEF",
+  "edad": 35,
+  "media": 72,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Yonathan Cabral",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 70,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Nicolás Colazo",
+  "posicion": "DEF",
+  "edad": 36,
+  "media": 69,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Lucas Castro",
+  "posicion": "MED",
+  "edad": 37,
+  "media": 71,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Pablo De Blasis",
+  "posicion": "MED",
+  "edad": 38,
+  "media": 73,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Martín Fernández",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 71,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Nicolás Garayalde",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 71,
+  "valor_usd": 1400000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Rodrigo Castillo",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 72,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Franco Troyansky",
+  "posicion": "DEL",
+  "edad": 29,
+  "media": 70,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Nicolás Campisi",
+  "posicion": "ARQ",
+  "edad": 30,
+  "media": 70,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Franco Pardo",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 72,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Lautaro Vargas",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 69,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Bruno Pittón",
+  "posicion": "MED",
+  "edad": 33,
+  "media": 71,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Lucas Gamba",
+  "posicion": "DEL",
+  "edad": 39,
+  "media": 70,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Alejandro Maciel",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 71,
+  "valor_usd": 1100000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Nicolás Hernández",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 71,
+  "valor_usd": 1300000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Ramiro Di Luciano",
+  "posicion": "DEF",
+  "edad": 22,
+  "media": 69,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Mathías De Ritis",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 68,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Cristian Núñez",
+  "posicion": "MED",
+  "edad": 29,
+  "media": 70,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Jesús Soraire",
+  "posicion": "MED",
+  "edad": 38,
+  "media": 69,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Braian Galván",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 72,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Damián Díaz",
+  "posicion": "MED",
+  "edad": 40,
+  "media": 72,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Juan Bisanz",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 72,
+  "valor_usd": 2000000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Andrés Desábato",
+  "posicion": "ARQ",
+  "edad": 36,
+  "media": 69,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Ignacio Vázquez",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 72,
+  "valor_usd": 1400000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Gastón Suso",
+  "posicion": "DEF",
+  "edad": 35,
+  "media": 71,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Juan Ignacio Saborido",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 71,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Sasha Marcich",
+  "posicion": "DEF",
+  "edad": 30,
+  "media": 71,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Leonel Picco",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 72,
+  "valor_usd": 1600000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Guido Mainero",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 72,
+  "valor_usd": 1400000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Franco Minerva",
+  "posicion": "MED",
+  "edad": 20,
+  "media": 68,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Mateo Pellegrino",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 74,
+  "valor_usd": 3500000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Augusto Lotti",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 70,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Ignacio Schor",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 70,
+  "valor_usd": 1100000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Joaquín Papaleo",
+  "posicion": "ARQ",
+  "edad": 32,
+  "media": 69,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Fernando Alarcón",
+  "posicion": "DEF",
+  "edad": 32,
+  "media": 72,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Miguel Brizuela",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 71,
+  "valor_usd": 1100000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Juan Franco",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 71,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Jonathan Bay",
+  "posicion": "DEF",
+  "edad": 33,
+  "media": 70,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Stefano Moreyra",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 70,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Damián Puebla",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 72,
+  "valor_usd": 2200000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Jonás Acevedo",
+  "posicion": "MED",
+  "edad": 29,
+  "media": 71,
+  "valor_usd": 1400000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Facundo Suárez",
+  "posicion": "DEL",
+  "edad": 32,
+  "media": 71,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Ignacio Russo",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 70,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Gregorio Rodríguez",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 70,
+  "valor_usd": 1100000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Tomás Durso",
+  "posicion": "ARQ",
+  "edad": 27,
+  "media": 73,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Juan González",
+  "posicion": "ARQ",
+  "edad": 23,
+  "media": 68,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Gianluca Ferrari",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 71,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Néstor Breitenbruch",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 70,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Moises Brandán",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 70,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Juan Infante",
+  "posicion": "DEF",
+  "edad": 30,
+  "media": 70,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Guillermo Acosta",
+  "posicion": "MED",
+  "edad": 38,
+  "media": 71,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Adrián Sánchez",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 72,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Renzo Tesuri",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 73,
+  "valor_usd": 2200000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Joaquín Pereyra",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 73,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Marcelo Estigarribia",
+  "posicion": "DEL",
+  "edad": 31,
+  "media": 72,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Luis Miguel Rodríguez",
+  "posicion": "DEL",
+  "edad": 41,
+  "media": 70,
+  "valor_usd": 200000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Felipe Zenobio",
+  "posicion": "ARQ",
+  "edad": 26,
+  "media": 72,
+  "valor_usd": 1400000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Ramón Arias",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 71,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Martín Ortega",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 71,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Agustín Cardozo",
+  "posicion": "MED",
+  "edad": 29,
+  "media": 72,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Santiago González",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 70,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Florián Monzón",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 71,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Facundo Ferreyra",
+  "posicion": "DEL",
+  "edad": 35,
+  "media": 70,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Marcelo Miño",
+  "posicion": "ARQ",
+  "edad": 29,
+  "media": 70,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Rafael Ferrario",
+  "posicion": "ARQ",
+  "edad": 26,
+  "media": 69,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Nicolás Capraro",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 70,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Gonzalo Goñi",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 70,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Rodrigo Insúa",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 71,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Rodrigo Herrera",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 71,
+  "valor_usd": 1400000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Iván Tapia",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 71,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Maximiliano Puig",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 69,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Jhonatan Candia",
+  "posicion": "DEL",
+  "edad": 31,
+  "media": 71,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Alexis Domínguez",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 70,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Javier Ruiz",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 69,
+  "valor_usd": 1100000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Luis Ingolotti",
+  "posicion": "ARQ",
+  "edad": 26,
+  "media": 73,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Lautaro Bursich",
+  "posicion": "ARQ",
+  "edad": 24,
+  "media": 67,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Lucas Abascia",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 70,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Sebastián Valdez",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 71,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Rafael Barrios",
+  "posicion": "DEF",
+  "edad": 33,
+  "media": 70,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Juan Andrés Meli",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 70,
+  "valor_usd": 1100000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "José Florentín",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 72,
+  "valor_usd": 1800000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Rodrigo Atencio",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 72,
+  "valor_usd": 2500000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Matías Godoy",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 71,
+  "valor_usd": 1500000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Favio Cabral",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 70,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Elías Cabrera",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 69,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Lucas Acosta",
+  "posicion": "ARQ",
+  "edad": 31,
+  "media": 72,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Thyago Ayala",
+  "posicion": "ARQ",
+  "edad": 25,
+  "media": 67,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Juan Manuel Insaurralde",
+  "posicion": "DEF",
+  "edad": 42,
+  "media": 70,
+  "valor_usd": 200000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Elías López",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 70,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Gabriel Díaz",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 69,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Emiliano Méndez",
+  "posicion": "MED",
+  "edad": 37,
+  "media": 69,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Manuel García",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 70,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Nicolás Gaitán",
+  "posicion": "MED",
+  "edad": 38,
+  "media": 73,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Valentín Burgoa",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 70,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Lisandro López",
+  "posicion": "DEL",
+  "edad": 43,
+  "media": 69,
+  "valor_usd": 150000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Joaquín Gho",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 69,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Gabriel Gudiño",
+  "posicion": "DEL",
+  "edad": 34,
+  "media": 69,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Gonzalo Marinelli",
+  "posicion": "ARQ",
+  "edad": 37,
+  "media": 69,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Sheyko Studer",
+  "posicion": "DEF",
+  "edad": 24,
+  "media": 70,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Iván Villalba",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 70,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Luciano Abecasis",
+  "posicion": "DEF",
+  "edad": 36,
+  "media": 69,
+  "valor_usd": 300000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Tobías Ostchega",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 70,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Franco Romero",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 71,
+  "valor_usd": 1200000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Ezequiel Ham",
+  "posicion": "MED",
+  "edad": 32,
+  "media": 71,
+  "valor_usd": 1000000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Lautaro Ríos",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 70,
+  "valor_usd": 900000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Diego Tonetto",
+  "posicion": "MED",
+  "edad": 37,
+  "media": 68,
+  "valor_usd": 250000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Victorio Ramis",
+  "posicion": "DEL",
+  "edad": 32,
+  "media": 70,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Mauricio Asenjo",
+  "posicion": "DEL",
+  "edad": 32,
+  "media": 69,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Ignacio Arce",
+  "posicion": "ARQ",
+  "edad": 34,
+  "media": 72,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Nahuel Manganelli",
+  "posicion": "ARQ",
+  "edad": 25,
+  "media": 67,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Alan Barrionuevo",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 70,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Cristian Paz",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 69,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Pedro Ramírez",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 69,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Jonatan Goitía",
+  "posicion": "MED",
+  "edad": 32,
+  "media": 70,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Pablo Monje",
+  "posicion": "MED",
+  "edad": 29,
+  "media": 69,
+  "valor_usd": 600000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Milton Celiz",
+  "posicion": "MED",
+  "edad": 34,
+  "media": 70,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Guillermo Pereira",
+  "posicion": "MED",
+  "edad": 32,
+  "media": 69,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Nicolás Benegas",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 70,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Antony Alonso",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 69,
+  "valor_usd": 700000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Brian Sánchez",
+  "posicion": "DEL",
+  "edad": 33,
+  "media": 69,
+  "valor_usd": 500000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Hernán López Muñoz",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 76,
+  "valor_usd": 4600000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Gino Infantino",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 65,
+  "valor_usd": 340000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Fernando Martínez",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 67,
+  "valor_usd": 630000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Kevin Gutiérrez",
+  "posicion": "MED",
+  "edad": 29,
+  "media": 75,
+  "valor_usd": 3450000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Mateo Mendoza",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 74,
+  "valor_usd": 2880000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Pablo Minissale",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 61,
+  "valor_usd": 140000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Nicolás Tolosa",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 60,
+  "valor_usd": 60000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Manuel Guillén",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Leonardo Heredia",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 69,
+  "valor_usd": 920000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Franco Vázquez",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 65,
+  "valor_usd": 340000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Damián Batallini",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Leandro Finochietto",
+  "posicion": "ARQ",
+  "edad": 29,
+  "media": 60,
+  "valor_usd": 110000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Manuel Brondo",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 60,
+  "valor_usd": 90000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Juan Manuel Cabrera",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 60,
+  "valor_usd": 110000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Santiago Rodríguez",
+  "posicion": "DEL",
+  "edad": 29,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Jonatan Galván",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 65,
+  "valor_usd": 340000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Yair González",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Juan Cardozo",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 62,
+  "valor_usd": 170000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Lucas Ambrogio",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 65,
+  "valor_usd": 340000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Matías Lugo",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 70,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Thiago Santamaría",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Facundo Carrizo",
+  "posicion": "MED",
+  "edad": 19,
+  "media": 60,
+  "valor_usd": 30000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Alan Núñez",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 70,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Mateo Antoni",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 68,
+  "valor_usd": 750000
+ },
+ {
+  "equipo": "Argentinos Juniors",
+  "jugador": "Luciano Gómez",
+  "posicion": "DEF",
+  "edad": 30,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Clever Ferreira",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 74,
+  "valor_usd": 3220000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Juan Gabriel Rodríguez",
+  "posicion": "DEF",
+  "edad": 32,
+  "media": 64,
+  "valor_usd": 290000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Alexis Canelo",
+  "posicion": "DEL",
+  "edad": 34,
+  "media": 62,
+  "valor_usd": 170000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Julián Fernández",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Mateo Bajamich",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 66,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Mateo Coronel",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 75,
+  "valor_usd": 3450000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Gerónimo Poblete",
+  "posicion": "MED",
+  "edad": 34,
+  "media": 65,
+  "valor_usd": 340000
+ },
+ {
+  "equipo": "Atlético Tucumán",
+  "jugador": "Gonzalo Carneiro",
+  "posicion": "DEL",
+  "edad": 31,
+  "media": 66,
+  "valor_usd": 400000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Santiago Daniele",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 72,
+  "valor_usd": 1720000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Manuel Arteaga",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 65,
+  "valor_usd": 340000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Lautaro Cano",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 64,
+  "valor_usd": 290000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Diego Rodríguez",
+  "posicion": "ARQ",
+  "edad": 37,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Renzo Malanca",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 68,
+  "valor_usd": 750000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Matías Hernández",
+  "posicion": "DEL",
+  "edad": 21,
+  "media": 60,
+  "valor_usd": 60000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Alexander Machado",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Nehuén Paz",
+  "posicion": "DEF",
+  "edad": 33,
+  "media": 63,
+  "valor_usd": 200000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Alejandro Cabrera",
+  "posicion": "MED",
+  "edad": 34,
+  "media": 64,
+  "valor_usd": 260000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Marcos Echeverría",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 65,
+  "valor_usd": 320000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Adrián Balboa",
+  "posicion": "DEL",
+  "edad": 32,
+  "media": 67,
+  "valor_usd": 570000
+ },
+ {
+  "equipo": "Banfield",
+  "jugador": "Mauricio Roldán",
+  "posicion": "DEL",
+  "edad": 21,
+  "media": 60,
+  "valor_usd": 110000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Elías Pereyra",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Nicolás Orsini",
+  "posicion": "DEL",
+  "edad": 31,
+  "media": 64,
+  "valor_usd": 290000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Esteban Rolón",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 65,
+  "valor_usd": 320000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Juan Barbieri",
+  "posicion": "DEL",
+  "edad": 29,
+  "media": 63,
+  "valor_usd": 200000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Facundo Bruera",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 72,
+  "valor_usd": 2069999
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Bahiano García",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 60,
+  "valor_usd": 10000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Siro Rosané",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 67,
+  "valor_usd": 520000
+ },
+ {
+  "equipo": "Barracas Central",
+  "jugador": "Facundo Mater",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 69,
+  "valor_usd": 800000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Nicolás Meriano",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 69,
+  "valor_usd": 805000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Francisco Facello",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Agustín Baldi",
+  "posicion": "DEF",
+  "edad": 24,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Franco Rami",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 66,
+  "valor_usd": 431000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Ulises Sánchez",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 69,
+  "valor_usd": 920000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Gerónimo Heredia",
+  "posicion": "MED",
+  "edad": 21,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Gerónimo Tomasetti",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Bryan Reyna",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 73,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Elías Calderón",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 63,
+  "valor_usd": 201000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Francisco Monticelli",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Lautaro Pastrán",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Ignacio Tapia",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Matías Marín",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Belgrano",
+  "jugador": "Tiago Cravero",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Sebastián Villa",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 76,
+  "valor_usd": 6900000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Álvaro Montero",
+  "posicion": "ARQ",
+  "edad": 31,
+  "media": 76,
+  "valor_usd": 2875000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Leandro Lozano",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 76,
+  "valor_usd": 4600000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Enner Valencia",
+  "posicion": "DEL",
+  "edad": 36,
+  "media": 70,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Renzo Giampaoli",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 71,
+  "valor_usd": 1495000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Agustín Obando",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 61,
+  "valor_usd": 144000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Gonzalo Morales",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 69,
+  "valor_usd": 805000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Jabes Saralegui",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 75,
+  "valor_usd": 4025000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Maximiliano Zalazar",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 66,
+  "valor_usd": 431000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Lucas Brochero",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Nahuel Genez",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Gonzalo Maroni",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 72,
+  "valor_usd": 1610000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Gabriel Aranda",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Valentino Simoni",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 65,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Julián Ceballos",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Ignacio Rodríguez",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 71,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Agustín Lastra",
+  "posicion": "ARQ",
+  "edad": 25,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Norberto Briasco",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Santiago Dalmasso",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Sebastián Díaz Robles",
+  "posicion": "ARQ",
+  "edad": 23,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Leonel Flores",
+  "posicion": "DEL",
+  "edad": 19,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Matías Satas",
+  "posicion": "DEF",
+  "edad": 18,
+  "media": 66,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Facundo Herrera",
+  "posicion": "DEF",
+  "edad": 19,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Dylan Gorosito",
+  "posicion": "DEF",
+  "edad": 20,
+  "media": 69,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Lucas Blondel",
+  "posicion": "DEF",
+  "edad": 30,
+  "media": 72,
+  "valor_usd": 1955000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Simón Rivero",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 70,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Pedro Velurtas",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 60,
+  "valor_usd": 86000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Mateo Mendía",
+  "posicion": "DEF",
+  "edad": 22,
+  "media": 69,
+  "valor_usd": 805000
+ },
+ {
+  "equipo": "Boca Juniors",
+  "jugador": "Brian Aguirre",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 74,
+  "valor_usd": 3220000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Felipe Aguilar",
+  "posicion": "DEF",
+  "edad": 33,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Mauricio Martínez",
+  "posicion": "MED",
+  "edad": 33,
+  "media": 66,
+  "valor_usd": 431000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Darío Cáceres",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Mateo Maldonado",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 61,
+  "valor_usd": 144000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Nicolás Garrido",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Leonardo Sequeira",
+  "posicion": "DEL",
+  "edad": 31,
+  "media": 66,
+  "valor_usd": 402000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Martín Cuitiño",
+  "posicion": "DEL",
+  "edad": 21,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Lautaro Amarelle",
+  "posicion": "DEL",
+  "edad": 19,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Central Córdoba (SdE)",
+  "jugador": "Fabián Noguera",
+  "posicion": "DEF",
+  "edad": 33,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Juan Gutiérrez",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 73,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Ezequiel Burdín",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 69,
+  "valor_usd": 920000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Leandro Fernández",
+  "posicion": "DEL",
+  "edad": 35,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Fernando Román",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 67,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Tiziano Perrotta",
+  "posicion": "DEL",
+  "edad": 19,
+  "media": 73,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Matías Borgogno",
+  "posicion": "ARQ",
+  "edad": 28,
+  "media": 74,
+  "valor_usd": 3220000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Domingo Blanco",
+  "posicion": "DEL",
+  "edad": 31,
+  "media": 70,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Tomás Pérez",
+  "posicion": "DEL",
+  "edad": 20,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Jeremías Lucco",
+  "posicion": "MED",
+  "edad": 20,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Demián Domínguez",
+  "posicion": "DEF",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Maximiliano Porcel",
+  "posicion": "MED",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 86000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Lautaro Fedele",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Tomás Ortiz",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 60,
+  "valor_usd": 86000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Facundo Echevarría",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 60,
+  "valor_usd": 29000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Gastón González",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 69,
+  "valor_usd": 977000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Nicolás Palavecino",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Francisco Marco",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Facundo Masuero",
+  "posicion": "ARQ",
+  "edad": 26,
+  "media": 63,
+  "valor_usd": 201000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Aldo Maíz",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Nazareno Fúnez",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Alexis Soto",
+  "posicion": "DEF",
+  "edad": 33,
+  "media": 72,
+  "valor_usd": 920000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Lucas González",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 71,
+  "valor_usd": 1495000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Matías Miranda",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Ezequiel Cannavo",
+  "posicion": "DEF",
+  "edad": 24,
+  "media": 72,
+  "valor_usd": 3220000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Valentín Loza",
+  "posicion": "DEF",
+  "edad": 19,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Juan Miritello",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 72,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Defensa y Justicia",
+  "jugador": "Lucas Ferreira",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 71,
+  "valor_usd": 1725000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Ignacio Gariglio",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 65,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Carlos Quintana",
+  "posicion": "DEF",
+  "edad": 38,
+  "media": 73,
+  "valor_usd": 86000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Agustín Graneros",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 67,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Marcelo Ortiz",
+  "posicion": "DEF",
+  "edad": 33,
+  "media": 64,
+  "valor_usd": 259000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Kevin Semeniuk",
+  "posicion": "ARQ",
+  "edad": 24,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Ignacio Cellerino",
+  "posicion": "DEL",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Juan Blas Saman",
+  "posicion": "DEF",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Federico Barrandeguy",
+  "posicion": "DEF",
+  "edad": 30,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Bruno Cabrera",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Facundo Ardiles",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 65,
+  "valor_usd": 374000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Ángel Almada",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Thiago Lauro",
+  "posicion": "MED",
+  "edad": 21,
+  "media": 60,
+  "valor_usd": 11000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Hernán Zuliani",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Leonel Ortíz",
+  "posicion": "DEF",
+  "edad": 24,
+  "media": 64,
+  "valor_usd": 259000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Marino Arzamendia",
+  "posicion": "ARQ",
+  "edad": 28,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Tomás González",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Gonzalo Bravo",
+  "posicion": "MED",
+  "edad": 36,
+  "media": 60,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Milton Céliz",
+  "posicion": "MED",
+  "edad": 33,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Nicolás Caro Torres",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 70,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Braian Sánchez",
+  "posicion": "MED",
+  "edad": 33,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Deportivo Riestra",
+  "jugador": "Ramón González",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 60,
+  "valor_usd": 86000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Tomás Palacios",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 79,
+  "valor_usd": 9200000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Baltasar Rodríguez",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 76,
+  "valor_usd": 4600000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Marcos Rojo",
+  "posicion": "DEF",
+  "edad": 36,
+  "media": 61,
+  "valor_usd": 144000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Jalil Elías",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 72,
+  "valor_usd": 2069999
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Miguel Monsalve",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 75,
+  "valor_usd": 4025000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Matías Mansilla",
+  "posicion": "ARQ",
+  "edad": 30,
+  "media": 75,
+  "valor_usd": 2875000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Agustín Palavecino",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Ezequiel Naya",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 65,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Joaquín Correa",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 72,
+  "valor_usd": 1725000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Emanuel Dall'Aglio",
+  "posicion": "DEF",
+  "edad": 21,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Juan Cruz Guasone",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Estudiantes de La Plata",
+  "jugador": "Bautista Kociubinski",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 66,
+  "valor_usd": 402000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Facundo Fernández",
+  "posicion": "DEF",
+  "edad": 22,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Germán Guiffrey",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Matías Vargas",
+  "posicion": "DEL",
+  "edad": 29,
+  "media": 76,
+  "valor_usd": 4600000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Santiago Roggero",
+  "posicion": "ARQ",
+  "edad": 25,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Luciano Paredes",
+  "posicion": "DEF",
+  "edad": 24,
+  "media": 69,
+  "valor_usd": 862000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Esteban Fernández",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 73,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Franco Saccone",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Mirko Bonfigli",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Enzo Gaggi",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Tomás Giménez",
+  "posicion": "ARQ",
+  "edad": 28,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Matías Muñoz",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 65,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Leandro Ciccolini",
+  "posicion": "DEL",
+  "edad": 31,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima (Mendoza)",
+  "jugador": "Maximiliano Padilla",
+  "posicion": "DEF",
+  "edad": 32,
+  "media": 60,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Harlen Castillo",
+  "posicion": "ARQ",
+  "edad": 32,
+  "media": 66,
+  "valor_usd": 402000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Agustín Colazo",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 66,
+  "valor_usd": 402000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Lucas Janson",
+  "posicion": "DEL",
+  "edad": 31,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Gimnasia y Esgrima La Plata",
+  "jugador": "Alan Sosa",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 68,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Jordy Caicedo",
+  "posicion": "DEL",
+  "edad": 29,
+  "media": 75,
+  "valor_usd": 3450000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Rodrigo Fernández Cedrés",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Ignacio Pussetto",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 74,
+  "valor_usd": 1495000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Bruno Barticciotto",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 73,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Milton Ríos",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 60,
+  "valor_usd": 11000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Gabriel Alanís",
+  "posicion": "MED",
+  "edad": 32,
+  "media": 65,
+  "valor_usd": 374000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Santiago Moya",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 65,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Tomás Uribe",
+  "posicion": "DEL",
+  "edad": 19,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Rodrigo Cabral",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 67,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "Huracán",
+  "jugador": "Matías Gómez",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Matías Abaldo",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 73,
+  "valor_usd": 5750000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Imanol Machuca",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 74,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Franco Calderón",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 73,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Maximiliano Meza",
+  "posicion": "DEL",
+  "edad": 33,
+  "media": 74,
+  "valor_usd": 805000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Ezequiel Ávila",
+  "posicion": "DEL",
+  "edad": 32,
+  "media": 73,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Nahuel Banegas",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 70,
+  "valor_usd": 862000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Iván Morales",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 68,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Santiago Mele",
+  "posicion": "ARQ",
+  "edad": 28,
+  "media": 76,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Sergio Ortíz",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 61,
+  "valor_usd": 144000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Kevin López",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Walter Mazzantti",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 74,
+  "valor_usd": 2530000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Enzo Taborda",
+  "posicion": "DEL",
+  "edad": 21,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Jhonny Quiñónez",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 69,
+  "valor_usd": 920000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Federico Vera",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Tomás Rambert",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 60,
+  "valor_usd": 29000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Santiago Salle",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 71,
+  "valor_usd": 1495000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Ignacio Maestro Puch",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Manuel Tasso",
+  "posicion": "ARQ",
+  "edad": 25,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Nahuel Junco",
+  "posicion": "DEL",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Felipe Tempone",
+  "posicion": "DEL",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Josias Palais",
+  "posicion": "DEL",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Franco Paredes",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 70,
+  "valor_usd": 402000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Rodrigo Márquez",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Braian Martínez",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 67,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Patricio Ostachuk",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 63,
+  "valor_usd": 201000
+ },
+ {
+  "equipo": "Independiente",
+  "jugador": "Diego Segovia",
+  "posicion": "ARQ",
+  "edad": 26,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Alex Vigo",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Luis Díaz",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 67,
+  "valor_usd": 632000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Matías Reali",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 72,
+  "valor_usd": 1725000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Maximiliano Salas",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 76,
+  "valor_usd": 5175000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Luciano Sábato",
+  "posicion": "DEL",
+  "edad": 18,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Independiente Rivadavia",
+  "jugador": "Iván Valdez",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Jhon Córdoba",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 71,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Leonel Mosevich",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 70,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Juan Ignacio Méndez",
+  "posicion": "MED",
+  "edad": 29,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Wílder Viera",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 69,
+  "valor_usd": 862000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Lucas Sanseviero",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 69,
+  "valor_usd": 920000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Marcos Ledesma",
+  "posicion": "ARQ",
+  "edad": 29,
+  "media": 73,
+  "valor_usd": 920000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Lautaro Carrera",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Luca Klimowicz",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Leonardo Monje",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Instituto",
+  "jugador": "Nicolás Watson",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Allan Wlk",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 70,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Edwin Schulz",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Maximiliano González",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Gonzalo Lobos",
+  "posicion": "DEL",
+  "edad": 19,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Thiago Laplace",
+  "posicion": "MED",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Lanús",
+  "jugador": "Pity Rodríguez",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 63,
+  "valor_usd": 201000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Lorenzo Faravelli",
+  "posicion": "MED",
+  "edad": 33,
+  "media": 70,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Mateo García",
+  "posicion": "DEL",
+  "edad": 29,
+  "media": 71,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Alan Soñora",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Lautaro Giannetti",
+  "posicion": "DEF",
+  "edad": 32,
+  "media": 71,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Franco Escobar",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Lucas Carrizo",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 69,
+  "valor_usd": 920000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Santiago Solari",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 75,
+  "valor_usd": 3680000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Lucas Gómez",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Julián Contrera",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 69,
+  "valor_usd": 805000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Juan Espínola",
+  "posicion": "ARQ",
+  "edad": 32,
+  "media": 73,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Thomas Rios",
+  "posicion": "DEL",
+  "edad": 19,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Fabricio Tirado",
+  "posicion": "MED",
+  "edad": 21,
+  "media": 60,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Newell's Old Boys",
+  "jugador": "Faustino Piotti",
+  "posicion": "ARQ",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Bruno Sepúlveda",
+  "posicion": "DEL",
+  "edad": 33,
+  "media": 64,
+  "valor_usd": 259000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Nicolás López",
+  "posicion": "DEL",
+  "edad": 32,
+  "media": 69,
+  "valor_usd": 920000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Fabricio López",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Gastón Togni",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 73,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Luciano Giménez",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Santiago Postel",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Juan Pablo Cozzani",
+  "posicion": "ARQ",
+  "edad": 27,
+  "media": 74,
+  "valor_usd": 3680000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Fernando Juárez",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 71,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Juan Pablo Pignani",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 60,
+  "valor_usd": 86000
+ },
+ {
+  "equipo": "Platense",
+  "jugador": "Gonzalo Valdivia",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 60,
+  "valor_usd": 11000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Matías Pérez",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 73,
+  "valor_usd": 3105000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Gastón Lodico",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 74,
+  "valor_usd": 4370000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Ulises Ortegoza",
+  "posicion": "MED",
+  "edad": 29,
+  "media": 75,
+  "valor_usd": 2069999
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Leandro Córdoba",
+  "posicion": "DEL",
+  "edad": 21,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Alfonso Espino",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 72,
+  "valor_usd": 1034999
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Matías Kranevitter",
+  "posicion": "MED",
+  "edad": 33,
+  "media": 75,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Lautaro Díaz",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 74,
+  "valor_usd": 1725000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Leonel Pérez",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 71,
+  "valor_usd": 6900000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Juan Barinaga",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 75,
+  "valor_usd": 3220000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Evelio Cardozo",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 61,
+  "valor_usd": 144000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "David González",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Santiago Quirós",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 67,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Juan Elordi",
+  "posicion": "DEF",
+  "edad": 32,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Matías Bergara",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 61,
+  "valor_usd": 144000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Ignacio Galván",
+  "posicion": "DEF",
+  "edad": 24,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Francisco Fraga",
+  "posicion": "DEL",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Alberto Campo",
+  "posicion": "DEL",
+  "edad": 19,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Alejandro Tello",
+  "posicion": "MED",
+  "edad": 18,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Richard Sánchez",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 73,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Patricio Tanda",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Ramiro Degregorio",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Racing Club",
+  "jugador": "Héctor Fértoli",
+  "posicion": "DEL",
+  "edad": 32,
+  "media": 71,
+  "valor_usd": 374000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Thiago Almada",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 85,
+  "valor_usd": 23000000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Ángel Correa",
+  "posicion": "DEL",
+  "edad": 31,
+  "media": 83,
+  "valor_usd": 9200000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Tobías Andrada",
+  "posicion": "MED",
+  "edad": 19,
+  "media": 79,
+  "valor_usd": 10350000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Mauro Arambarri",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 79,
+  "valor_usd": 9200000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Francisco Ortega",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 75,
+  "valor_usd": 8050000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Rafael Borré",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 79,
+  "valor_usd": 4025000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Lucas Beltrán",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 80,
+  "valor_usd": 9200000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Giovanni González",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 74,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Nicolás Otamendi",
+  "posicion": "DEF",
+  "edad": 38,
+  "media": 81,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Tiago Serrago",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 72,
+  "valor_usd": 1725000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Tomás Nasif",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 71,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Conan Ledesma",
+  "posicion": "ARQ",
+  "edad": 33,
+  "media": 71,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Santiago Espíndola",
+  "posicion": "MED",
+  "edad": 18,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Lautaro Pereyra",
+  "posicion": "MED",
+  "edad": 18,
+  "media": 68,
+  "valor_usd": 201000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Lucas Silva",
+  "posicion": "MED",
+  "edad": 19,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "David Martínez",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 71,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "River Plate",
+  "jugador": "Daniel Zabala",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 86000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Franco Cervi",
+  "posicion": "DEL",
+  "edad": 32,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Sebastián Zaracho",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Axel Werner",
+  "posicion": "ARQ",
+  "edad": 30,
+  "media": 71,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Tomás Badaloni",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 76,
+  "valor_usd": 4600000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Alan Rodríguez",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 73,
+  "valor_usd": 2645000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Alan Rodríguez (PY)",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 70,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Agustín Bravo",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 60,
+  "valor_usd": 29000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Kevin Ortiz",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 71,
+  "valor_usd": 862000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Elías Ocampo",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 63,
+  "valor_usd": 201000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Maximiliano Lovera",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 71,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Giovanni Bogado",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 66,
+  "valor_usd": 402000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Tomás O'Connor",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Rosario Central",
+  "jugador": "Franco Frías",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Danilo Arboleda",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 69,
+  "valor_usd": 920000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Emiliano Amor",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 67,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Juan Pablo Álvarez",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Gustavo Del Prete",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 70,
+  "valor_usd": 1034999
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Martín Río",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 72,
+  "valor_usd": 2069999
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Facundo Farías",
+  "posicion": "MED",
+  "edad": 24,
+  "media": 74,
+  "valor_usd": 2875000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Mauro Pérez",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 63,
+  "valor_usd": 201000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Francisco Flores",
+  "posicion": "DEF",
+  "edad": 24,
+  "media": 64,
+  "valor_usd": 259000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Lautaro López Kaleniuk",
+  "posicion": "ARQ",
+  "edad": 25,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Agustín Lamosa",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "San Lorenzo",
+  "jugador": "Jeremías James",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 65,
+  "valor_usd": 374000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Elián Giménez",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Tomás Fernández",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Mauro Luque",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Agustín Nadruz",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Iván Arboleda",
+  "posicion": "ARQ",
+  "edad": 30,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Carlos Villalba",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 67,
+  "valor_usd": 632000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Ulises Giménez",
+  "posicion": "DEF",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Jonathan Herrera",
+  "posicion": "DEL",
+  "edad": 34,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Julián Mavilla",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "David Gallardo",
+  "posicion": "DEL",
+  "edad": 29,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Santiago Morales",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Sarmiento (Junín)",
+  "jugador": "Federico Andueza",
+  "posicion": "DEF",
+  "edad": 29,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Román Riquelme",
+  "posicion": "DEF",
+  "edad": 24,
+  "media": 72,
+  "valor_usd": 1955000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Federico Fattori",
+  "posicion": "MED",
+  "edad": 33,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Ezequiel Unsain",
+  "posicion": "ARQ",
+  "edad": 31,
+  "media": 73,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Valentín Fascendini",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 71,
+  "valor_usd": 1495000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Cristian Pavón",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 74,
+  "valor_usd": 2875000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Agustín Álvarez",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 73,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Diego Barrera",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 72,
+  "valor_usd": 1725000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Lucas Suárez",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Emanuel Reynoso",
+  "posicion": "MED",
+  "edad": 31,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Nahuel Bustos",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 72,
+  "valor_usd": 1725000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Franco Moyano",
+  "posicion": "MED",
+  "edad": 29,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Tomás Kummer",
+  "posicion": "DEF",
+  "edad": 22,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Laureano Martínez",
+  "posicion": "ARQ",
+  "edad": 24,
+  "media": 61,
+  "valor_usd": 144000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Luis Sequeira",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Joaquín Blázquez",
+  "posicion": "ARQ",
+  "edad": 25,
+  "media": 61,
+  "valor_usd": 144000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Gonzalo Álvez",
+  "posicion": "MED",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 86000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Timoteo Chamorro",
+  "posicion": "DEF",
+  "edad": 20,
+  "media": 60,
+  "valor_usd": 29000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Kevin Mantilla",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 70,
+  "valor_usd": 1034999
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "Luis Angulo",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 71,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "Talleres de Córdoba",
+  "jugador": "David Zalazar",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 69,
+  "valor_usd": 632000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Santiago López",
+  "posicion": "DEL",
+  "edad": 20,
+  "media": 76,
+  "valor_usd": 4600000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Mauro Méndez",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 74,
+  "valor_usd": 2875000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Jerónimo Dómina",
+  "posicion": "DEL",
+  "edad": 20,
+  "media": 70,
+  "valor_usd": 1725000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Ian Subiabre",
+  "posicion": "DEL",
+  "edad": 19,
+  "media": 75,
+  "valor_usd": 4025000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Nicolás Dubersarsky",
+  "posicion": "MED",
+  "edad": 21,
+  "media": 71,
+  "valor_usd": 1725000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Lautaro Morales",
+  "posicion": "ARQ",
+  "edad": 26,
+  "media": 72,
+  "valor_usd": 632000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Gonzalo Requena",
+  "posicion": "DEF",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Darío Sarmiento",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Blas Armoa",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 71,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Brian Leizza",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Alan Sosa (ARQ)",
+  "posicion": "ARQ",
+  "edad": 30,
+  "media": 65,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Juan Cruz Esquivel",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Camilo Viganoni",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Federico Tévez",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Tigre",
+  "jugador": "Tomás Lecanda",
+  "posicion": "DEF",
+  "edad": 24,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Alejo Macelli",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 67,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Matías Rocha",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Eric Ramírez",
+  "posicion": "DEL",
+  "edad": 29,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Ignacio Malcorra",
+  "posicion": "MED",
+  "edad": 38,
+  "media": 75,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Tobías Rubio",
+  "posicion": "DEF",
+  "edad": 22,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Joaquín Mosqueira",
+  "posicion": "MED",
+  "edad": 21,
+  "media": 72,
+  "valor_usd": 1380000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Juan Pintado",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 73,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Gastón Arturia",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 63,
+  "valor_usd": 201000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Junior Marabel",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 75,
+  "valor_usd": 4025000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Daniel Juárez",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 61,
+  "valor_usd": 144000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Mauro Luna Diale",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 67,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Fernando Díaz",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Unión de Santa Fe",
+  "jugador": "Thiago Cardozo",
+  "posicion": "ARQ",
+  "edad": 30,
+  "media": 73,
+  "valor_usd": 3680000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Ronaldo Martínez",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 71,
+  "valor_usd": 4600000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Facundo Sanguinetti",
+  "posicion": "ARQ",
+  "edad": 25,
+  "media": 74,
+  "valor_usd": 2875000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Felipe Bussio",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 65,
+  "valor_usd": 374000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Kevin Vázquez",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 71,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Agustín Lagos",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 70,
+  "valor_usd": 1034999
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Manuel Fernández",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 60,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Jonathan Berón",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 63,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Tomás Cavanagh",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 65,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Michael Santos",
+  "posicion": "DEL",
+  "edad": 33,
+  "media": 73,
+  "valor_usd": 402000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Luis Ayala",
+  "posicion": "MED",
+  "edad": 21,
+  "media": 65,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Raúl Cabral",
+  "posicion": "MED",
+  "edad": 21,
+  "media": 67,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Leonel Roldán",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Patricio Pernicone",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 67,
+  "valor_usd": 575000
+ },
+ {
+  "equipo": "Vélez Sarsfield",
+  "jugador": "Francisco Pozzo",
+  "posicion": "DEL",
+  "edad": 23,
+  "media": 60,
+  "valor_usd": 115000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Felipe Cairus",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 69,
+  "valor_usd": 805000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Juan Strumia",
+  "posicion": "ARQ",
+  "edad": 27,
+  "media": 66,
+  "valor_usd": 460000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Diego Viera",
+  "posicion": "DEF",
+  "edad": 35,
+  "media": 63,
+  "valor_usd": 201000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Rodrigo Fernández",
+  "posicion": "DEL",
+  "edad": 19,
+  "media": 72,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Benjamín Schamine",
+  "posicion": "MED",
+  "edad": 22,
+  "media": 65,
+  "valor_usd": 316000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Matías González",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 62,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Bruno Leyes",
+  "posicion": "MED",
+  "edad": 25,
+  "media": 71,
+  "valor_usd": 2645000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Facundo Altamira",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 70,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Gonzalo Abrego",
+  "posicion": "MED",
+  "edad": 26,
+  "media": 70,
+  "valor_usd": 1034999
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Braian Salvareschi",
+  "posicion": "DEF",
+  "edad": 27,
+  "media": 64,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Gastón Moreyra",
+  "posicion": "MED",
+  "edad": 27,
+  "media": 60,
+  "valor_usd": 29000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Fabricio Oviedo",
+  "posicion": "DEL",
+  "edad": 22,
+  "media": 64,
+  "valor_usd": 259000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Agustín Auzmendi",
+  "posicion": "DEL",
+  "edad": 29,
+  "media": 73,
+  "valor_usd": 2300000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Kevin Parzajuk",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 64,
+  "valor_usd": 259000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Luca Martínez Dupuy",
+  "posicion": "DEL",
+  "edad": 26,
+  "media": 70,
+  "valor_usd": 1150000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Federico Rasmussen",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 73,
+  "valor_usd": 287000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Daniel Barrea",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 70,
+  "valor_usd": 517000
+ },
+ {
+  "equipo": "Godoy Cruz",
+  "jugador": "Sebastián Lomónaco",
+  "posicion": "DEL",
+  "edad": 28,
+  "media": 68,
+  "valor_usd": 690000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Yair Bonnín",
+  "posicion": "ARQ",
+  "edad": 36,
+  "media": 64,
+  "valor_usd": 144000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Roberto León",
+  "posicion": "ARQ",
+  "edad": 25,
+  "media": 62,
+  "valor_usd": 25000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Mauricio Nievas",
+  "posicion": "ARQ",
+  "edad": 28,
+  "media": 62,
+  "valor_usd": 25000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Matías Montero",
+  "posicion": "ARQ",
+  "edad": 29,
+  "media": 62,
+  "valor_usd": 25000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Lucas Toffoletti",
+  "posicion": "ARQ",
+  "edad": 22,
+  "media": 62,
+  "valor_usd": 25000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Facundo Giacopuzzi",
+  "posicion": "DEF",
+  "edad": 25,
+  "media": 69,
+  "valor_usd": 805000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Nicolás Ortiz",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 66,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Alejandro Gutiérrez",
+  "posicion": "DEF",
+  "edad": 31,
+  "media": 63,
+  "valor_usd": 86000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Franco Godoy",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 63,
+  "valor_usd": 29000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Víctor Cabrera",
+  "posicion": "DEF",
+  "edad": 33,
+  "media": 63,
+  "valor_usd": 12000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Thiago Yossen",
+  "posicion": "DEF",
+  "edad": 22,
+  "media": 63,
+  "valor_usd": 12000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Joaquín Obdrzalek",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 62,
+  "valor_usd": 25000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Lucas Diarte",
+  "posicion": "DEF",
+  "edad": 33,
+  "media": 65,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Fernando Bersano",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 65,
+  "valor_usd": 201000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Claudio Corvalán",
+  "posicion": "DEF",
+  "edad": 37,
+  "media": 63,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Diego Martínez",
+  "posicion": "DEF",
+  "edad": 34,
+  "media": 63,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Agustín Sosa",
+  "posicion": "DEF",
+  "edad": 26,
+  "media": 66,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Álvaro Dionisio",
+  "posicion": "DEF",
+  "edad": 28,
+  "media": 63,
+  "valor_usd": 57000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Federico Recalde",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 66,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Facundo Ospitaleche",
+  "posicion": "MED",
+  "edad": 30,
+  "media": 66,
+  "valor_usd": 288000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Marcelo Meli",
+  "posicion": "MED",
+  "edad": 34,
+  "media": 65,
+  "valor_usd": 230000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Julián Cosi",
+  "posicion": "MED",
+  "edad": 28,
+  "media": 64,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Nazareno Solís",
+  "posicion": "MED",
+  "edad": 32,
+  "media": 66,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Ezequiel Montagna",
+  "posicion": "MED",
+  "edad": 32,
+  "media": 63,
+  "valor_usd": 86000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Estanislao Jara",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 63,
+  "valor_usd": 29000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Leonardo Marinucci",
+  "posicion": "DEL",
+  "edad": 33,
+  "media": 66,
+  "valor_usd": 259000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Camilo Machado",
+  "posicion": "DEL",
+  "edad": 27,
+  "media": 64,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Gabriel Gudiño",
+  "posicion": "DEL",
+  "edad": 34,
+  "media": 63,
+  "valor_usd": 29000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Yamil García",
+  "posicion": "DEL",
+  "edad": 25,
+  "media": 63,
+  "valor_usd": 29000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Juan Peinipil",
+  "posicion": "DEL",
+  "edad": 24,
+  "media": 66,
+  "valor_usd": 345000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Nicolás Servetto",
+  "posicion": "DEL",
+  "edad": 30,
+  "media": 64,
+  "valor_usd": 172000
+ },
+ {
+  "equipo": "Deportivo Madryn",
+  "jugador": "Luis Silba",
+  "posicion": "DEL",
+  "edad": 36,
+  "media": 63,
+  "valor_usd": 57000
+ }
 ]
