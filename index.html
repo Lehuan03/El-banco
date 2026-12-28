@@ -616,18 +616,84 @@ campo:()=>sala("#6bb8e8","#2f8f4e",rep(12,i=>C(i*36,108,24,"#1f6b3f"))+arco(40)+
 juv:()=>sala("#9fd4f5","#3a9d5c",C(345,35,20,"#fde047")+arco(250)+rep(4,i=>C(50+i*45,92,11,"#f2c9a0")+R(39+i*45,103,22,30,"var(--c1)",6))+pelota(225,142)),
 mk:()=>sala("#4a2f22","#7c5a3a",R(30,18,120,70,"#93c5fd",4)+`<path d="M90 18v70M30 53h120" stroke="#fff" stroke-width="4"/>`+rep(3,i=>R(265+i*40,45,22,26,"#fbbf24",9)+R(272+i*40,71,8,12,"#fbbf24"))+R(255,83,135,7,"#c99a6b")+R(95,105,210,42,"#3b2418",6)+R(175,80,50,30,"#111827",3)+R(115,100,40,6,"#fff")),
 sala:()=>sala("#1e293b","#475569",R(30,15,190,88,"#f8fafc",5)+`<path d="M55 40l18 18m0-18l-18 18M170 70l18 18m0-18l-18 18M80 50q50-30 90 22" stroke="#dc2626" stroke-width="3" fill="none"/>`+C(120,75,9,"#2563eb")+R(250,22,125,72,"#0f172a",5)+rep(5,i=>R(265+i*21,80-(i*17%43)-8,13,(i*17%43)+8,"#4ade80"))+R(60,122,280,20,"#7c5a3a",8))};
-function pizarra(){
- const n=FORM[S.form];let k=0,o="";
- n.forEach((q,l)=>{for(let j=0;j<q;j++,k++){const id=S.xi[k],x=SQ[S.club][id];if(!x)continue;
-  const px=360*(j+1)/(q+1)+20,py=[490,370,230,90][l]+(q>3&&(j==0||j==q-1)?-18:0),off=x.p!=POS[l]&&!knows(x,POS[l]);
-  o+=`<g role="button" tabindex="0" onclick="pick(${id})">${sel===id?C(px,py,31,"#b7f34a"):""}<path d="M${px-13} ${py-20}h9l4 5 4-5h9l11 11-7 9-5-4v24h-24v-24l-5 4-7-9z" fill="${l?"var(--c1)":"#fbbf24"}" stroke="${off?"#f97316":"var(--c2)"}" stroke-width="${off?4:2}"/><text x="${px}" y="${py+5}">${x.m}</text><text x="${px}" y="${py+31}">${x.n.split(" ").slice(-1)[0]}${x.n==S.cap?" (C)":""}</text></g>`}});
- return `<svg class="pizarra" viewBox="0 0 400 550">${R(0,0,400,550,"#2f8f4e",16)}${rep(5,i=>R(0,i*110,400,55,"#ffffff0d"))}<g style="cursor:default" fill="none" stroke="#e9fff0aa" stroke-width="2"><rect x="14" y="14" width="372" height="522"/><path d="M14 275h372"/><circle cx="200" cy="275" r="52"/><path d="M110 14v66h180V14M110 536v-66h180v66"/></g>${o}</svg>`}
+const pizarra=()=>window.board();
 const prev=render;
 render=function(){
  prev();
  if(!S||view=="match"||!ESC[view])return;
  const el=document.getElementById("app");
  el.innerHTML=ESC[view]()+(view=="vest"?el.innerHTML.replace('<p><small>Tocá',pizarra()+'<p><small>Tocá'):el.innerHTML);
+};
+})();
+</script>
+<style id="vivo">
+.cancha{display:block;width:100%;aspect-ratio:8/5;border-radius:16px;margin-bottom:12px;box-shadow:0 10px 24px #0008}
+.pizarra.mover{touch-action:none;outline:3px dashed var(--ac)}.pizarra g[data-k]{cursor:grab;user-select:none}
+</style>
+<script>
+(()=>{
+const LAY={"4-4-2":[[4,390],[4,240],[2,95]],"4-3-3":[[4,390],[3,250],[3,100]],"3-5-2":[[3,390],[5,240],[2,95]],"5-3-2":[[5,390],[3,240],[2,95]],"4-2-3-1":[[4,400],[2,305],[3,190],[1,80]],"4-1-4-1":[[4,400],[1,315],[4,210],[1,85]],"3-4-3":[[3,390],[4,245],[3,100]],"4-5-1":[[4,390],[5,235],[1,90]],"5-4-1":[[5,390],[4,240],[1,95]],"4-2-4":[[4,390],[2,255],[4,100]]};
+const lin=y=>y>345?1:y>165?2:3;
+for(const n in LAY){const f=[1,0,0,0];LAY[n].forEach(([q,y])=>f[lin(y)]+=q);FORM[n]=f}
+FORM.Personalizada=[1,4,4,2];
+const base=n=>{const o=[[200,500]];LAY[n].forEach(([q,y])=>{for(let j=0;j<q;j++)o.push([360*(j+1)/(q+1)+20,y+(q>3&&(!j||j==q-1)?-16:0)])});return o};
+const coords=()=>S.form=="Personalizada"&&S.pos?S.pos:base(LAY[S.form]?S.form:"4-4-2");
+let mover=false,aviso="",vel=800,drag=null;
+window.board=()=>{const pos=coords(),sl=slots();let o="";
+ S.xi.forEach((id,k)=>{const x=SQ[S.club][id];if(!x)return;const[px,py]=pos[k],off=x.p!=sl[k]&&!knows(x,sl[k]);
+  o+=`<g data-k="${k}" data-id="${id}" transform="translate(${px},${py})">${sel===id?'<circle r="31" fill="#b7f34a"/>':""}<path d="M-13-20h9l4 5 4-5h9l11 11-7 9-5-4v24h-24v-24l-5 4-7-9z" fill="${k?"var(--c1)":"#fbbf24"}" stroke="${off?"#f97316":"var(--c2)"}" stroke-width="${off?4:2}"/><text y="5">${x.m}</text><text y="31">${x.n.split(" ").slice(-1)[0]}${x.n==S.cap?" (C)":""}</text></g>`});
+ return `<p><button class="${mover?"on":""}" onclick="moverJ()">${mover?"Listo, dejar de mover":"Mover jugadores"}</button> <small>${aviso||(mover?"Arrastrá un jugador (menos el arquero).":"Tocá un jugador y después un suplente.")}</small></p><svg class="pizarra ${mover?"mover":""}" viewBox="0 0 400 550"><rect width="400" height="550" rx="16" fill="#2f8f4e"/><g fill="none" stroke="#e9fff0aa" stroke-width="2"><rect x="14" y="14" width="372" height="522"/><path d="M14 275h372M110 14v66h180V14M110 536v-66h180v66"/><circle cx="200" cy="275" r="52"/></g>${o}</svg>`};
+window.moverJ=()=>{mover=!mover;aviso="";render()};
+window.velo=()=>{vel=vel==800?300:800;if(L&&L.on){clearInterval(timer);timer=setInterval(tick,vel)}render()};
+function soltar(k,x,y){
+ const pos=coords().map(c=>[...c]);pos[k]=[Math.round(x),Math.round(y)];
+ const r=S.xi.slice(1).map((id,i)=>({id,p:pos[i+1]})).sort((a,b)=>lin(a.p[1])-lin(b.p[1])||a.p[0]-b.p[0]),f=[1,0,0,0];r.forEach(e=>f[lin(e.p[1])]++);
+ if(f.includes(0)){aviso="Necesitás al menos un jugador en defensa, medio y ataque.";return render()}
+ S.xi=[S.xi[0],...r.map(e=>e.id)];S.pos=[pos[0],...r.map(e=>e.p)];S.cf=FORM.Personalizada=f;S.form="Personalizada";aviso="Formación personalizada: "+f.slice(1).join("-");save();render()}
+const punto=(s,e)=>{const r=s.getBoundingClientRect();return[Math.max(25,Math.min(375,(e.clientX-r.left)*400/r.width)),Math.max(35,Math.min(470,(e.clientY-r.top)*550/r.height))]};
+addEventListener("pointerdown",e=>{const g=e.target.closest&&e.target.closest("g[data-k]");if(!g)return;e.preventDefault();drag={g,s:g.ownerSVGElement,x:e.clientX,y:e.clientY,m:false}});
+addEventListener("pointermove",e=>{if(!drag||!mover||drag.g.dataset.k=="0")return;if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>8)drag.m=true;if(drag.m)drag.g.setAttribute("transform",`translate(${punto(drag.s,e)})`)});
+addEventListener("pointerup",e=>{if(!drag)return;const d=drag;drag=null;if(d.m)soltar(+d.g.dataset.k,...punto(d.s,e));else if(!mover)pick(+d.g.dataset.id)});
+addEventListener("pointercancel",()=>drag=null);
+const oSetF=setF;
+setF=v=>{if(v!="Personalizada")return oSetF(v);const p=coords().map(c=>[...c]);S.cf=FORM.Personalizada=[...FORM[S.form]];S.pos=p;S.form=v;mover=true;save();render()};
+const oStart=start;start=()=>{oStart();if(L){L.form=S.form;L.pos=S.pos;L.cf=S.cf;mover=false;aviso=""}};
+const oFin=finish;finish=()=>{const f=L.form,p=L.pos,c=L.cf;oFin();S.form=f;S.pos=p;if(c)S.cf=FORM.Personalizada=c;save()};
+play=()=>{L.on=!L.on;clearInterval(timer);if(L.on){sel=null;mover=false;timer=setInterval(tick,vel)}render()};
+
+const cv=document.createElement("canvas");cv.className="cancha";cv.width=800;cv.height=500;
+let P=[],ball={x:400,y:250},dest=ball,lleva=0,pase=0,visto="",grito=0,texto="",raf=0,partido=null;
+function armar(){partido=L;const mio=coords(),riv=base("4-4-2");P=[];[L.h,L.a].forEach((t,lado)=>(t==S.club?mio:riv).forEach((c,k)=>P.push({lado,k,t,x:400,y:250})));visto=L.log[0];grito=0}
+function evento(){const l=L.log[0];if(l===visto)return;visto=l;if(!l)return;
+ const lado=[L.h,L.a].findIndex(t=>[`(${CLUBS[t]})`,`de ${CLUBS[t]}!`,`para ${CLUBS[t]}:`].some(s=>l.includes(s)));if(lado<0)return;
+ const gol=l.includes("¡Gol");dest={x:lado?(gol?22:60):(gol?778:740),y:gol?250:150+Math.random()*200};pase=performance.now()+(gol?1800:700);texto=gol?"¡GOOOL!":l.includes("Penal")?"PENAL":l.includes("Tiro libre")?"TIRO LIBRE":"¡UY!";grito=performance.now()+(gol?2000:900)}
+function cuadro(now){
+ if(!cv.isConnected||!L){raf=0;return}raf=requestAnimationFrame(cuadro);
+ const g=cv.getContext("2d"),col=getComputedStyle(document.documentElement).getPropertyValue("--c1").trim()||"#b7f34a",mio=coords();
+ evento();
+ if(L.on){if(now>pase){const op=Math.random()<.25,l=op?1-P[lleva].lado:P[lleva].lado;lleva=l*11+1+(Math.random()*10|0);dest=null;pase=now+vel*.9}
+  const d=dest||P[lleva];ball.x+=(d.x-ball.x)*.12;ball.y+=(d.y-ball.y)*.12}
+ P.forEach((j,i)=>{const c=j.t==S.club?mio[j.k]:base("4-4-2")[j.k];let d=(500-c[1])/500*.62+.04,x=d*800;if(j.lado)x=800-x;
+  if(j.k)x+=(ball.x-400)*.45;else x+=(ball.x-400)*.04;const y=(j.lado?400-c[0]:c[0])/400*500+(j.k?(ball.y-250)*.2:(ball.y-250)*.25);
+  const t=now/400+i*1.7;j.x+=(x+(L.on?Math.sin(t)*14:0)-j.x)*.05;j.y+=(y+(L.on?Math.cos(t*.8)*12:0)-j.y)*.05});
+ for(let i=0;i<10;i++){g.fillStyle=i%2?"#2f8f4e":"#2b8447";g.fillRect(i*80,0,80,500)}
+ g.strokeStyle="#e9fff0bb";g.lineWidth=2;g.strokeRect(14,14,772,472);g.beginPath();g.moveTo(400,14);g.lineTo(400,486);g.stroke();g.beginPath();g.arc(400,250,60,0,7);g.stroke();[14,676].forEach(x=>g.strokeRect(x,130,110,240));[2,786].forEach(x=>g.strokeRect(x,205,12,90));
+ g.font="700 14px sans-serif";g.textAlign="center";g.textBaseline="middle";
+ P.forEach((j,i)=>{const m=j.t==S.club;g.beginPath();g.arc(j.x,j.y,13,0,7);g.fillStyle=j.k?(m?col:"#f8fafc"):"#fbbf24";g.fill();g.strokeStyle=i==lleva&&!dest?"#fde047":m?"#fff":"#111";g.lineWidth=i==lleva&&!dest?5:2;g.stroke();g.fillStyle=m?"#fff":"#111";g.fillText(j.k+1,j.x,j.y)});
+ g.beginPath();g.arc(ball.x,ball.y,7,0,7);g.fillStyle="#fff";g.fill();g.strokeStyle="#000";g.lineWidth=2;g.stroke();
+ if(now<grito){g.font="800 72px sans-serif";g.lineWidth=8;g.strokeText(texto,400,110);g.fillStyle="#fde047";g.fillText(texto,400,110)}
+}
+const prev=render;
+render=function(){
+ if(S&&S.cf)FORM.Personalizada=S.cf;
+ prev();
+ if(!S||view!="match")return;
+ const el=document.getElementById("app");if(!el.querySelector)return;
+ const marcador=el.querySelector(".score");if(!marcador)return;
+ if(partido!==L)armar();
+ marcador.after(cv);if(!raf)raf=requestAnimationFrame(cuadro);
+ if(!L.end)cv.nextElementSibling.insertAdjacentHTML("beforeend",` <select aria-label="Formación" onchange="setF(this.value)">${opts(FORM,S.form)}</select> <button onclick="velo()">${vel==800?"Velocidad x1":"Velocidad x2"}</button>`);
+ if(!L.on&&!L.end)el.querySelector(".log").insertAdjacentHTML("afterend",window.board());
 };
 })();
 </script>
