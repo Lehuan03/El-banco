@@ -550,7 +550,7 @@ function paint(){
 }
 new MutationObserver(paint).observe(app,{childList:true,subtree:true});paint();})();
 </script><style>
-.iso{display:block;width:100%;max-width:560px;margin:auto}.iso g[onclick]{cursor:pointer}.iso g[onclick]:hover{filter:brightness(1.2)}
+.iso{display:block;width:100%;max-width:720px;margin:auto}.iso g[onclick]{cursor:pointer}.iso g[onclick]:hover{filter:brightness(1.2)}
 .iso text{font:700 13px "Barlow Semi Condensed",system-ui,sans-serif;fill:#fff;text-anchor:middle}
 .av{animation:av 1.4s ease-in-out infinite}@keyframes av{50%{transform:translateY(-4px)}}@media(prefers-reduced-motion:reduce){.av{animation:none}}
 .back{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:5;box-shadow:0 6px 18px #000a}
@@ -572,9 +572,9 @@ function mapa(){
  ${poly([[200,20],[398,200],[398,470],[200,615],[2,470],[2,200]],"#1d5c38")}
  <path d="M200 185L200 470M95 290L300 420M300 290L95 430" stroke="#c9b98f" stroke-width="11" fill="none" opacity=".75"/>
  ${lugar("estadio",box(200,125,112,34,"#cbd5e1","#64748b","#94a3b8")+poly(rombo(200,91,94),c)+cancha(200,93,70)+luces+cartel(200,197,"ESTADIO")+aviso(200,34,n&&n.m?"Día de partido":""))}
- ${lugar("vest",box(82,265,55,32,c,"#d8d2c4","#f1ede2")+ventanas(82,265,55,30)+cartel(80,310,"VESTUARIO")+aviso(80,212,mal?"Revisá el 11":""))}
+ ${lugar("vest",box(82,250,55,32,c,"#d8d2c4","#f1ede2")+ventanas(82,250,55,30)+cartel(80,295,"VESTUARIO")+aviso(80,197,mal?"Revisá el 11":""))}
  ${lugar("juv",cancha(312,270,74)+box(348,246,18,18,"#f59e0b","#b45309","#d97706")+cartel(312,323,"INFERIORES"))}
- ${lugar("mk",box(90,435,52,88,"#94a3b8","#334e68","#486581")+ventanas(90,435,52,88)+cartel(90,478,"OFICINA")+aviso(90,310+8,S.of?"Oferta recibida":open_()?"Mercado abierto":""))}
+ ${lugar("mk",box(90,435,52,88,"#94a3b8","#334e68","#486581")+ventanas(90,435,52,88)+cartel(90,478,"OFICINA")+aviso(90,328,S.of?"Oferta recibida":open_()?"Mercado abierto":""))}
  ${lugar("sala",box(308,420,58,46,"#475569","#7c2d12","#9a3412")+ventanas(308,420,58,44)+`<path d="M308 374v-30" stroke="#e2e8f0" stroke-width="3"/><circle cx="308" cy="342" r="6" fill="#f87171"/>`+cartel(308,466,"SALA DE ANÁLISIS"))}
  ${lugar("campo",cancha(202,530,100)+[[170,522],[200,540],[232,526]].map(([x,y])=>`<path d="M${x-5} ${y}l5-13 5 13z" fill="#fb923c"/>`).join("")+cartel(202,594,"PRÁCTICA"))}
  </svg>`}
@@ -598,6 +598,37 @@ render=function(){
 };
 choose=function(i){origChoose(i);view="map";render()};
 view="map";if(S)render();
+})();
+</script>
+<style id="interiores">
+.escena{display:block;width:100%;border-radius:16px;margin-bottom:12px;box-shadow:0 10px 24px #0008}
+.pizarra{display:block;width:100%;max-width:440px;margin:0 auto 14px}.pizarra g{cursor:pointer}.pizarra text{font:700 13px "Barlow Semi Condensed",system-ui,sans-serif;fill:#fff;text-anchor:middle;paint-order:stroke;stroke:#000a;stroke-width:3px}
+</style>
+<script>
+(()=>{
+const R=(x,y,w,h,f,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`,C=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`,rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join("");
+const sala=(pared,piso,obj)=>`<svg class="escena" viewBox="0 0 400 160" aria-hidden="true">${R(0,0,400,110,pared)}${R(0,110,400,50,piso)}${obj}</svg>`;
+const arco=x=>`<path d="M${x} 120V70h90v50M${x+15} 70v42M${x+45} 70v42M${x+75} 70v42M${x} 91h90" stroke="#fff" stroke-width="3" fill="none"/>`,pelota=(x,y)=>C(x,y,9,"#fff")+C(x,y,3,"#111");
+const ESC={
+estadio:()=>sala("#0b1b33","#2f8f4e",R(0,45,400,65,"#334155")+rep(120,i=>C(8+(i%30)*13.2,55+(i/30|0)*14,4,i%3?"var(--c1)":"var(--c2)"))+rep(2,i=>R(20+i*330,8,30,14,"#fff7b0",3))+arco(155)+pelota(200,140)),
+vest:()=>sala("#1f2f3d","#8a6a4a",rep(7,i=>R(12+i*55,18,46,88,"#6b4a2f",4)+`<path d="M${23+i*55} 36l8-6h8l8 6-5 8-3-2v30H${31+i*55}V42l-3 2z" fill="var(--c1)" stroke="var(--c2)"/>`)+R(20,122,360,12,"#c99a6b",4)+pelota(330,146)),
+campo:()=>sala("#6bb8e8","#2f8f4e",rep(12,i=>C(i*36,108,24,"#1f6b3f"))+arco(40)+rep(5,i=>`<path d="M${200+i*36} 145l9-24 9 24z" fill="#fb923c"/>`)+pelota(175,142)),
+juv:()=>sala("#9fd4f5","#3a9d5c",C(345,35,20,"#fde047")+arco(250)+rep(4,i=>C(50+i*45,92,11,"#f2c9a0")+R(39+i*45,103,22,30,"var(--c1)",6))+pelota(225,142)),
+mk:()=>sala("#4a2f22","#7c5a3a",R(30,18,120,70,"#93c5fd",4)+`<path d="M90 18v70M30 53h120" stroke="#fff" stroke-width="4"/>`+rep(3,i=>R(265+i*40,45,22,26,"#fbbf24",9)+R(272+i*40,71,8,12,"#fbbf24"))+R(255,83,135,7,"#c99a6b")+R(95,105,210,42,"#3b2418",6)+R(175,80,50,30,"#111827",3)+R(115,100,40,6,"#fff")),
+sala:()=>sala("#1e293b","#475569",R(30,15,190,88,"#f8fafc",5)+`<path d="M55 40l18 18m0-18l-18 18M170 70l18 18m0-18l-18 18M80 50q50-30 90 22" stroke="#dc2626" stroke-width="3" fill="none"/>`+C(120,75,9,"#2563eb")+R(250,22,125,72,"#0f172a",5)+rep(5,i=>R(265+i*21,80-(i*17%43)-8,13,(i*17%43)+8,"#4ade80"))+R(60,122,280,20,"#7c5a3a",8))};
+function pizarra(){
+ const n=FORM[S.form];let k=0,o="";
+ n.forEach((q,l)=>{for(let j=0;j<q;j++,k++){const id=S.xi[k],x=SQ[S.club][id];if(!x)continue;
+  const px=360*(j+1)/(q+1)+20,py=[490,370,230,90][l]+(q>3&&(j==0||j==q-1)?-18:0),off=x.p!=POS[l]&&!knows(x,POS[l]);
+  o+=`<g role="button" tabindex="0" onclick="pick(${id})">${sel===id?C(px,py,31,"#b7f34a"):""}<path d="M${px-13} ${py-20}h9l4 5 4-5h9l11 11-7 9-5-4v24h-24v-24l-5 4-7-9z" fill="${l?"var(--c1)":"#fbbf24"}" stroke="${off?"#f97316":"var(--c2)"}" stroke-width="${off?4:2}"/><text x="${px}" y="${py+5}">${x.m}</text><text x="${px}" y="${py+31}">${x.n.split(" ").slice(-1)[0]}${x.n==S.cap?" (C)":""}</text></g>`}});
+ return `<svg class="pizarra" viewBox="0 0 400 550">${R(0,0,400,550,"#2f8f4e",16)}${rep(5,i=>R(0,i*110,400,55,"#ffffff0d"))}<g style="cursor:default" fill="none" stroke="#e9fff0aa" stroke-width="2"><rect x="14" y="14" width="372" height="522"/><path d="M14 275h372"/><circle cx="200" cy="275" r="52"/><path d="M110 14v66h180V14M110 536v-66h180v66"/></g>${o}</svg>`}
+const prev=render;
+render=function(){
+ prev();
+ if(!S||view=="match"||!ESC[view])return;
+ const el=document.getElementById("app");
+ el.innerHTML=ESC[view]()+(view=="vest"?el.innerHTML.replace('<p><small>Tocá',pizarra()+'<p><small>Tocá'):el.innerHTML);
+};
 })();
 </script>
 </body></html>
