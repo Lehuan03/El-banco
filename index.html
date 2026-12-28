@@ -571,12 +571,12 @@ function mapa(){
  return `<svg class="iso" viewBox="0 0 400 620" aria-label="Predio del club">
  ${poly([[200,20],[398,200],[398,470],[200,615],[2,470],[2,200]],"#1d5c38")}
  <path d="M200 185L200 470M95 290L300 420M300 290L95 430" stroke="#c9b98f" stroke-width="11" fill="none" opacity=".75"/>
- ${lugar("estadio",box(200,125,112,34,"#cbd5e1","#64748b","#94a3b8")+poly(rombo(200,91,94),c)+cancha(200,93,70)+luces+cartel(200,197,"ESTADIO")+aviso(200,34,n&&n.m?"Día de partido":""))}
- ${lugar("vest",box(82,250,55,32,c,"#d8d2c4","#f1ede2")+ventanas(82,250,55,30)+cartel(80,295,"VESTUARIO")+aviso(80,197,mal?"Revisá el 11":""))}
- ${lugar("juv",cancha(312,270,74)+box(348,246,18,18,"#f59e0b","#b45309","#d97706")+cartel(312,323,"INFERIORES"))}
- ${lugar("mk",box(90,435,52,88,"#94a3b8","#334e68","#486581")+ventanas(90,435,52,88)+cartel(90,478,"OFICINA")+aviso(90,328,S.of?"Oferta recibida":open_()?"Mercado abierto":""))}
- ${lugar("sala",box(308,420,58,46,"#475569","#7c2d12","#9a3412")+ventanas(308,420,58,44)+`<path d="M308 374v-30" stroke="#e2e8f0" stroke-width="3"/><circle cx="308" cy="342" r="6" fill="#f87171"/>`+cartel(308,466,"SALA DE ANÁLISIS"))}
- ${lugar("campo",cancha(202,530,100)+[[170,522],[200,540],[232,526]].map(([x,y])=>`<path d="M${x-5} ${y}l5-13 5 13z" fill="#fb923c"/>`).join("")+cartel(202,594,"PRÁCTICA"))}
+ ${lugar("estadio",box(200,125,112,34+nv("estadio")*8,"#cbd5e1","#64748b","#94a3b8")+poly(rombo(200,91-nv("estadio")*8,94),c)+cancha(200,93-nv("estadio")*8,70)+luces+cartel(200,197,"ESTADIO"+est("estadio"))+aviso(200,34,n&&n.m?"Día de partido":""))}
+ ${lugar("vest",box(82,250,55,32+nv("vest")*8,c,"#d8d2c4","#f1ede2")+ventanas(82,250,55,30+nv("vest")*8)+cartel(80,295,"VESTUARIO"+est("vest"))+aviso(80,197,mal?"Revisá el 11":""))}
+ ${lugar("juv",cancha(312,270,74)+box(348,246,18,18,"#f59e0b","#b45309","#d97706")+cartel(312,323,"INFERIORES"+est("juv")))}
+ ${lugar("mk",box(90,435,52,88+nv("mk")*8,"#94a3b8","#334e68","#486581")+ventanas(90,435,52,88+nv("mk")*8)+cartel(90,478,"OFICINA"+est("mk"))+aviso(90,328,S.of?"Oferta recibida":open_()?"Mercado abierto":""))}
+ ${lugar("sala",box(308,420,58,46+nv("sala")*9,"#475569","#7c2d12","#9a3412")+ventanas(308,420,58,44)+`<path d="M308 374v-30" stroke="#e2e8f0" stroke-width="3"/><circle cx="308" cy="342" r="6" fill="#f87171"/>`+cartel(308,466,"ANÁLISIS"+est("sala")))}
+ ${lugar("campo",cancha(202,530,100)+[[170,522],[200,540],[232,526]].map(([x,y])=>`<path d="M${x-5} ${y}l5-13 5 13z" fill="#fb923c"/>`).join("")+cartel(202,594,"PRÁCTICA"+est("campo")))}
  </svg>`}
 const sel2=()=>`<p><select onchange="setF(this.value)" aria-label="Formación">${opts(FORM,S.form)}</select> <select onchange="setT(this.value)" aria-label="Táctica">${opts(TAC,S.tac)}</select></p>`;
 let sub="tab";window.sala=v=>{sub=v;render()};
@@ -638,13 +638,13 @@ for(const n in LAY){const f=[1,0,0,0];LAY[n].forEach(([q,y])=>f[lin(y)]+=q);FORM
 FORM.Personalizada=[1,4,4,2];
 const base=n=>{const o=[[200,500]];LAY[n].forEach(([q,y])=>{for(let j=0;j<q;j++)o.push([360*(j+1)/(q+1)+20,y+(q>3&&(!j||j==q-1)?-16:0)])});return o};
 const coords=()=>S.form=="Personalizada"&&S.pos?S.pos:base(LAY[S.form]?S.form:"4-4-2");
-let mover=false,aviso="",vel=800,drag=null;
+let mover=false,aviso="",vel=1400,drag=null;
 window.board=()=>{const pos=coords(),sl=slots();let o="";
  S.xi.forEach((id,k)=>{const x=SQ[S.club][id];if(!x)return;const[px,py]=pos[k],off=x.p!=sl[k]&&!knows(x,sl[k]);
   o+=`<g data-k="${k}" data-id="${id}" transform="translate(${px},${py})">${sel===id?'<circle r="31" fill="#b7f34a"/>':""}<path d="M-13-20h9l4 5 4-5h9l11 11-7 9-5-4v24h-24v-24l-5 4-7-9z" fill="${k?"var(--c1)":"#fbbf24"}" stroke="${off?"#f97316":"var(--c2)"}" stroke-width="${off?4:2}"/><text y="5">${x.m}</text><text y="31">${x.n.split(" ").slice(-1)[0]}${x.n==S.cap?" (C)":""}</text></g>`});
  return `<p><button class="${mover?"on":""}" onclick="moverJ()">${mover?"Listo, dejar de mover":"Mover jugadores"}</button> <small>${aviso||(mover?"Arrastrá un jugador (menos el arquero).":"Tocá un jugador y después un suplente.")}</small></p><svg class="pizarra ${mover?"mover":""}" viewBox="0 0 400 550"><rect width="400" height="550" rx="16" fill="#2f8f4e"/><g fill="none" stroke="#e9fff0aa" stroke-width="2"><rect x="14" y="14" width="372" height="522"/><path d="M14 275h372M110 14v66h180V14M110 536v-66h180v66"/><circle cx="200" cy="275" r="52"/></g>${o}</svg>`};
 window.moverJ=()=>{mover=!mover;aviso="";render()};
-window.velo=()=>{vel=vel==800?300:800;if(L&&L.on){clearInterval(timer);timer=setInterval(tick,vel)}render()};
+window.velo=()=>{vel=vel==1400?700:1400;if(L&&L.on){clearInterval(timer);timer=setInterval(tick,vel)}render()};
 function soltar(k,x,y){
  const pos=coords().map(c=>[...c]);pos[k]=[Math.round(x),Math.round(y)];
  const r=S.xi.slice(1).map((id,i)=>({id,p:pos[i+1]})).sort((a,b)=>lin(a.p[1])-lin(b.p[1])||a.p[0]-b.p[0]),f=[1,0,0,0];r.forEach(e=>f[lin(e.p[1])]++);
@@ -666,16 +666,29 @@ let P=[],ball={x:400,y:250},dest=ball,lleva=0,pase=0,visto="",grito=0,texto="",r
 function armar(){partido=L;const mio=coords(),riv=base("4-4-2");P=[];[L.h,L.a].forEach((t,lado)=>(t==S.club?mio:riv).forEach((c,k)=>P.push({lado,k,t,x:400,y:250})));visto=L.log[0];grito=0}
 function evento(){const l=L.log[0];if(l===visto)return;visto=l;if(!l)return;
  const lado=[L.h,L.a].findIndex(t=>[`(${CLUBS[t]})`,`de ${CLUBS[t]}!`,`para ${CLUBS[t]}:`].some(s=>l.includes(s)));if(lado<0)return;
- const gol=l.includes("¡Gol");dest={x:lado?(gol?22:60):(gol?778:740),y:gol?250:150+Math.random()*200};pase=performance.now()+(gol?1800:700);texto=gol?"¡GOOOL!":l.includes("Penal")?"PENAL":l.includes("Tiro libre")?"TIRO LIBRE":"¡UY!";grito=performance.now()+(gol?2000:900)}
+ const gol=l.includes("¡Gol");dest={x:lado?(gol?22:60):(gol?778:740),y:gol?250:150+Math.random()*200};pase=performance.now()+(gol?2500:1300);texto=gol?"¡GOOOL!":l.includes("Penal")?"PENAL":l.includes("Tiro libre")?"TIRO LIBRE":"¡UY!";grito=performance.now()+(gol?2000:900)}
 function cuadro(now){
  if(!cv.isConnected||!L){raf=0;return}raf=requestAnimationFrame(cuadro);
  const g=cv.getContext("2d"),col=getComputedStyle(document.documentElement).getPropertyValue("--c1").trim()||"#b7f34a",mio=coords();
  evento();
- if(L.on){if(now>pase){const op=Math.random()<.25,l=op?1-P[lleva].lado:P[lleva].lado;lleva=l*11+1+(Math.random()*10|0);dest=null;pase=now+vel*.9}
-  const d=dest||P[lleva];ball.x+=(d.x-ball.x)*.12;ball.y+=(d.y-ball.y)*.12}
- P.forEach((j,i)=>{const c=j.t==S.club?mio[j.k]:base("4-4-2")[j.k];let d=(500-c[1])/500*.62+.04,x=d*800;if(j.lado)x=800-x;
-  if(j.k)x+=(ball.x-400)*.45;else x+=(ball.x-400)*.04;const y=(j.lado?400-c[0]:c[0])/400*500+(j.k?(ball.y-250)*.2:(ball.y-250)*.25);
-  const t=now/400+i*1.7;j.x+=(x+(L.on?Math.sin(t)*14:0)-j.x)*.05;j.y+=(y+(L.on?Math.cos(t*.8)*12:0)-j.y)*.05});
+ const lim=(v,a,b)=>Math.max(a,Math.min(b,v));
+ if(L.on){if(now>pase){const pierde=Math.random()<.2,l=pierde?1-P[lleva].lado:P[lleva].lado;
+   const op=P.map((j,i)=>({i,d:Math.hypot(j.x-P[lleva].x,j.y-P[lleva].y)+Math.random()*160})).filter(o=>o.i!=lleva&&P[o.i].lado==l&&P[o.i].k).sort((a,b)=>a.d-b.d);
+   lleva=op[Math.random()*3|0].i;dest=null;pase=now+vel*(.8+Math.random()*.9)}
+  const d=dest||P[lleva];ball.x+=(d.x-ball.x)*.075;ball.y+=(d.y-ball.y)*.075}
+ const con=P[lleva].lado,presion=P.filter(j=>j.lado!=con&&j.k).sort((a,b)=>Math.hypot(a.x-ball.x,a.y-ball.y)-Math.hypot(b.x-ball.x,b.y-ball.y))[0];
+ const riv=base("4-4-2");
+ P.forEach((j,i)=>{const c=(j.t==S.club?mio:riv)[j.k],prof=(500-c[1])/500;
+  let x=(prof*.62+.05)*800,y=c[0]/400*500;if(j.lado){x=800-x;y=500-y}
+  if(!j.listo){j.x=x;j.y=y;j.listo=1;j.sig=0;j.vmax=.55+Math.random()*.6}
+  if(!L.on)return;
+  if(now>j.sig){j.sig=now+900+Math.random()*2600;j.ox=(Math.random()-.5)*(j.k?70:8);j.oy=(Math.random()-.5)*(j.k?60:20)}
+  const sube=(j.lado==con?1:-1)*(j.lado?-1:1)*(j.k?30+prof*40:0);
+  x+=(ball.x-400)*(j.k?.25:.02)+sube+j.ox;y+=(ball.y-250)*(j.k?.15:.2)+j.oy;
+  if(j===presion){x=ball.x;y=ball.y}else if(i==lleva&&!dest){x+=j.lado?-35:35}
+  x=lim(x,30,770);y=lim(y,30,470);
+  const dx=x-j.x,dy=y-j.y,dist=Math.hypot(dx,dy);
+  if(dist>2){const paso=Math.min(dist*.025,j.vmax*(j===presion?1.5:1));j.x+=dx/dist*paso;j.y+=dy/dist*paso}});
  for(let i=0;i<10;i++){g.fillStyle=i%2?"#2f8f4e":"#2b8447";g.fillRect(i*80,0,80,500)}
  g.strokeStyle="#e9fff0bb";g.lineWidth=2;g.strokeRect(14,14,772,472);g.beginPath();g.moveTo(400,14);g.lineTo(400,486);g.stroke();g.beginPath();g.arc(400,250,60,0,7);g.stroke();[14,676].forEach(x=>g.strokeRect(x,130,110,240));[2,786].forEach(x=>g.strokeRect(x,205,12,90));
  g.font="700 14px sans-serif";g.textAlign="center";g.textBaseline="middle";
@@ -692,8 +705,39 @@ render=function(){
  const marcador=el.querySelector(".score");if(!marcador)return;
  if(partido!==L)armar();
  marcador.after(cv);if(!raf)raf=requestAnimationFrame(cuadro);
- if(!L.end)cv.nextElementSibling.insertAdjacentHTML("beforeend",` <select aria-label="Formación" onchange="setF(this.value)">${opts(FORM,S.form)}</select> <button onclick="velo()">${vel==800?"Velocidad x1":"Velocidad x2"}</button>`);
+ if(!L.end)cv.nextElementSibling.insertAdjacentHTML("beforeend",` <select aria-label="Formación" onchange="setF(this.value)">${opts(FORM,S.form)}</select> <button onclick="velo()">${vel==1400?"Velocidad x1":"Velocidad x2"}</button>`);
  if(!L.on&&!L.end)el.querySelector(".log").insertAdjacentHTML("afterend",window.board());
+};
+})();
+</script>
+<script id="etapa3">
+(()=>{
+window.nv=k=>(S&&S.lv&&S.lv[k])||0;window.est=k=>" "+"★".repeat(nv(k));
+const INF={estadio:["estadio","Más recaudación en cada partido de liga de local."],vest:["vestuario","Los jugadores se cansan menos."],campo:["campo de práctica","Aprenden posiciones más rápido."],juv:["predio de inferiores","Salen mejores juveniles."],mk:["oficina","Reintegro del 4% por nivel al comprar y 4% extra al vender."],sala:["sala de análisis","Más datos del próximo rival."]},COSTO=[1.5e6,3e6,6e6];
+const recauda=()=>15e4*(1+nv("estadio")*.6);
+window.mejorar=k=>{const c=COSTO[nv(k)];if(!c||S.cash<c)return;S.lv=S.lv||{};S.cash-=c;S.lv[k]=nv(k)+1;if(k=="juv"&&S.juv)S.juv.list.forEach(j=>j[3]+=3);save();render()};
+const panel=k=>{const n=nv(k),c=COSTO[n];return `<div class="panel"><h2>Mejoras ${"★".repeat(n)}${"☆".repeat(3-n)}</h2><p><small>${INF[k][1]}</small></p>${c?`<button class="go" ${S.cash<c?"disabled":""} onclick="mejorar('${k}')">Mejorar ${INF[k][0]} · ${M(c)}</button> <small>Tenés ${M(S.cash)}</small>`:"<b>Nivel máximo</b>"}</div>`};
+const oLiga=playLeague;playLeague=function(m){const local=RD[S.r].some(p=>p[0]==S.club);oLiga(m);if(local)S.cash+=recauda();for(const n in S.tr){const q=S.tr[n];q.v=Math.min(99,q.v+nv("campo")*3)}};
+const oTick=tick;tick=function(){if(L&&L.en)S.xi.forEach(i=>L.en[i]=Math.min(100,(L.en[i]??100)+nv("vest")*.08));oTick()};
+const oBuy=buy;buy=function(t,id){const a=S.cash;oBuy(t,id);const g=a-S.cash;if(g>0&&nv("mk")){S.cash+=g*.04*nv("mk");save();render()}};
+const oSell=sell;sell=function(n,to,v){const a=S.cash;oSell(n,to,v);const g=S.cash-a;if(g>0&&nv("mk")){S.cash+=g*.04*nv("mk");save();render()}};
+const oMove=move;move=function(from,n,to){if(from!==-1)return oMove(from,n,to);if(!SQ[to].some(x=>!x.g&&x.n==n[0]))SQ[to].push({n:n[0],p:n[1],e:n[2],m:n[3],v:Math.round(10*1.11**(n[3]-68))*1e5,id:SQ[to].length})};
+const azar=a=>a[Math.random()*a.length|0];
+function camada(){if(S.juv&&S.juv.year==S.year)return;S.juv={year:S.year,list:[...Array(5)].map((_,i)=>[azar(NOM)+" "+azar(APE),i?azar(["DEF","MED","DEL"]):"ARQ",16+(Math.random()*4|0),55+nv("juv")*4+(Math.random()*10|0)])};save()}
+window.subir=i=>{const j=S.juv.list[i];if(!j||have(S.club).length>=45)return;if(have(S.club).some(x=>x.n==j[0]))j[0]+=" Jr.";deal(-1,j,S.club);S.juv.list.splice(i,1);save();render()};
+const inferiores=()=>{camada();return `<div class="panel"><h2>Camada ${S.year}</h2>${S.juv.list.map((j,i)=>`<div class="p"><span><span class="pill">${j[1]}</span> <b>${j[0]}</b><br><small>${j[2]} años</small></span><span><span class="ovr">${j[3]}</span> <button class="ok" onclick="subir(${i})">Subir a Primera</button></span></div>`).join("")||"<small>Ya subiste a todos. La próxima camada llega la temporada que viene.</small>"}</div>`};
+const informe=()=>{const n=next();if(!n||!n.m)return "";const r=n.m[0]==S.club?n.m[1]:n.m[0],l=nv("sala"),xi=best(r,"4-4-2").map(i=>SQ[r][i]),med=Math.round(xi.reduce((a,x)=>a+x.m,0)/xi.length);
+ return `<div class="panel"><h2>Informe de ${CLUBS[r]}</h2>${l?`<p>DT ${DT[r].n}, estilo <b>${DT[r].s}</b></p>`:"<small>Mejorá la sala de análisis para saber más del rival.</small>"}${l>1?`<p>Media del once: <b>${med}</b></p>`:""}${l>2?`<p>A marcar: ${[...xi].sort((a,b)=>b.m-a.m).slice(0,3).map(x=>x.n+" ("+x.m+")").join(", ")}</p><p>Sugerencia: <b>${DT[r].s=="Ofensivo"?"Contragolpe":DT[r].s=="Defensivo"?"Ofensivo":"Equilibrado"}</b></p>`:""}</div>`};
+const prev=render;
+render=function(){
+ if(S){S.lv=S.lv||{}}
+ prev();
+ if(!S||view=="match"||!INF[view])return;
+ const el=document.getElementById("app");
+ let html=el.innerHTML;
+ if(view=="juv")html=html.replace('<div class="panel">Los juveniles llegan en la etapa 3, junto con las mejoras.</div>',inferiores());
+ const extra=(view=="estadio"?`<div class="banner">Recaudación por partido de local en liga: ${M(recauda())}</div>`+informe():view=="sala"?informe():"")+panel(view);
+ const k=html.lastIndexOf('<button class="go back"');el.innerHTML=k<0?html+extra:html.slice(0,k)+extra+html.slice(k);
 };
 })();
 </script>
