@@ -324,7 +324,19 @@ function calendar(){
 }
 function newSeason(){S.hist.push({y:S.year,champ:S.champ+". "+Object.keys(CUP).map(c=>CUP[c][0]+": "+CLUBS[S.cup[c].al[0]]).join(", "),an:S.an});S.year++;S.r=0;S.t=zero();S.an=zero();S.champ="";S.of=null;cups();tb="";save();render()}
 const nav=()=>'<nav>'+[["home","Club"],["cal","Calendario"],["tab","Tablas"],["mk","Mercado"+(S.of?" (1)":"")]].map(([v,n])=>'<button class="'+(view==v?"on":"")+'" onclick="go(\''+v+'\')">'+n+'</button>').join("")+'</nav>';
-function render(){
+function hud(){
+  if(!S)return "";
+  const pos=order(S.t).findIndex(r=>r.i==S.club)+1;
+  const fase=S.r<15?"Apertura":"Clausura";
+  return '<div class="topbar"><div class="club-meta"><span class="pill">'+fase+' · Fecha '+Math.min(S.r+1,29)+'/29 · Temp. '+S.year+'</span><h1>'+CLUBS[S.club]+'</h1></div><span class="pill">Posición <b>'+(pos||"-")+'</b></span></div>'+
+  '<div class="hud">'+
+    '<div class="kpi"><div class="lbl">Presupuesto</div><div class="val">'+M(S.cash||0)+'</div></div>'+
+    '<div class="kpi"><div class="lbl">Puntos ('+fase+')</div><div class="val">'+((S.t.find(r=>r.i==S.club)||{}).pt||0)+' pts</div></div>'+
+    '<div class="kpi"><div class="lbl">Anual</div><div class="val">'+((S.an.find(r=>r.i==S.club)||{}).pt||0)+' pts</div></div>'+
+    '<div class="kpi"><div class="lbl">Formación</div><div class="val">'+S.form+'</div></div>'+
+  '</div>';
+}
+  function render(){
   const el=document.getElementById("app");
   try{
     if(!S){
