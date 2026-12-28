@@ -91,6 +91,14 @@ nav button{flex:1;max-width:190px;font-size:14px;padding:8px 6px}
 .mk-meta{display:flex;flex-direction:column;gap:2px}
 .mk-sub{font-size:12px;color:var(--mut)}
 .mk-price{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.predio-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:10px}
+.zone{background:radial-gradient(circle at top left,rgba(56,189,248,.14),var(--bg-2) 70%);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;display:flex;flex-direction:column;gap:6px;min-height:132px}
+.zone.estadio{border-color:var(--ac)}
+.zone.inferiores{border-color:var(--ac-2)}
+.zone.entrenamiento{border-color:var(--warn)}
+.zone-badge{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--mut)}
+.zone-title{font:700 20px "Barlow Semi Condensed",system-ui,sans-serif;color:var(--ink)}
+.zone-sub{font-size:13px;color:var(--mut);margin-top:auto}
 </style></head><body><main id="app"></main><script>
 window.addEventListener("error",e=>{
   const el=document.getElementById("app");
@@ -323,7 +331,7 @@ function calendar(){
   return '<h1>Calendario '+S.year+'</h1><div class="cal-tabs">'+[["todo","Todo"],["ap","Apertura"],["cl","Clausura"],["copas","Copas"]].map(([v,n])=>'<button class="'+(cf==v?"on":"")+'" onclick="cf=\''+v+'\';render()">'+n+'</button>').join("")+'</div><div class="cal-grid">'+items.join("")+'</div>';
 }
 function newSeason(){S.hist.push({y:S.year,champ:S.champ+". "+Object.keys(CUP).map(c=>CUP[c][0]+": "+CLUBS[S.cup[c].al[0]]).join(", "),an:S.an});S.year++;S.r=0;S.t=zero();S.an=zero();S.champ="";S.of=null;cups();tb="";save();render()}
-const nav=()=>'<nav>'+[["home","Club"],["cal","Calendario"],["tab","Tablas"],["mk","Mercado"+(S.of?" (1)":"")]].map(([v,n])=>'<button class="'+(view==v?"on":"")+'" onclick="go(\''+v+'\')">'+n+'</button>').join("")+'</nav>';
+const nav=()=>'<nav>'+[["home","Club"],["predio","Predio"],["cal","Calendario"],["tab","Tablas"],["mk","Mercado"+(S.of?" (1)":"")]].map(([v,n])=>'<button class="'+(view==v?"on":"")+'" onclick="go(\''+v+'\')">'+n+'</button>').join("")+'</nav>';
 function hud(){
   if(!S)return "";
   const pos=order(S.t).findIndex(r=>r.i==S.club)+1;
@@ -335,6 +343,27 @@ function hud(){
     '<div class="kpi"><div class="lbl">Anual</div><div class="val">'+((S.an.find(r=>r.i==S.club)||{}).pt||0)+' pts</div></div>'+
     '<div class="kpi"><div class="lbl">Formación</div><div class="val">'+S.form+'</div></div>'+
   '</div>';
+}
+  let pZone="mapa";
+function predio(){
+  const n=next();
+  const rival=n&&n.m?(n.m[0]==S.club?CLUBS[n.m[1]]:CLUBS[n.m[0]]):"Sin rival";
+  const mapa='<div class="predio-map">'+
+    '<button class="zone estadio" onclick="pZone=\'estadio\';render()"><span class="zone-badge">Día de partido</span><div class="zone-title">Estadio</div><div class="zone-sub">Próximo: '+rival+'</div></button>'+
+    '<button class="zone entrenamiento" onclick="pZone=\'entrenamiento\';render()"><span class="zone-badge">Plantel mayor</span><div class="zone-title">Entrenamiento</div><div class="zone-sub">Foco semanal y física</div></button>'+
+    '<button class="zone inferiores" onclick="pZone=\'inferiores\';render()"><span class="zone-badge">Cantera</span><div class="zone-title">Inferiores</div><div class="zone-sub">Juveniles y promoción</div></button>'+
+    '<button class="zone" onclick="go(\'mk\')"><span class="zone-badge">Dirigencia</span><div class="zone-title">Oficina / Mercado</div><div class="zone-sub">Presupuesto: '+M(S.cash||0)+'</div></button>'+
+  '</div>';
+  if(pZone==="estadio"){
+    return hud()+'<div class="panel"><button onclick="pZone=\'mapa\';render()">← Volver al mapa</button><h2 style="margin-top:10px">Estadio</h2><p>Próximo cruce: <b>'+rival+'</b></p><div class="controls">'+(n&&n.m?'<button class="go" onclick="start()">Jugar partido</button>':'')+'<button onclick="quick()">Simular fecha</button></div></div>';
+  }
+  if(pZone==="entrenamiento"){
+    return hud()+'<div class="panel"><button onclick="pZone=\'mapa\';render()">← Volver al mapa</button><h2 style="margin-top:10px">Canchas de entrenamiento</h2>'+extras()+'</div>';
+  }
+  if(pZone==="inferiores"){
+    return hud()+'<div class="panel"><button onclick="pZone=\'mapa\';render()">← Volver al mapa</button><h2 style="margin-top:10px">Predio de Inferiores</h2><p><small>En el próximo paso conectamos la camada de juveniles para subirlos a Primera.</small></p></div>';
+  }
+  return hud()+'<div class="panel"><h2>Mapa del predio</h2><p><small>Elegí un sector para recorrer el club.</small></p>'+mapa+'</div>';
 }
   function render(){
   const el=document.getElementById("app");
@@ -351,7 +380,8 @@ function hud(){
       return;
     }
     let body;
-    if(view=="mk")body=market();
+   if(view=="predio")body=predio();
+    else if(view=="mk")body=market();
     else if(view=="tab")body=tables();
     else if(view=="cal")body=calendar();
     else{
